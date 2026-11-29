@@ -1,10 +1,1024 @@
 {
-  "generatedAt": "2026-11-29T07:29:16Z",
+  "generatedAt": "2026-11-29T20:32:39Z",
   "status": "live",
   "successfulFeeds": 23,
   "totalFeeds": 24,
   "articleCount": 360,
   "articles": [
+    {
+      "id": "08658cab222f0a8c",
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving Day leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T20:30:00Z",
+      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday"
+    },
+    {
+      "id": "9b86b03d58ad3358",
+      "title": "Is the newsletter business slowing down?",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T20:20:12Z",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down"
+    },
+    {
+      "id": "1707911d24e6cae0",
+      "title": "How to check and fix your PlayStation Network connectivity issues",
+      "summary": "When your PS5 can't get online, you can find out whether it's an issue with PSN or something on your end.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T20:15:00Z",
+      "url": "https://www.engadget.com/2326637/how-to-check-and-fix-playstation-network-connectivity",
+      "image": "https://www.engadget.com/img/gallery/how-to-check-and-fix-your-playstation-network-connectivity-issues/l-intro-1795536537.jpg"
+    },
+    {
+      "id": "48b45808ee9b13c5",
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Cybersecurity",
+      "publishedAt": "2026-11-29T20:02:26Z",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach"
+    },
+    {
+      "id": "940cfc54ff85da54",
+      "title": "Qobuz is my streaming service of choice and it’s on sale during Cyber Monday",
+      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20% off on streaming gift cards and up to 60% off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T20:00:00Z",
+      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale"
+    },
+    {
+      "id": "3679a14569f4555c",
+      "title": "Security camera vs. video doorbell: Which is the better fit for your home?",
+      "summary": "Security cameras and video doorbells have a lot of the same features. Which is best for your home depends on a few factors.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T20:00:00Z",
+      "url": "https://www.engadget.com/2326616/security-camera-vs-video-doorbell-home-needs-comparison",
+      "image": "https://www.engadget.com/img/gallery/security-camera-vs-video-doorbell-which-is-the-better-fit-for-your-home/l-intro-1795535401.jpg"
+    },
+    {
+      "id": "ad63069e2a939bf9",
+      "title": "The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off",
+      "summary": "These deals on WIRED’s recommended laptops of the year have dropped to new low prices for Black Friday.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T19:58:15Z",
+      "url": "https://www.wired.com/story/black-friday-laptop-deals-11-29-2026",
+      "image": "https://media.wired.com/photos/6b065642a6ec39c92ba96e69/master/pass/The-Best-Black-Friday-Laptop-Deals.jpg"
+    },
+    {
+      "id": "117a0da82d3c2270",
+      "title": "These are some of our favorite Cyber Monday deals under $100",
+      "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Cyber Monday deals we’ve…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T19:48:46Z",
+      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026"
+    },
+    {
+      "id": "fd76986d435a75c7",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T19:46:59Z",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s"
+    },
+    {
+      "id": "c6d1a4169485a41a",
+      "title": "Is the Mac mini a good pick for local AI?",
+      "summary": "It's not the best performer out there, but it offers pretty solid bang for the buck.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T19:45:00Z",
+      "url": "https://www.engadget.com/2326588/mac-mini-good-for-local-ai",
+      "image": "https://www.engadget.com/img/gallery/is-the-mac-mini-a-good-pick-for-local-ai/l-intro-1795533843.jpg"
+    },
+    {
+      "id": "20c41fd12c4e9962",
+      "title": "Why you probably shouldn't use your old Apple AirPort Express",
+      "summary": "It's been almost a decade since Apple last sold one of these things.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T19:30:00Z",
+      "url": "https://www.engadget.com/2326550/why-shouldnt-use-apple-airport-express",
+      "image": "https://www.engadget.com/img/gallery/why-you-probably-shouldnt-use-your-old-apple-airport-express/l-intro-1795532516.jpg"
+    },
+    {
+      "id": "bf4204a422586b35",
+      "title": "Starlink was reportedly used in Iran's drone attacks against the US",
+      "summary": "A report reveals two new instances of unauthorized Starlink usage for wartime purposes.",
+      "source": "Engadget",
+      "countries": [
+        "US"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T19:24:12Z",
+      "url": "https://www.engadget.com/2330294/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us",
+      "image": "https://www.engadget.com/img/gallery/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us/l-intro-1795983049.jpg"
+    },
+    {
+      "id": "8797bc961386b1c3",
+      "title": "Your Apple TV 4K may be making your movies look worse, but this setting helps",
+      "summary": "If movies just don't look right on your Apple TV 4K, don't worry; you're not imagining it. The streaming box's default settings aren't ideal for movies.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T19:15:00Z",
+      "url": "https://www.engadget.com/2326245/apple-tv-4k-movies-look-worse-setting-fix",
+      "image": "https://www.engadget.com/img/gallery/your-apple-tv-4k-may-be-making-your-movies-look-worse-but-this-setting-helps/l-intro-1795501462.jpg"
+    },
+    {
+      "id": "5f9621ffb09c5788",
+      "title": "How to set an iPhone charging limit to 80% (and why you might want to)",
+      "summary": "Charging your iPhone to 100 percent all the time isn't good for its long-term health, but Apple gives you options to work around this.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T19:00:00Z",
+      "url": "https://www.engadget.com/2326545/set-iphone-charging-limit-to-80-percent",
+      "image": "https://www.engadget.com/img/gallery/how-to-set-an-iphone-charging-limit-to-80-and-why-you-might-want-to/l-intro-1795532269.jpg"
+    },
+    {
+      "id": "628254fbae1de848",
+      "title": "11 Googlebook settings you may want to change after setting it up",
+      "summary": "There are so many ways to make your new Googlebook yours and ease transition from other platforms. Start with these settings.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T18:45:00Z",
+      "url": "https://www.engadget.com/2326411/googlebook-settings-to-change-after-setup",
+      "image": "https://www.engadget.com/img/gallery/11-googlebook-settings-you-may-want-to-change-after-setting-it-up/l-intro-1795528453.jpg"
+    },
+    {
+      "id": "df3e63e9a02284f3",
+      "title": "I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)",
+      "summary": "The best Black Friday tech deals offer deep discounts on all the gear we love, but they won't be here forever.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T18:40:00Z",
+      "url": "https://www.wired.com/story/best-black-friday-tech-deals-11-29-26",
+      "image": "https://media.wired.com/photos/6b0784832e9a38bd4c1cef5d/master/pass/The-Best-Black-Friday-Tech-Deals.jpg"
+    },
+    {
+      "id": "6468bdb988145bb2",
+      "title": "Trump-backed crypto token takes another dive",
+      "summary": "The WLFI token has fallen more than 90% from its all-time high.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T18:38:49Z",
+      "url": "https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive"
+    },
+    {
+      "id": "a2797095d0890aec",
+      "title": "A curated selection of Arc-inspired browsers",
+      "summary": "Article URL: https://arclikes.com Comments URL: https://news.ycombinator.com/item?id=50690694 Points: 21 # Comments: 14",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T18:35:45Z",
+      "url": "https://arclikes.com/"
+    },
+    {
+      "id": "d08af9f81f26e42b",
+      "title": "Why I can't sell you a €1 email inbox",
+      "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 267 # Comments: 110",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T18:35:02Z",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox"
+    },
+    {
+      "id": "db7be99b1bcfb4cd",
+      "title": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T18:33:42Z",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer"
+    },
+    {
+      "id": "a83a992c6e4a3bc7",
+      "title": "How to change the default browser on your Mac and stop any reverts",
+      "summary": "If your chosen browser isn't sticking, here are a few things you can try.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T18:30:00Z",
+      "url": "https://www.engadget.com/2326408/how-to-change-default-browser-mac-stop-reverts",
+      "image": "https://www.engadget.com/img/gallery/how-to-change-the-default-browser-on-your-mac-and-stop-any-reverts/l-intro-1795528382.jpg"
+    },
+    {
+      "id": "400c8653c5003f6b",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 51 # Comments: 3",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T18:28:11Z",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china"
+    },
+    {
+      "id": "635d876e8d5d34fb",
+      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+      "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+      "source": "Ars Technica",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T18:23:27Z",
+      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/visionTOP-1152x648.jpg"
+    },
+    {
+      "id": "603e88b43002efe9",
+      "title": "When is it worth investing in a graphics card repair vs. buying a new one?",
+      "summary": "A problematic graphics card doesn't necessarily mean you have to rush out and buy a replacement, as some issues are reasonably easy and cheap to fix.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T18:15:00Z",
+      "url": "https://www.engadget.com/2326228/graphics-card-repair-vs-new-purchase",
+      "image": "https://www.engadget.com/img/gallery/when-is-it-worth-investing-in-a-graphics-card-repair-vs-buying-a-new-one/l-intro-1795493870.jpg"
+    },
+    {
+      "id": "8a4520cb5a666983",
+      "title": "Have You Tried Using Your Agent?",
+      "summary": "Article URL: https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/ Comments URL: https://news.ycombinator.com/item?id=50690417 Points: 19 # Comments: 9",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T18:04:50Z",
+      "url": "https://blog.jim-nielsen.com/2026/have-you-tried-your-agent"
+    },
+    {
+      "id": "ebef99856e914e4b",
+      "title": "Underrated reasons to be thankful VI",
+      "summary": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 37 # Comments: 3",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T18:03:47Z",
+      "url": "https://dynomight.net/thanks-6"
+    },
+    {
+      "id": "bf5e2580d88fb083",
+      "title": "QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe",
+      "summary": "At over $300, the QuietOn are a pricey purchase.",
+      "source": "TechCrunch",
+      "countries": [
+        "IN"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T18:00:00Z",
+      "url": "https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe"
+    },
+    {
+      "id": "44a7c5654009f66a",
+      "title": "Which Amazon Kindle models are good for reading manga and comics?",
+      "summary": "The rise of color E Ink screens has made reading comics on a Kindle better than ever.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T18:00:00Z",
+      "url": "https://www.engadget.com/2326387/amazon-kindle-models-good-for-reading-magna-comics",
+      "image": "https://www.engadget.com/img/gallery/which-amazon-kindle-models-are-good-for-reading-manga-and-comics/l-intro-1795527500.jpg"
+    },
+    {
+      "id": "9ca572dd04f874f0",
+      "title": "These Cyber Monday deals help take some of the sting out of buying a laptop",
+      "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T17:53:06Z",
+      "url": "https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026"
+    },
+    {
+      "id": "439b21b9ccd02b53",
+      "title": "Microplastics in household dust",
+      "summary": "Article URL: https://idw-online.de/en/news881452 Comments URL: https://news.ycombinator.com/item?id=50690267 Points: 49 # Comments: 74",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T17:48:42Z",
+      "url": "https://idw-online.de/en/news881452"
+    },
+    {
+      "id": "a80f49e4644d2e1f",
+      "title": "Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday",
+      "summary": "Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchases, they can last for years. But eventually, the time comes when we need a new…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T17:46:36Z",
+      "url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026"
+    },
+    {
+      "id": "f7ad5860f338b03c",
+      "title": "How to tell if a USB-C port is damaged",
+      "summary": "Learn how to tell if your USB-C port is damaged, spot common warning signs and rule out cables and debris as the cause of charging and connection issues.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T17:45:00Z",
+      "url": "https://www.engadget.com/2326375/how-to-tell-usb-c-port-damaged",
+      "image": "https://www.engadget.com/img/gallery/how-to-tell-if-a-usb-c-port-is-damaged/l-intro-1795440252.jpg"
+    },
+    {
+      "id": "2e2744429b0e9b5b",
+      "title": "Samsung will reportedly reveal its first humanoid robot at CES",
+      "summary": "The debut will follow up on the company's recently-created robotics division.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T17:43:03Z",
+      "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces",
+      "image": "https://www.engadget.com/img/gallery/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/l-intro-1795973327.jpg"
+    },
+    {
+      "id": "08c70cdfca520c17",
+      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "summary": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T17:35:00Z",
+      "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long"
+    },
+    {
+      "id": "9c77b6f733372dec",
+      "title": "You can save and store your Snapchat memories for free – here's how",
+      "summary": "Learn how to download Snapchat Memories, save future Snaps to your phone and back up photos and videos before you exceed Snapchat's 5GB storage limit.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T17:30:00Z",
+      "url": "https://www.engadget.com/2326372/save-and-store-snapchat-memories-for-free",
+      "image": "https://www.engadget.com/img/gallery/you-can-save-and-store-your-snapchat-memories-for-free-heres-how/l-intro-1795439691.jpg"
+    },
+    {
+      "id": "7a9742a2d62130aa",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 100 # Comments: 49",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T17:26:09Z",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
+    },
+    {
+      "id": "065f248d297bcb1d",
+      "title": "Why your desktop PC keeps waking up by itself (and how to make it stop)",
+      "summary": "Random PC wakeups are annoying, but they usually have a clear cause. Windows can help you identify what needs to change.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T17:15:00Z",
+      "url": "https://www.engadget.com/2326115/desktop-pc-keeps-waking-up-how-to-stop",
+      "image": "https://www.engadget.com/img/gallery/why-your-desktop-pc-keeps-waking-up-by-itself-and-how-to-make-it-stop/l-intro-1795115983.jpg"
+    },
+    {
+      "id": "65353c4a33b164eb",
+      "title": "10 uses for NFC tags in and around your home",
+      "summary": "NFC tags offer tons of great uses around your house, whether that's in the kitchen, your bedroom or attached to appliances.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T17:15:00Z",
+      "url": "https://www.engadget.com/2328181/nfc-tags-practical-home-use",
+      "image": "https://www.engadget.com/img/gallery/10-uses-for-nfc-tags-in-and-around-your-home/l-intro-1795190529.jpg"
+    },
+    {
+      "id": "9c39590849f5a818",
+      "title": "How GoPro built a better action camera at the exact right time",
+      "summary": "The early days of GoPro are a prototypical Silicon Valley tale. One guy - Nick Woodman - gets obsessed with a new technology, and with a combination of smart ideas and sheer force of will builds a generational company. GoPro came along right as the internet…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T17:14:57Z",
+      "url": "https://www.theverge.com/podcast/1045768/gopro-action-camera-version-history"
+    },
+    {
+      "id": "f12382e734d6ef9c",
+      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday",
+      "summary": "Black Friday and Cyber Monday aren’t just a good time to save on a big-screen 4K TV; they’re a chance to spend less on what you watch on it. The four-day shopping holiday often brings steep streaming discounts, and this year is no exception, with some…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T17:12:12Z",
+      "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026"
+    },
+    {
+      "id": "e83e3f33e3f554d7",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 146 # Comments: 56",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T17:12:02Z",
+      "url": "https://arxiv.org/abs/2611.27425"
+    },
+    {
+      "id": "0721240fa33efa3f",
+      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T17:06:00Z",
+      "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf"
+    },
+    {
+      "id": "5c96c2cd7ab82d13",
+      "title": "If you want failover to work well, use it often",
+      "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 153 # Comments: 37",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T17:02:54Z",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often"
+    },
+    {
+      "id": "4ec2273c09983000",
+      "title": "How to block bad ads on your Android phone with an ad blocker",
+      "summary": "Tired of ads on your Android phone? Learn how to cut down on them using browser settings, ad blockers and Private DNS, plus what to know before getting started.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T17:00:00Z",
+      "url": "https://www.engadget.com/2326110/how-to-block-bad-ads-android-phone",
+      "image": "https://www.engadget.com/img/gallery/how-to-block-bad-ads-on-your-android-phone-with-an-ad-blocker/l-intro-1795027707.jpg"
+    },
+    {
+      "id": "d1101ab5cece96dd",
+      "title": "Here's how much it would cost to build a PC similar to the standard PlayStation 5",
+      "summary": "Thinking about building a gaming PC to replace the PS5? Find out exactly how much it costs to match the console's performance using new and used parts.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T16:45:00Z",
+      "url": "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5",
+      "image": "https://www.engadget.com/img/gallery/heres-how-much-it-would-cost-to-build-a-pc-similar-to-the-standard-playstation-5/l-intro-1794993639.jpg"
+    },
+    {
+      "id": "14fbbf7babc0d74e",
+      "title": "Cyber Monday Deals, Curated Live By Our Experts (2026)",
+      "summary": "Oh, you thought it was over? Cyber Monday sales are just getting started, and we’re here to share our best finds and hot takes.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T16:41:29Z",
+      "url": "https://www.wired.com/live/cyber-monday-live-2026",
+      "image": "https://media.wired.com/photos/692cea5db985ca582649d57c/master/pass/Wired%20-%20Cyber%20monday%20live.jpg"
+    },
+    {
+      "id": "d2f98b739302c978",
+      "title": "Spectral imaging through time – Elad Orbach",
+      "summary": "Article URL: https://eladorbach.com/writing/rolling-shutter-multispectral/ Comments URL: https://news.ycombinator.com/item?id=50689523 Points: 16 # Comments: 2",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T16:37:15Z",
+      "url": "https://eladorbach.com/writing/rolling-shutter-multispectral"
+    },
+    {
+      "id": "b5db106ce6a31c5b",
+      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+      "summary": "Article URL: https://bbenchoff.com/pages/Salesforce.html Comments URL: https://news.ycombinator.com/item?id=50689469 Points: 52 # Comments: 19",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T16:32:52Z",
+      "url": "https://bbenchoff.com/pages/Salesforce.html"
+    },
+    {
+      "id": "704557dbe18f3152",
+      "title": "The Shokz OpenRun Pro 2 are nearly $60 off ahead of Cyber Monday",
+      "summary": "Whenever runners ask me what non-earbud headphones they should buy, I always recommend the Shokz OpenRun Pro 2. And good news. They’re down to $124.95 ($55 off) at Amazon, Best Buy, and Walmart for Black Friday / Cyber Monday, which matches their lowest…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T16:30:00Z",
+      "url": "https://www.theverge.com/gadgets/1045395/shokz-openrun-pro-2-earbuds-cyber-monday-2026-deal-sale"
+    },
+    {
+      "id": "8bacfb0da8d45e61",
+      "title": "You don't have to let TSA scan your face — here's what happens if you refuse",
+      "summary": "A facial scan at the airport might seem inevitable, but that's far from the case. You can opt out, almost certainly without any major repercussions.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T16:30:00Z",
+      "url": "https://www.engadget.com/2326222/tsa-facial-recognition-scan-opt-out-what-happens",
+      "image": "https://www.engadget.com/img/gallery/you-dont-have-to-let-tsa-scan-your-face-heres-what-happens-if-you-refuse/l-intro-1795492244.jpg"
+    },
+    {
+      "id": "b58470888b50ddd5",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+      "summary": "Article URL: https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/ Comments URL: https://news.ycombinator.com/item?id=50689389 Points: 191 # Comments: 50",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T16:24:27Z",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege"
+    },
+    {
+      "id": "e886d80c3ca74477",
+      "title": "The overlooked Samsung One UI setting that cleans up your screenshots",
+      "summary": "Learn how to hide the status and navigation bars in One UI screenshots on your Samsung Galaxy phone for cleaner images without manually cropping.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T16:15:00Z",
+      "url": "https://www.engadget.com/2326367/overlooked-samsung-one-ui-setting-cleans-up-screenshots",
+      "image": "https://www.engadget.com/img/gallery/the-overlooked-samsung-one-ui-setting-that-cleans-up-your-screenshots/l-intro-1795439202.jpg"
+    },
+    {
+      "id": "cf0015f8fff94b03",
+      "title": "The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off",
+      "summary": "For die-hard Amazon shoppers, the retailer’s Black Friday Week sale runs through Cyber Monday. Score discounts on our favorite (and tested) products through November 30.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T16:12:57Z",
+      "url": "https://www.wired.com/story/amazon-black-friday-deals-11-29-2026",
+      "image": "https://media.wired.com/photos/6b05be76befd568d19cd5dfe/master/pass/Amazon-Black-Friday-Deals-Are-Now-Live-Ahead-of-Thanksgiving.jpg"
+    },
+    {
+      "id": "b8e9be87f54bb385",
+      "title": "Iran reportedly used Starlink in war with US",
+      "summary": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and SpaceX imposed strict…",
+      "source": "The Verge Science",
+      "countries": [
+        "US"
+      ],
+      "category": "Science",
+      "publishedAt": "2026-11-29T16:07:29Z",
+      "url": "https://www.theverge.com/science/1045688/iran-starlink-war"
+    },
+    {
+      "id": "6b8af9bc911e45b4",
+      "title": "A portable SCTP userland stack",
+      "summary": "Article URL: https://github.com/sctplab/usrsctp Comments URL: https://news.ycombinator.com/item?id=50689083 Points: 29 # Comments: 15",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T15:51:41Z",
+      "url": "https://github.com/sctplab/usrsctp"
+    },
+    {
+      "id": "357dfc9cdadffc92",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "source": "TechCrunch",
+      "countries": [
+        "IN"
+      ],
+      "category": "Funding",
+      "publishedAt": "2026-11-29T15:36:00Z",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down"
+    },
+    {
+      "id": "d30a93a159c8a42c",
+      "title": "The best gadgets to gift the readers in your life this holiday season",
+      "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T15:04:15Z",
+      "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season"
+    },
+    {
+      "id": "ac2c5f8a209a9304",
+      "title": "I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max",
+      "summary": "Streaming apps are offering their biggest subscription deals of the year. Here’s how to take advantage.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T14:47:40Z",
+      "url": "https://www.wired.com/story/black-friday-streaming-deals-11-29-2026",
+      "image": "https://media.wired.com/photos/6b078f7e4def77197aa9f485/master/pass/The-Best-Black-Friday-Streaming-Deals.jpg"
+    },
+    {
+      "id": "fb3459097628c942",
+      "title": "I Like Working on Hard Problems",
+      "summary": "Article URL: https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems Comments URL: https://news.ycombinator.com/item?id=50688360 Points: 50 # Comments: 24",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T14:43:03Z",
+      "url": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems"
+    },
+    {
+      "id": "4fb405286ea41d23",
+      "title": "JUST Hosts Digital Skills Workshop for Teachers",
+      "summary": "Training aims to strengthen teachers' digital competencies Campus network modernisation planned with partner support Practical sessions cover smart classrooms and online teaching",
+      "source": "Digi Bangla Local",
+      "countries": [
+        "BD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T14:29:50Z",
+      "url": "https://digibanglatech.news/197072",
+      "image": "https://digibanglatech.news/uploads/images/202611/image_870x580_6b0c55e8844d3.jpg"
+    },
+    {
+      "id": "702378a0c97f48c3",
+      "title": "Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs",
+      "summary": "It’s time to shop the very best Black Friday deals on the very best tech gadgets we recommend.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T14:16:10Z",
+      "url": "https://www.wired.com/story/best-black-friday-deals-11-29-2026",
+      "image": "https://media.wired.com/photos/6b089bf933af9bd86d9db0c5/master/pass/Black-Friday-Deals.jpg"
+    },
+    {
+      "id": "d981212f3e06cf0a",
+      "title": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off",
+      "summary": "If you're due for an upgrade, you need to check out these tempting Black Friday phone deals.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T13:15:04Z",
+      "url": "https://www.wired.com/story/best-black-friday-phone-deals-11-29-26",
+      "image": "https://media.wired.com/photos/6afde765a3ba61ac1ff46232/master/pass/The-Best-Early-Black-Friday-Phone-Deals.jpg"
+    },
+    {
+      "id": "564754ff6f598626",
+      "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
+      "summary": "Bag some gifts for your kids or unleash your inner child with the best Black Friday toy deals on Lego, STEM toys, and board games.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T13:10:28Z",
+      "url": "https://www.wired.com/story/best-black-friday-toy-deals-11-29-26",
+      "image": "https://media.wired.com/photos/6b0787cf9b9296e3443e5e49/master/pass/The-Best-Black-Friday-Toy-Deals.jpg"
+    },
+    {
+      "id": "d05b9d32e5923636",
+      "title": "Your family should have a shared two-factor authentication code",
+      "summary": "Article URL: https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/ Comments URL: https://news.ycombinator.com/item?id=50687538 Points: 263 # Comments: 87",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T13:02:00Z",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code"
+    },
+    {
+      "id": "cf54b112867d5258",
+      "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
+      "summary": "Get your game on for less with these Black Friday deals on official Nintendo Switch 2 bundles and games.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T12:57:08Z",
+      "url": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-29-2026",
+      "image": "https://media.wired.com/photos/6b00a8e85e9b91466a86b55b/master/pass/The-Best-Black-Friday-Nintendo-Switch-2-Deals.jpg"
+    },
+    {
+      "id": "fdc1d65e32e35fca",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 164 # Comments: 68",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T12:51:39Z",
+      "url": "https://github.com/abedegno/borland-reborn"
+    },
+    {
+      "id": "72e08fd5d039d708",
+      "title": "Apple Black Friday Deals (2026): AirPods, iPads, MacBooks, and More",
+      "summary": "Save on AirPods, iPads, MacBooks, and tons of accessories for Black Friday.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T12:25:08Z",
+      "url": "https://www.wired.com/story/black-friday-apple-deals-11-27-2026",
+      "image": "https://media.wired.com/photos/6ac507aafaca1c452d82d6a4/master/pass/Amazon%20Prime%20Day%20Top%20Art%20102026%20Standalone%20Apple%20AirPods%20Max%202%20ILLUSTRATION%20Isadora-Ayesa%20Lima%20SOURCE%20Amazon.jpg"
+    },
+    {
+      "id": "1723ce00a4468f80",
+      "title": "How to Run Your Favorite Vintage 1990s Screensavers on Your Mac",
+      "summary": "The free app Afterglow can get those flying toasters, Looney Tunes characters, or Star Trek graphics to grace the screen of your Apple computer once again.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T12:00:00Z",
+      "url": "https://www.wired.com/story/how-to-run-vintage-1990s-screensavers-on-your-mac",
+      "image": "https://media.wired.com/photos/6b058254945816fbdeabbe98/master/pass/GettyImages-2217312540.jpg"
+    },
+    {
+      "id": "67c91c5c7bae28d4",
+      "title": "So you want to build a mainstream formally verifiable language",
+      "summary": "Article URL: https://danilafe.com/blog/verifiable_language/ Comments URL: https://news.ycombinator.com/item?id=50687017 Points: 72 # Comments: 49",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T11:37:24Z",
+      "url": "https://danilafe.com/blog/verifiable_language"
+    },
+    {
+      "id": "cfc537dcce7d74ba",
+      "title": "Mathematicians Spent Decades Making a Sandwich—Well Sort Of",
+      "summary": "Solving the graph sandwich conjecture provides a way to map out complex networks that would otherwise be nearly impossible to analyze together.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T11:30:00Z",
+      "url": "https://www.wired.com/story/mathematicians-spent-decades-making-a-sandwich-well-sort-of",
+      "image": "https://media.wired.com/photos/6b054c867982c4967c2f533c/master/pass/GraphSandwiches-crKristinaArmitage-Lede.jpg"
+    },
+    {
+      "id": "a930c53d7b5a6cc9",
+      "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
+      "summary": "Don’t want some creep filming you with smart glasses? You’re not alone. From the US to Australia, businesses and other institutions are restricting the use of smart glasses like Ray-Ban Meta specs.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T11:00:00Z",
+      "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses",
+      "image": "https://media.wired.com/photos/6b05c2e2f6b1904baf96daf8/master/pass/Security_Here%E2%80%99s%20Everywhere%20That%E2%80%99s%20Banned%20Meta%E2%80%99s%20Smartglasses.jpg"
+    },
+    {
+      "id": "ff0bf739a3767f95",
+      "title": "Solaiman Alam Wins Chief Digital Award",
+      "summary": "Solaiman Alam wins C-Suite Award 2026 Receives Chief Digital Officer honor twice",
+      "source": "Digi Bangla Local",
+      "countries": [
+        "BD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T10:51:04Z",
+      "url": "https://digibanglatech.news/197054",
+      "image": "https://digibanglatech.news/uploads/images/202611/image_870x580_6b0c1f1b35e84.jpg"
+    },
+    {
+      "id": "5e3b6c9f20fc1150",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 523 # Comments: 266",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T10:46:31Z",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+    },
+    {
+      "id": "8627bde09ffe9912",
+      "title": "Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare",
+      "summary": "For two months I have been trying, with the help of Apple, to set up and test the new kid controls in iOS 27. It’s been an ordeal.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T10:30:00Z",
+      "url": "https://www.wired.com/story/apple-new-ios-parental-controls-nightmare",
+      "image": "https://media.wired.com/photos/6b06f703968691d675d1f192/master/pass/112526-Apple%20Parental%20Contorl.jpg"
+    },
+    {
+      "id": "2189ebacaaa48401",
+      "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
+      "summary": "Many of the best laptops in Apple’s MacBook lineup are on sale ahead of Black Friday, including great discounts on the MacBook Air and MacBook Neo.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T10:25:05Z",
+      "url": "https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026",
+      "image": "https://media.wired.com/photos/6b04c7dbd465d36db5e33dd5/master/pass/_Apple-2026-MacBook-Air.jpg"
+    },
+    {
+      "id": "7dad6de62284e713",
+      "title": "Best Black Friday Espresso Machine Deals: Up to 38% Off (2026)",
+      "summary": "A Nespresso under $100, $250 off a slim De’Longhi, and more deals on machines we’d make room for on our own counters.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T10:00:00Z",
+      "url": "https://www.wired.com/story/black-friday-coffee-espresso-deals-11-29-2026",
+      "image": "https://media.wired.com/photos/6b013ceaf081739979ed6edd/master/pass/The-Best-Early-Black-Friday-Espresso-Machine-Deals-for-National-Espresso-Day.jpg"
+    },
+    {
+      "id": "288ec27459500864",
+      "title": "19 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off",
+      "summary": "Score deals on WIRED-tested headphones, laptops, and soundbars.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-29T09:53:00Z",
+      "url": "https://www.wired.com/story/black-friday-best-buy-deals-11-29-2026",
+      "image": "https://media.wired.com/photos/6b065575c1bbde0424406c60/master/pass/The-Best-Black-Friday-Tech-Deals-at-Best-Buy.jpg"
+    },
+    {
+      "id": "68d7807241eefd09",
+      "title": "BMU Launches Digital Healthcare Services",
+      "summary": "Radiology and imaging services introduce automation Pubali Bank donates a bus to BMU Self-service banking centre inaugurated at university",
+      "source": "Digi Bangla Local",
+      "countries": [
+        "BD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-11-29T08:42:46Z",
+      "url": "https://digibanglatech.news/197034",
+      "image": "https://digibanglatech.news/uploads/images/202611/image_870x580_6b0bef028be0a.jpg"
+    },
+    {
+      "id": "8dcc9e9f44f4dd88",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "summary": "Article URL: http://telecom.csail.mit.edu/judy-sammel.html Comments URL: https://news.ycombinator.com/item?id=50686078 Points: 164 # Comments: 78",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T08:37:49Z",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html"
+    },
+    {
+      "id": "bb9bd06d2ed61126",
+      "title": "87% of Asia-Pacific SMEs Face Cyber Incidents",
+      "summary": "87% of surveyed SMEs reported cybersecurity incidents. Customer and employee data remain prime targets. Businesses are strengthening security through technology and training",
+      "source": "Digi Bangla English",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Cybersecurity",
+      "publishedAt": "2026-11-29T08:05:55Z",
+      "url": "https://digibanglatech.news/197046",
+      "image": "https://digibanglatech.news/uploads/images/202611/image_870x580_6b0c1492c0231.jpg"
+    },
+    {
+      "id": "370eb9b882ae75ed",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "summary": "Article URL: https://arxiv.org/abs/2609.37693 Comments URL: https://news.ycombinator.com/item?id=50685643 Points: 206 # Comments: 58",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-11-29T06:58:25Z",
+      "url": "https://arxiv.org/abs/2609.37693"
+    },
     {
       "id": "8665b5cd57768eab",
       "title": "Meta Seeks Formal BTRC Approval for Edge PoPs, Backbone Links, and Zero-Cost Peering in Bangladesh",
@@ -421,19 +1435,6 @@
       "url": "https://blog.jsbarretto.com/post/understanding"
     },
     {
-      "id": "b881dbf01cdd6400",
-      "title": "How far can you track a Samsung SmartTag?",
-      "summary": "Samsung's SmartTag3 promises a longer tracking range than past models. Here's what that means when your stuff is nearby and when it's long gone.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T21:30:00Z",
-      "url": "https://www.engadget.com/2326052/how-far-track-samsung-smart-tag",
-      "image": "https://www.engadget.com/img/gallery/how-far-can-you-track-a-samsung-smarttag/l-intro-1795122234.jpg"
-    },
-    {
       "id": "2a6d48db73f807a5",
       "title": "The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com",
       "summary": "For Black Friday, Shop.com has deals on WIRED-tested favorites, including an expandable carry-on, a camera backpack that doubles as a laptop bag, and stretchy mesh packing cubes.",
@@ -445,6 +1446,19 @@
       "publishedAt": "2026-11-28T21:30:00Z",
       "url": "https://www.wired.com/story/peak-design-black-friday-11-28-2026",
       "image": "https://media.wired.com/photos/5eda9f04609ca7f4d4989875/master/pass/Gear-Peak-Design-Everyday-Sling-V2-6L-src-Peak-Design.jpg"
+    },
+    {
+      "id": "b881dbf01cdd6400",
+      "title": "How far can you track a Samsung SmartTag?",
+      "summary": "Samsung's SmartTag3 promises a longer tracking range than past models. Here's what that means when your stuff is nearby and when it's long gone.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-11-28T21:30:00Z",
+      "url": "https://www.engadget.com/2326052/how-far-track-samsung-smart-tag",
+      "image": "https://www.engadget.com/img/gallery/how-far-can-you-track-a-samsung-smarttag/l-intro-1795122234.jpg"
     },
     {
       "id": "e8bd01b2f10bd64f",
@@ -497,18 +1511,6 @@
       "image": "https://media.wired.com/photos/692ca453cdd972b5a0a11cff/master/pass/Newsletter_Generic%20(1).png"
     },
     {
-      "id": "79943be8d7cbc90f",
-      "title": "Infinity Vision vs. IMAX: what's the difference?",
-      "summary": "Infinity Vision is a theater certification program rather than a specific camera or film type.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T21:00:00Z",
-      "url": "https://www.engadget.com/2326046/infinity-vision-vs-imax-whats-the-difference-comparison"
-    },
-    {
       "id": "1f0f5d215addfdda",
       "title": "Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)",
       "summary": "It’s not often that buying the newest tech is also the better bargain. This is one of those times.",
@@ -544,32 +1546,6 @@
       "category": "AI",
       "publishedAt": "2026-11-28T20:45:00Z",
       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work"
-    },
-    {
-      "id": "75ca5907763fb343",
-      "title": "6 emergency gadgets you should keep in your car this winter",
-      "summary": "Having your car break down in the winter is never fun. Here are some things to keep in your ride to keep things charged, inflated, safe and warm.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T20:45:00Z",
-      "url": "https://www.engadget.com/2326043/emergency-car-gadgets-winter-essentials",
-      "image": "https://www.engadget.com/img/gallery/6-emergency-gadgets-you-should-keep-in-your-car-this-winter/l-intro-1795025781.jpg"
-    },
-    {
-      "id": "c15ca8beb5b9f47c",
-      "title": "What is the globe icon on your MacBook keyboard used for?",
-      "summary": "Wondering what the Globe key on your MacBook keyboard actually does? Learn how to use this powerful button for window tiling, emojis and hidden Mac shortcuts.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T20:30:00Z",
-      "url": "https://www.engadget.com/2326040/what-is-macbook-keyboard-globe-icon",
-      "image": "https://www.engadget.com/img/gallery/what-is-the-globe-icon-on-your-macbook-keyboard-used-for/l-intro-1795004078.jpg"
     },
     {
       "id": "04622fe5ae53c77c",
@@ -609,44 +1585,6 @@
       "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday"
     },
     {
-      "id": "45956898c2c31e54",
-      "title": "The Steam Deck's price in 2022 vs. 2026 has nearly doubled: here's why",
-      "summary": "The Steam Deck was a great deal when it launched, but even the entry-level model comes at a steep price now.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T20:15:00Z",
-      "url": "https://www.engadget.com/2326036/steam-deck-price-comparison-2022-vs-2026",
-      "image": "https://www.engadget.com/img/gallery/the-steam-decks-price-in-2022-vs-2026-has-nearly-doubled-heres-why/l-intro-1795050199.jpg"
-    },
-    {
-      "id": "2189ebacaaa48401",
-      "title": "The Best Black Friday MacBook Deals Take Up to $300 Off",
-      "summary": "Many of the best laptops in Apple’s MacBook lineup are on sale ahead of Black Friday, including great discounts on the MacBook Air and MacBook Neo.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T20:15:00Z",
-      "url": "https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026",
-      "image": "https://media.wired.com/photos/6b04c7dbd465d36db5e33dd5/master/pass/_Apple-2026-MacBook-Air.jpg"
-    },
-    {
-      "id": "e85bddad496113ad",
-      "title": "Gmail \"Send as\" ends January 2027",
-      "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 383 # Comments: 216",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T20:07:37Z",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
-    },
-    {
       "id": "a64ee33b6f6ded28",
       "title": "People are pissed about Shrek 5’s new look",
       "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post…",
@@ -657,19 +1595,6 @@
       "category": "Tech",
       "publishedAt": "2026-11-28T20:04:57Z",
       "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look"
-    },
-    {
-      "id": "60eccfd609a9f50a",
-      "title": "Using your phone to scan a barcode and identify products is surprisingly easy",
-      "summary": "Barcodes are tied to databases, so they offer reliable product details. You can scan barcodes on both Android and iPhone.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T20:00:00Z",
-      "url": "https://www.engadget.com/2326033/use-phone-scan-barcode-identify-products-surprisingly-easy",
-      "image": "https://www.engadget.com/img/gallery/using-your-phone-to-scan-a-barcode-and-identify-products-is-surprisingly-easy/l-intro-1795031599.jpg"
     },
     {
       "id": "1f27338bb0072130",
@@ -685,19 +1610,6 @@
       "image": "https://media.wired.com/photos/68b0b3aaaabb24a7fecf68ff/master/pass/Take%20$150%20off%20our%20Favorite%20GoPro.png"
     },
     {
-      "id": "ced2c166f397f827",
-      "title": "How you can spot and avoid scam ads on social media",
-      "summary": "When you see a social media ad that seems too good to be true, a few checks can help you avoid an expensive mistake.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T19:30:00Z",
-      "url": "https://www.engadget.com/2326025/spot-and-avoid-social-media-scam-ads",
-      "image": "https://www.engadget.com/img/gallery/how-you-can-spot-and-avoid-scam-ads-on-social-media/l-intro-1795104941.jpg"
-    },
-    {
       "id": "87023dadc4ce5360",
       "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
       "summary": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to…",
@@ -708,19 +1620,6 @@
       "category": "Tech",
       "publishedAt": "2026-11-28T19:15:00Z",
       "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale"
-    },
-    {
-      "id": "aaaa31363a1f527f",
-      "title": "5 Android Auto navigation apps you could be using instead of Google Maps",
-      "summary": "Google Maps isn't the only way to get around. Here are five navigation apps worth trying on Android Auto, whether you're commuting or heading somewhere new.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T19:15:00Z",
-      "url": "https://www.engadget.com/2326024/android-auto-navigation-apps-could-be-using-not-google-maps",
-      "image": "https://www.engadget.com/img/gallery/5-android-auto-navigation-apps-you-could-be-using-instead-of-google-maps/l-intro-1795095095.jpg"
     },
     {
       "id": "7a2399c4dfdfc2d6",
@@ -736,42 +1635,16 @@
       "image": "https://media.wired.com/photos/6945849bed16db374076daad/master/pass/Deal%20JBL%20Flip%207%20Bluetooth%20Speaker%20top%20art%20122025%20SOURCE%20Amazon.jpg"
     },
     {
-      "id": "f05415da2584ffbd",
-      "title": "These settings can adjust your Samsung phone's display to your liking",
-      "summary": "Samsung makes great displays, but Galaxy phones ship with display settings throttled. You can adjust settings to maximize performance or battery life.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T19:00:00Z",
-      "url": "https://www.engadget.com/2326026/adjust-samsung-phone-display-settings",
-      "image": "https://www.engadget.com/img/gallery/these-settings-can-adjust-your-samsung-phones-display-to-your-liking/l-intro-1795472771.jpg"
-    },
-    {
       "id": "bac1777f48c1ef94",
       "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
       "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users…",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "countries": [
         "WORLD"
       ],
-      "category": "Tech",
+      "category": "AI",
       "publishedAt": "2026-11-28T18:54:58Z",
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
-    },
-    {
-      "id": "327e4bf0b1198f72",
-      "title": "The safest way to eject a stuck disc from your PS5",
-      "summary": "Discs getting stuck in your PS5 is no fun, since you can't switch to another game. You can reclaim the disc by following a short process carefully.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T18:45:00Z",
-      "url": "https://www.engadget.com/2326022/how-to-eject-stuck-disc-from-ps5",
-      "image": "https://www.engadget.com/img/gallery/the-safest-way-to-eject-a-stuck-disc-from-your-ps5/l-intro-1795107645.jpg"
     },
     {
       "id": "f5b69dfa5b77c34f",
@@ -787,19 +1660,6 @@
       "image": "https://media.wired.com/photos/6a823658a0ec4702efa7eaf3/master/pass/Review-(2026)--CookUnity-Prepared-Delivery-Meals.jpg"
     },
     {
-      "id": "bf06e07b7984aec2",
-      "title": "Why your tablet speakers sound muffled (and how to fix them)",
-      "summary": "Poor sound can make watching videos on your tablet frustrating. Learn how to narrow down what's causing the problem and what you might be able to do about it.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T18:30:00Z",
-      "url": "https://www.engadget.com/2326018/tablet-speaker-muffled-sound-fix",
-      "image": "https://www.engadget.com/img/gallery/why-your-tablet-speakers-sound-muffled-and-how-to-fix-them/l-intro-1795094334.jpg"
-    },
-    {
       "id": "c6644893ef2781f5",
       "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
       "summary": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget. The discount extends…",
@@ -810,68 +1670,6 @@
       "category": "Tech",
       "publishedAt": "2026-11-28T18:15:00Z",
       "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale"
-    },
-    {
-      "id": "9e85d974659463d4",
-      "title": "How do scammers get your email address in the first place?",
-      "summary": "If you've gotten phishing emails, you may wonder how your address got out there for scammers to use.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T18:15:00Z",
-      "url": "https://www.engadget.com/2317549/how-scammers-get-your-email-address",
-      "image": "https://www.engadget.com/img/gallery/how-do-scammers-get-your-email-address-in-the-first-place/l-intro-1794839987.jpg"
-    },
-    {
-      "id": "8e2b980d0a687cc1",
-      "title": "The Reason NVIDIA's First GPU Was So Iconic",
-      "summary": "NVIDIA's first GPU was the start of a major graphics card revolution.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T18:00:00Z",
-      "url": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic",
-      "image": "https://www.engadget.com/img/gallery/the-reason-nvidias-first-gpu-was-so-iconic/l-intro-1795430161.jpg"
-    },
-    {
-      "id": "88f49af7a85faae3",
-      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-      "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive Comments URL: https://news.ycombinator.com/item?id=50680175 Points: 188 # Comments: 119",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T17:53:53Z",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive"
-    },
-    {
-      "id": "0911cae9dbb8d9b0",
-      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-      "summary": "Article URL: https://cs.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50680168 Points: 262 # Comments: 49",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T17:53:02Z",
-      "url": "https://cs.stanford.edu/~knuth/moratorium.html"
-    },
-    {
-      "id": "3333c1f13706c6d2",
-      "title": "Patrick Collison you are WRONG about street furniture!!!",
-      "summary": "Article URL: https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture Comments URL: https://news.ycombinator.com/item?id=50680129 Points: 78 # Comments: 58",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T17:49:13Z",
-      "url": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture"
     },
     {
       "id": "7c875fdd7738d5e8",
@@ -899,57 +1697,6 @@
       "image": "https://media.wired.com/photos/6aff45858b074d85bf38a65e/master/pass/Wake-Up,-The-Hatch-Sleep-Clock-Is-on-Sale-Ahead-of-Black-Friday.jpg"
     },
     {
-      "id": "1c7ad15401d2aefc",
-      "title": "The race is not inevitable",
-      "summary": "Article URL: https://ryo.lu/journal/the-race-is-not-inevitable Comments URL: https://news.ycombinator.com/item?id=50680085 Points: 101 # Comments: 69",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T17:45:23Z",
-      "url": "https://ryo.lu/journal/the-race-is-not-inevitable"
-    },
-    {
-      "id": "7efe4109abd125e7",
-      "title": "Apple Passwords vs. Google Password Manager: How are they different?",
-      "summary": "See where Apple Passwords and Google Password Manager differ across iOS and macOS, and figure out which password manager makes more sense for your devices.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T17:45:00Z",
-      "url": "https://www.engadget.com/2326006/apple-passwords-vs-google-password-manager-differences",
-      "image": "https://www.engadget.com/img/gallery/apple-passwords-vs-google-password-manager-how-are-they-different/l-intro-1795100046.jpg"
-    },
-    {
-      "id": "fb228e7aa23840ca",
-      "title": "How to access the hidden developer menu on your Apple TV",
-      "summary": "Your Apple TV has a hidden menu most owners never open. A short detour through its settings shows what lives inside and whether any of it is worth a tap.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T17:30:00Z",
-      "url": "https://www.engadget.com/2326005/how-to-access-apple-tv-hidden-developer-menu",
-      "image": "https://www.engadget.com/img/gallery/how-to-access-the-hidden-developer-menu-on-your-apple-tv/l-intro-1795108452.jpg"
-    },
-    {
-      "id": "bf97641482d99018",
-      "title": "NASA is sending a first-of-its-kind space crop growing system to the ISS",
-      "summary": "Ohalo III, NASA's new crop production rig for space, is heading to the ISS for testing.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T17:15:22Z",
-      "url": "https://www.engadget.com/2330042/nasa-is-sending-a-first-of-its-kind-space-crop-growing-system-to-the-iss",
-      "image": "https://www.engadget.com/img/gallery/nasa-is-sending-a-first-of-its-kind-space-crop-growing-system-to-the-iss/l-intro-1795885943.jpg"
-    },
-    {
       "id": "2631e0cd86cdea5e",
       "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
       "summary": "Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend double that on a phone that folds in half. But let’s turn back…",
@@ -960,56 +1707,6 @@
       "category": "Tech",
       "publishedAt": "2026-11-28T17:15:00Z",
       "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale"
-    },
-    {
-      "id": "8f94a540a327119a",
-      "title": "5 Whoop alternatives worth considering for health & fitness tracking",
-      "summary": "Whoop's screenless, lightweight band comes with a costly subscription. These alternatives track similar data without the commitment.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T17:15:00Z",
-      "url": "https://www.engadget.com/2328180/whoop-alternatives-worth-considering-health-fitness-tracking",
-      "image": "https://www.engadget.com/img/gallery/5-whoop-alternatives-worth-considering-for-health-fitness-tracking/l-intro-1795034563.jpg"
-    },
-    {
-      "id": "f8e3441f206c089c",
-      "title": "Why did Android change the name of its Smart Lock feature?",
-      "summary": "Android renamed Smart Lock to Extend Unlock. Here's why that name better reflects how the feature operates and how it differs from Watch Unlock.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T17:15:00Z",
-      "url": "https://www.engadget.com/2326003/why-android-change-name-smart-lock-feature",
-      "image": "https://www.engadget.com/img/gallery/why-did-android-change-the-name-of-its-smart-lock-feature/l-intro-1795108502.jpg"
-    },
-    {
-      "id": "c91abd1b36ac053f",
-      "title": "Computer Disease (2020)",
-      "summary": "Article URL: https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/ Comments URL: https://news.ycombinator.com/item?id=50679708 Points: 233 # Comments: 89",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T17:12:25Z",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease"
-    },
-    {
-      "id": "f49ea70a92b0f848",
-      "title": "1984 Hosting services are currently being brought back online",
-      "summary": "Article URL: https://1984.hosting/ Comments URL: https://news.ycombinator.com/item?id=50679698 Points: 14 # Comments: 4",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T17:11:34Z",
-      "url": "https://1984.hosting/"
     },
     {
       "id": "ded57717d25aceb2",
@@ -1023,32 +1720,6 @@
       "publishedAt": "2026-11-28T17:11:02Z",
       "url": "https://digibanglatech.news/197007",
       "image": "https://digibanglatech.news/uploads/images/202611/image_870x580_6b0bb33ae1a98.jpg"
-    },
-    {
-      "id": "899d540a19921649",
-      "title": "A perk of buying gadgets from Anker's official store instead of Amazon",
-      "summary": "You can get everything you need from Anker on Amazon, but there are good reasons to buy directly from the company as well.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T17:00:00Z",
-      "url": "https://www.engadget.com/2326001/buy-anker-gadgets-official-store-benefits-not-amazon",
-      "image": "https://www.engadget.com/img/gallery/a-perk-of-buying-gadgets-from-ankers-official-store-instead-of-amazon/l-intro-1795121304.jpg"
-    },
-    {
-      "id": "b444208962ccd5b2",
-      "title": "Car speakers rattling? Try these fixes before calling a mechanic",
-      "summary": "Rattling speakers may need to be replaced, but they also could be rattling for very benign reasons. Here are things to check.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T16:45:00Z",
-      "url": "https://www.engadget.com/2326000/car-speakers-rattling-fixes-before-calling-mechanic",
-      "image": "https://www.engadget.com/img/gallery/car-speakers-rattling-try-these-fixes-before-calling-a-mechanic/l-intro-1795113207.jpg"
     },
     {
       "id": "8fe761b3b83a67d4",
@@ -1076,31 +1747,6 @@
       "image": "https://digibanglatech.news/uploads/images/202611/image_870x580_6b0b1da07a1f9.jpg"
     },
     {
-      "id": "dd9556ec868cf7df",
-      "title": "5 cool Amazon Echo Show features you shouldn't overlook",
-      "summary": "Amazon announced its new lineup of Echo devices and smart features. These are the ones we're most excited about.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T16:30:00Z",
-      "url": "https://www.engadget.com/2325994/cool-amazon-echo-show-features-shouldnt-overlook",
-      "image": "https://www.engadget.com/img/gallery/5-cool-amazon-echo-show-features-you-shouldnt-overlook/l-intro-1795196154.jpg"
-    },
-    {
-      "id": "bfefe6730e2b263b",
-      "title": "The Last Thing They Said",
-      "summary": "Article URL: https://socialhome.network/content/31594834 Comments URL: https://news.ycombinator.com/item?id=50679130 Points: 34 # Comments: 9",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T16:20:35Z",
-      "url": "https://socialhome.network/content/31594834"
-    },
-    {
       "id": "118eb9f4eb8533a0",
       "title": "Here’s what other Verge readers bought during Black Friday",
       "summary": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major factor, unsurprisingly, but for the holidays, some people care more about novelty above all else. They just…",
@@ -1123,18 +1769,6 @@
       "category": "Tech",
       "publishedAt": "2026-11-28T16:04:47Z",
       "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices"
-    },
-    {
-      "id": "ccbba792834f2d30",
-      "title": "Silently degrading the model's capabilities is sabotage",
-      "summary": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 791 # Comments: 319",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T15:55:54Z",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
     },
     {
       "id": "0e02b30924b5871a",
@@ -1160,30 +1794,6 @@
       "publishedAt": "2026-11-28T15:13:00Z",
       "url": "https://digibanglatech.news/196978",
       "image": "https://digibanglatech.news/uploads/images/202611/image_870x580_6b0b005e2d971.jpg"
-    },
-    {
-      "id": "7894c64dc70e906c",
-      "title": "Physics Breakthrough Simulator",
-      "summary": "Article URL: https://pages.ethanmdavidson.com/ai-physics-breakthrough Comments URL: https://news.ycombinator.com/item?id=50678273 Points: 121 # Comments: 37",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T14:52:45Z",
-      "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough"
-    },
-    {
-      "id": "76558e8afd9d2338",
-      "title": "Google will soon share Android developers' addresses publicly",
-      "summary": "Article URL: https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/ Comments URL: https://news.ycombinator.com/item?id=50678026 Points: 106 # Comments: 70",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T14:23:44Z",
-      "url": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly"
     },
     {
       "id": "bc191fbd64dceca4",
@@ -1234,43 +1844,6 @@
       "publishedAt": "2026-11-28T13:38:34Z",
       "url": "https://digibanglatech.news/196980",
       "image": "https://digibanglatech.news/uploads/images/202611/image_870x580_6b0b02e44d006.jpg"
-    },
-    {
-      "id": "574d7c65207354b2",
-      "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
-      "summary": "Article URL: https://github.com/MVS-sysgen/sysgen Comments URL: https://news.ycombinator.com/item?id=50677302 Points: 36 # Comments: 13",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T13:17:39Z",
-      "url": "https://github.com/MVS-sysgen/sysgen"
-    },
-    {
-      "id": "3943e7576c939fda",
-      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-      "summary": "TLDR : Atkinson Hyperlegible Mono alternative Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle…",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T12:50:15Z",
-      "url": "https://scriptor-pro.github.io/luciole-mono"
-    },
-    {
-      "id": "2f0a53a31b57f8eb",
-      "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
-      "summary": "Bag some gifts for your kids or unleash your inner child with the best Black Friday toy deals on Lego, STEM toys, and board games.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-28T12:49:46Z",
-      "url": "https://www.wired.com/story/best-black-friday-toy-deals-11-28-26",
-      "image": "https://media.wired.com/photos/6b0787cf9b9296e3443e5e49/master/pass/The-Best-Black-Friday-Toy-Deals.jpg"
     },
     {
       "id": "fd4881dc41e20299",
@@ -1325,55 +1898,6 @@
       "image": "https://media.wired.com/photos/6b057e3f74d3321439b6c95a/master/pass/GettyImages-2274928644.jpg"
     },
     {
-      "id": "699839fb3828135a",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "summary": "Article URL: https://malspark.com/blog/malicious-gguf-models-hugging-face/ Comments URL: https://news.ycombinator.com/item?id=50676752 Points: 196 # Comments: 58",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T11:57:04Z",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face"
-    },
-    {
-      "id": "9664a77cd54aa398",
-      "title": "Audible removes download option for purchased audiobooks",
-      "summary": "Article URL: https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks Comments URL: https://news.ycombinator.com/item?id=50676723 Points: 1287 # Comments: 479",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T11:51:27Z",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
-    },
-    {
-      "id": "6883534b81e937fb",
-      "title": "Farewell",
-      "summary": "Article URL: https://github.com/p-e-w/heretic/issues/601 Comments URL: https://news.ycombinator.com/item?id=50676672 Points: 888 # Comments: 371",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T11:42:26Z",
-      "url": "https://github.com/p-e-w/heretic/issues/601"
-    },
-    {
-      "id": "cf25d5969dc3b450",
-      "title": "Best Black Friday Nintendo Switch 2 Deals (2026): Up to $50 Off Bundles, Games, Accessories",
-      "summary": "Get your game on for less with these Black Friday deals on official Nintendo Switch 2 bundles and games.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-28T11:33:21Z",
-      "url": "https://www.wired.com/story/best-black-friday-nintendo-switch-deals-11-28-2026",
-      "image": "https://media.wired.com/photos/6b00a8e85e9b91466a86b55b/master/pass/The-Best-Black-Friday-Nintendo-Switch-2-Deals.jpg"
-    },
-    {
       "id": "d8f394fdb3aaf500",
       "title": "Swift Saw the Secrets of Space Before Falling to Earth",
       "summary": "Designed for a two-year mission, the Neil Gehrels Swift Observatory saw thousands of gamma-ray bursts and stars being torn apart by black holes over 22 years before burning up in Earth’s atmosphere.",
@@ -1398,147 +1922,6 @@
       "publishedAt": "2026-11-28T10:50:44Z",
       "url": "https://www.wired.com/story/black-friday-robot-vacuum-deals-11-28-2026",
       "image": "https://media.wired.com/photos/6affa2c5fc894cda63c23f38/master/pass/Roborock%E2%80%99s-Early-Black-Friday-Sale-Isn%E2%80%99t-One-to-Miss.jpg"
-    },
-    {
-      "id": "82d791fb8b445f86",
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "summary": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 741 # Comments: 250",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T10:37:40Z",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
-    },
-    {
-      "id": "35102df7aa1a954b",
-      "title": "29 Best Black Friday Deals Under $100 (2026)",
-      "summary": "Here are the best Black Friday discounts we’ve found so far on WIRED-tested gear.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-28T10:25:39Z",
-      "url": "https://www.wired.com/story/best-black-friday-deals-under-100-11-28-2026",
-      "image": "https://media.wired.com/photos/6b0657c48c678381572b588c/master/pass/The-Best-Black-Friday-Deals-for-$100-or-Less.jpg"
-    },
-    {
-      "id": "a88939824f9e5aea",
-      "title": "I Found the 26 Best Black Friday Tech Deals, Up to 50% Off (2026)",
-      "summary": "Why pay more? The best Black Friday tech deals offer deep discounts on great WIRED-tested gear.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-28T10:09:03Z",
-      "url": "https://www.wired.com/story/best-black-friday-tech-deals-11-28-26",
-      "image": "https://media.wired.com/photos/6b0784832e9a38bd4c1cef5d/master/pass/The-Best-Black-Friday-Tech-Deals.jpg"
-    },
-    {
-      "id": "af96d5149f1d22a7",
-      "title": "Dark Matter Might Have Its Own Periodic Table of Invisible Particles",
-      "summary": "Although it remains within the realm of theoretical physics, a new study hints at a parallel chemistry that would force us to rethink how we organize the fundamental components of the universe.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-28T10:00:00Z",
-      "url": "https://www.wired.com/story/dark-matter-might-have-its-own-periodic-table-of-invisible-particles",
-      "image": "https://media.wired.com/photos/6b04aba0e023ca8b0962d3b3/master/pass/1651920033"
-    },
-    {
-      "id": "c6e613b428db9bfc",
-      "title": "Diablo II",
-      "summary": "Article URL: https://www.filfre.net/2026/11/diablo-ii/ Comments URL: https://news.ycombinator.com/item?id=50676199 Points: 185 # Comments: 74",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T09:54:19Z",
-      "url": "https://www.filfre.net/2026/11/diablo-ii"
-    },
-    {
-      "id": "1e3444bb2967824a",
-      "title": "I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max",
-      "summary": "Streaming apps are offering their biggest subscription deals of the year. Here’s how to take advantage.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-28T09:32:04Z",
-      "url": "https://www.wired.com/story/black-friday-streaming-deals-11-28-2026",
-      "image": "https://media.wired.com/photos/6b078f7e4def77197aa9f485/master/pass/The-Best-Black-Friday-Streaming-Deals.jpg"
-    },
-    {
-      "id": "3bf220945d48af31",
-      "title": "Best Kindle and E-Reader Black Friday Deals (2026): Up to $180 Off",
-      "summary": "Whether you’re shopping for a new Kindle or looking to break free from Amazon’s ecosystem, Black Friday is one of the best times to shop for a new e-reader.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-28T09:15:38Z",
-      "url": "https://www.wired.com/story/best-kindle-ereader-black-friday-deals-11-28-2026",
-      "image": "https://media.wired.com/photos/6b065cf9cc0f89d6f7338ba8/master/pass/The-Best-Black-Friday-Kindle-Deals-(and-Other-E-Readers,-Too!).jpg"
-    },
-    {
-      "id": "70e5a834e006fdc6",
-      "title": "Best Black Friday Espresso Machine Deals: Up to 38% Off (2026)",
-      "summary": "A Nespresso under $100, $250 off a slim De’Longhi, and more deals on machines we’d make room for on our own counters.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-28T08:58:38Z",
-      "url": "https://www.wired.com/story/black-friday-coffee-espresso-deals-11-28-2026",
-      "image": "https://media.wired.com/photos/6b013ceaf081739979ed6edd/master/pass/The-Best-Early-Black-Friday-Espresso-Machine-Deals-for-National-Espresso-Day.jpg"
-    },
-    {
-      "id": "af96b588a60539d8",
-      "title": "20 Best Black Friday Headphone Deals (2026): Up to 57% Off",
-      "summary": "Get up to 57 percent off some of my favorite headphones and earbuds from Apple, Sony, Nothing, and more.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T08:43:46Z",
-      "url": "https://www.wired.com/story/black-friday-headphone-deals-11-28-26",
-      "image": "https://media.wired.com/photos/6af7d0c3d135dcb52741f5c1/master/pass/The-Best-Early-Black-Friday-Headphone-Deals.jpg"
-    },
-    {
-      "id": "deeaa997bb5f782f",
-      "title": "The 18 Best Black Friday TV Deals (2026): Up to 60% Off",
-      "summary": "The best Black Friday TV deals are here. Snag up to 60 percent off some of the best WIRED-tested TVs from TCL, Samsung, Hisense, and more ahead of the holidays.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-28T08:29:25Z",
-      "url": "https://www.wired.com/story/best-black-friday-tv-deals-11-28-2026",
-      "image": "https://media.wired.com/photos/6af63561cf6e4fa5fe151274/master/pass/The-Best-Early-Black-Friday-TV-Deals.jpg"
-    },
-    {
-      "id": "aaf92eb3aaad4114",
-      "title": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off",
-      "summary": "If you're due for an upgrade, you need to check out these tempting Black Friday phone deals.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-28T08:20:03Z",
-      "url": "https://www.wired.com/story/best-black-friday-phone-deals-11-28-26",
-      "image": "https://media.wired.com/photos/6afde765a3ba61ac1ff46232/master/pass/The-Best-Early-Black-Friday-Phone-Deals.jpg"
     },
     {
       "id": "98be6a877e816947",
@@ -1593,71 +1976,6 @@
       "image": "https://digibanglatech.news/uploads/images/202611/image_870x580_6b0a7ed439bd4.jpg"
     },
     {
-      "id": "8877d1d22e66923e",
-      "title": "Walmart Promo Codes: 20% Off for November 2026",
-      "summary": "Score $10 off with our Walmart promo codes and coupon, and shop flash deals up to 65% off today.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-28T06:00:00Z",
-      "url": "https://www.wired.com/story/top-walmart-promo-codes",
-      "image": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg"
-    },
-    {
-      "id": "6d9e976077a6eed4",
-      "title": "Govee Discount Codes and Deals: 30% Off",
-      "summary": "New to Govee? Get a $5 coupon on your first purchase just for signing up.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-28T06:00:00Z",
-      "url": "https://www.wired.com/story/govee-discount-code",
-      "image": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg"
-    },
-    {
-      "id": "ea3ba8d6473e4faa",
-      "title": "Motley Fool Promo Code: $200 Off on Stock Advisor November 2026",
-      "summary": "Scale your portfolio for less with these verified The Motley Fool membership discounts, stock advisor promo codes, and Epic Bundle deals.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-28T06:00:00Z",
-      "url": "https://www.wired.com/story/the-motley-fool-promo-code",
-      "image": "https://media.wired.com/photos/67b63b9b7d355db73b38e0c2/master/pass/WIRED-Coupons-R2_11.png"
-    },
-    {
-      "id": "e67208ab31041cae",
-      "title": "Corsair Discount Code: Up to 50% Off for November 2026",
-      "summary": "Upgrade your gaming setup or PC build for less with these verified Corsair coupon codes, student discounts, and refurbished deals.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-28T06:00:00Z",
-      "url": "https://www.wired.com/story/corsair-coupon",
-      "image": "https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png"
-    },
-    {
-      "id": "199ea7a214a4f6ef",
-      "title": "Zoro Coupon Codes: 20% Off November 2026",
-      "summary": "Find the best Zoro coupon codes, deals, and free shipping offers to save big on industrial equipment, tools, and supplies in November 2026.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-28T06:00:00Z",
-      "url": "https://www.wired.com/story/zoro-promo-code",
-      "image": "https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg"
-    },
-    {
       "id": "69179d50709a960b",
       "title": "Researchers Build 'EliTac' Touch-Sensitive Robot Inspired by Elephant Trunks",
       "summary": "Researchers from King's College London and JAIST develop 'EliTac' robot inspired by elephant trunks. Combines soft silicone skin, …",
@@ -1669,18 +1987,6 @@
       "publishedAt": "2026-11-28T04:12:09Z",
       "url": "https://digibanglatech.news/196993",
       "image": "https://digibanglatech.news/uploads/images/202611/image_870x580_6b0b188e64f06.jpg"
-    },
-    {
-      "id": "1c749128592cff73",
-      "title": "Knuth: Moratorium on Error Reports",
-      "summary": "Article URL: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html Comments URL: https://news.ycombinator.com/item?id=50674452 Points: 468 # Comments: 232",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T03:49:21Z",
-      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html"
     },
     {
       "id": "8ac90c21a0303d22",
@@ -1705,30 +2011,6 @@
       "category": "Tech",
       "publishedAt": "2026-11-28T03:28:32Z",
       "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas"
-    },
-    {
-      "id": "807ee205622074b4",
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "summary": "Article URL: https://unkernel.dev Comments URL: https://news.ycombinator.com/item?id=50674218 Points: 534 # Comments: 141",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-28T03:19:20Z",
-      "url": "https://unkernel.dev/"
-    },
-    {
-      "id": "117a0da82d3c2270",
-      "title": "We found 60-odd Black Friday deals we love for $100 or less",
-      "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your savings to take advantage of some of the better Black Friday deals we’ve…",
-      "source": "The Verge",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-28T01:30:00Z",
-      "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026"
     },
     {
       "id": "ac0ee698ab46bb9b",
@@ -1937,18 +2219,6 @@
       "publishedAt": "2026-11-27T16:36:11Z",
       "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj19T-kU1dmVfKt2PtUQ2I25MGovj8kmv6lMkk6inlif4yLeezJS4kVRTvsARL5UkpTT66jYru6k2b5bmWfjjlkmG4JznSKmkmd4ldXcyxTw3xsU5nP6_jxfWMw9thW37m5usfr-eWAZBHq6bPuS613CIx9XgWxPcSVFcZVgz_9tWd5Nu8YWAxexuqcVPrN/s1600/data.jpg"
-    },
-    {
-      "id": "08a3c52229b003f3",
-      "title": "You can grab a 12-pack of Zepath’s rechargeable AA batteries for just $24",
-      "summary": "If you’re picking up any gifts that require AA batteries, it’s not a bad idea to buy a set you can keep using long after the holidays. Thankfully, you can currently get a 12-pack of Zepath’s rechargeable 3,000mWh AAs on Amazon with a charger for $23.99 ($8…",
-      "source": "The Verge",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-27T15:30:00Z",
-      "url": "https://www.theverge.com/gadgets/1043272/zepath-rechargeable-aa-batteries-black-friday-2026-deal-sale"
     },
     {
       "id": "1d140bb3b26b0663",
@@ -2281,18 +2551,6 @@
       "image": "https://digibanglatech.news/uploads/images/202611/image_870x580_6b096aeac8681.jpg"
     },
     {
-      "id": "db806ae0be60040d",
-      "title": "Netflix’s coziest show has made a very quiet return",
-      "summary": "The bigger Netflix gets, the easier it is to miss stuff. This is true of all digital platforms, of course, but it's especially true of Netflix of late, as the streaming service's lineup now also includes a growing library of reality shows, live-programming…",
-      "source": "The Verge",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-26T21:00:00Z",
-      "url": "https://www.theverge.com/entertainment/1043489/midnight-diner-season3"
-    },
-    {
       "id": "33b3d08d99aeb285",
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
       "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
@@ -2342,18 +2600,6 @@
       "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years"
     },
     {
-      "id": "b7095d70f93168da",
-      "title": "The Garmin Forerunner 265S is down to $300, its best price of the year",
-      "summary": "The Forerunner 265S may not be the newest or flashiest Garmin, but it’s one that I’ve always loved most in testing. For runners with smaller wrists, it fits nicely. The battery life is pretty good thanks in part to its OLED touchscreen. When I reviewed it a…",
-      "source": "The Verge",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-26T19:00:00Z",
-      "url": "https://www.theverge.com/gadgets/1042483/garmin-forerunner-265s-fitness-tracker-wearable-deal-sale-black-friday"
-    },
-    {
       "id": "35562237e1c0b23f",
       "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
       "summary": "Ford enters the World Endurance Championship in 2027 with the new prototype.",
@@ -2365,30 +2611,6 @@
       "publishedAt": "2026-11-26T18:00:29Z",
       "url": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Ford-GT41-and-GT40_06-1152x648.jpg"
-    },
-    {
-      "id": "0b8d021f35916d51",
-      "title": "The MacBook Neo is receiving a rare $100 discount for Black Friday",
-      "summary": "If you’re looking for a new laptop or a gift for the student in your life, you can save $100 on the MacBook Neo at several retailers, in both storage sizes and all four colors. The 256GB model is currently discounted to $599.99 at Amazon and Costco, while…",
-      "source": "The Verge",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-11-26T17:07:00Z",
-      "url": "https://www.theverge.com/gadgets/1035932/apple-macbook-neo-black-friday-2026-deal-sale"
-    },
-    {
-      "id": "ad78321ace868025",
-      "title": "Android app developers will soon have to share their address publicly",
-      "summary": "Independent Android app developers are worried about their privacy after Google announced that from next year many of them will be required to share a phone number and address publicly. The policy change is intended to meet European Union regulations under…",
-      "source": "The Verge",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-11-26T17:06:24Z",
-      "url": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu"
     },
     {
       "id": "4983d19c38d48eff",
@@ -2403,30 +2625,6 @@
       "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone"
     },
     {
-      "id": "41ae633c6584dee9",
-      "title": "The best Black Friday deals we’ve already found",
-      "summary": "The countdown to Black Friday is on, and many discounts have already arrived. Although the shopping holiday isn’t officially until tomorrow, November 27th, retailers are already dropping early deals on some of our favorite tech. Of course, with prices rising…",
-      "source": "The Verge",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-26T16:55:00Z",
-      "url": "https://www.theverge.com/gadgets/1028991/black-friday-best-early-deals-2026"
-    },
-    {
-      "id": "046ea33a313a0f1b",
-      "title": "Federal judge blocks the FCC from reviewing ABC’s licenses early",
-      "summary": "US District Judge Loren AliKhan has blocked the Federal Communications Commission from conducting an early review of ABC's broadcast licenses in a preliminary injunction, and rejected its efforts to dismiss ABC's First Amendment lawsuit. ABC has accused the…",
-      "source": "The Verge",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-26T16:38:00Z",
-      "url": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block"
-    },
-    {
       "id": "7aa896c7cb490e59",
       "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
       "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
@@ -2437,18 +2635,6 @@
       "category": "AI",
       "publishedAt": "2026-11-26T16:00:00Z",
       "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue"
-    },
-    {
-      "id": "f12382e734d6ef9c",
-      "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Black Friday",
-      "summary": "Black Friday isn’t just a good time to save on a new TV but also a chance to spend less on what you watch on it. The shopping holiday often brings steep streaming discounts, and this year is no exception, with some streamers offering more than 50 percent…",
-      "source": "The Verge",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-26T16:00:00Z",
-      "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026"
     },
     {
       "id": "5ed43dd4518ff86f",
@@ -2884,11 +3070,11 @@
       "id": "c3986ed0d71a9c0f",
       "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
       "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "countries": [
         "WORLD"
       ],
-      "category": "Tech",
+      "category": "AI",
       "publishedAt": "2026-11-25T19:54:57Z",
       "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it"
     },
@@ -2920,7 +3106,7 @@
       "id": "71a07b1df043fc19",
       "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
       "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "countries": [
         "WORLD"
       ],
@@ -2932,7 +3118,7 @@
       "id": "cfeb4b9eaea011d1",
       "title": "1Password said hackers broke into its internal systems, but customer passwords are safe",
       "summary": "The password manager maker said an attacker gained access to an employee's corporate account and took some information about customers.",
-      "source": "TechCrunch",
+      "source": "TechCrunch Security",
       "countries": [
         "WORLD"
       ],
@@ -2970,11 +3156,11 @@
       "id": "fd3eea6ab732b725",
       "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
       "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "countries": [
         "US"
       ],
-      "category": "Tech",
+      "category": "AI",
       "publishedAt": "2026-11-25T18:11:46Z",
       "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york"
     },
@@ -3006,7 +3192,7 @@
       "id": "f57028a3c9a21999",
       "title": "DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers",
       "summary": "U.S. prosecutors accused the former executive of defrauding victims of ransomware by paying the hackers, charging victims more, and pocketing the difference.",
-      "source": "TechCrunch",
+      "source": "TechCrunch Security",
       "countries": [
         "WORLD"
       ],
@@ -3018,11 +3204,11 @@
       "id": "628d3c512960bc42",
       "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
       "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "countries": [
         "WORLD"
       ],
-      "category": "Tech",
+      "category": "AI",
       "publishedAt": "2026-11-25T17:35:58Z",
       "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats"
     },
@@ -3771,11 +3957,11 @@
       "id": "977f9f016cc6ca5b",
       "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
       "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data.",
-      "source": "TechCrunch AI",
+      "source": "TechCrunch Startups",
       "countries": [
         "WORLD"
       ],
-      "category": "AI",
+      "category": "Startups",
       "publishedAt": "2026-11-24T21:19:52Z",
       "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself"
     },
@@ -4330,196 +4516,6 @@
       "publishedAt": "2026-11-24T12:02:00Z",
       "url": "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiOJqhOn7t8wd3NeMCWVCg9xmusuRJmZuaePaCbKTif2XsPpPhu0fR1NwQncA4y-wAMmLOzylBZ3ebd9f4G8F6K54sUdnZ2cTn6yPq1RgAKrh4lSX3y1Ll8LIywXkDyVXItUuUGS4sy0BVUMhwXPvOZGdxhvwnd55_OvjOVnh2CfnAeURMVcmafuFgJlQ/s1600/windows.net.jpg"
-    },
-    {
-      "id": "446e0a68acf81067",
-      "title": "2027 SOC Budget Reset: 5 Priorities to Cut Costs and Reduce Cyber Risk",
-      "summary": "What if your biggest SOC budget problem isn't how much you spend, but how much analyst time you lose? According to ANY.RUN's estimates, SOC teams could recover 450 analyst hours per 1,000 investigated alerts through faster threat analysis and IOC research…",
-      "source": "The Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Cybersecurity",
-      "publishedAt": "2026-11-24T12:01:54Z",
-      "url": "https://thehackernews.com/2026/11/2027-soc-budget-reset-5-priorities-to.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifgNbpx-KISiy12Rp8KNb5ElWQADJtyC7fLFuLFCc7WzbOjCP5CmU2dPyuwhq5kRSQP5lOuwwFhvZovILCzeMgaSes8APbVabNVpJB71EC56WrojqqLU-tjIr2MFDPK8fMHnu-dx35G-p6btlQb1xU16c8IPrY4cs0k8t1pufSHgp74Y5HtqiAVk4A1QI/s1600/2027.jpg"
-    },
-    {
-      "id": "e80f6ff9a249b485",
-      "title": "Ukraine sinks Russian warship, strikes cargo ships from Mediterranean to Baltic",
-      "summary": "Russian missile corvette latest casualty as Ukraine strikes back in war at sea.",
-      "source": "Ars Technica",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-24T12:00:57Z",
-      "url": "https://arstechnica.com/gadgets/2026/11/ukraines-sea-drones-blow-up-russian-warship-in-benghazi-operation",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/merkury-fire_benghazi-libya_20261122_054739_ssc4_rgb_flat_50cm_1920px_logo_geo-1152x648.jpg"
-    },
-    {
-      "id": "9d5310ffa952f96e",
-      "title": "Bcomp secures €20 million from EIB to scale flax fibre-based alternatives to carbon fibre, glass fibre and plastics",
-      "summary": "Bcomp, a Fribourg-based CleanTech startup specialising in high-performance bio-based materials, has secured €20 million from the European Investment Bank (EIB) to build a high-volume manufacturing plant in the Romanian city of Timișoara and continue research…",
-      "source": "EU-Startups",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Startups",
-      "publishedAt": "2026-11-24T11:34:52Z",
-      "url": "https://www.eu-startups.com/2026/11/bcomp-secures-e20-million-from-eib-to-scale-flax-fibre-based-alternatives-to-carbon-fibre-glass-fibre-and-plastics"
-    },
-    {
-      "id": "d64a6f51a4eb0dd6",
-      "title": "Data centers are getting their own natural gas power plants",
-      "summary": "One of the biggest roadblocks to starting up a data center is getting approval to connect to the electric grid—a wait that could last as long as a decade. Some developers aren’t willing to wait and are instead opting to build their own off-grid, or…",
-      "source": "MIT Technology Review",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Science",
-      "publishedAt": "2026-11-24T11:00:00Z",
-      "url": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas"
-    },
-    {
-      "id": "47c6e40ac66c9d3b",
-      "title": "Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets",
-      "summary": "Norway's National Security Authority (NSM) has disclosed that it became aware of a security vulnerability in Microsoft's Azure API Management (APIM) that has affected multiple businesses in the country, including energy companies Equinor and Skagerak Energi…",
-      "source": "The Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Cybersecurity",
-      "publishedAt": "2026-11-24T10:44:49Z",
-      "url": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSM2FAnf9UEb3Do4v-r8AEBpoI8byXOrHgng-eRjEyudSf0hiKMpymmDiK_NLTxYuzXdtrWvMrBzY9qmLqDo31r3JOpVefOQxLE77gdkoOAYMkCK__-Bc-AJoWg-8nEOEVjcY6SswkzLbCfYl6kK9clg6xXw3xginWqIwnMxBUaS6wgPKVVwXZNhZA5G85/s1600/azure-ms.jpg"
-    },
-    {
-      "id": "1e7b26b7e4bfa983",
-      "title": "Dutch AI chipmaker Axelera in talks to raise $400M and EU subsidies to take on Nvidia",
-      "summary": "Dutch AI semiconductor startup Axelera AI is in talks to raise an additional $400 million to expand its…",
-      "source": "Tech Funding News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Funding",
-      "publishedAt": "2026-11-24T10:35:00Z",
-      "url": "https://techfundingnews.com/dutch-ai-chipmaker-axelera-in-talks-to-raise-400m-and-eu-subsidies-to-take-on-nvidia",
-      "image": "https://techfundingnews.com/wp-content/uploads/2026/11/Axelera-AI-team-.jpg"
-    },
-    {
-      "id": "1c14eb17acb00501",
-      "title": "UK spinout Tagomics raises $13M for a blood-based drug safety test",
-      "summary": "Tagomics, a University of Birmingham spinout founded in July 2020, is a cancer diagnostics company. Pharma companies are…",
-      "source": "Tech Funding News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Funding",
-      "publishedAt": "2026-11-24T10:25:38Z",
-      "url": "https://techfundingnews.com/tagomics-raises-13m-seed-extension-drug-safety-blood-test",
-      "image": "https://techfundingnews.com/wp-content/uploads/2026/11/Tagomics-team.png"
-    },
-    {
-      "id": "464ce520e8d6708f",
-      "title": "CrowdStrike to acquire Zscaler in $43.9B deal, the biggest cybersecurity acquisition on record",
-      "summary": "CrowdStrike has agreed to acquire Zscaler in a $43.9 billion deal, the biggest cybersecurity acquisition on record, as…",
-      "source": "Tech Funding News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Funding",
-      "publishedAt": "2026-11-24T10:17:58Z",
-      "url": "https://techfundingnews.com/crowdstrike-to-acquire-zscaler-in-43-9b-deal-the-biggest-cybersecurity-acquisition-on-record",
-      "image": "https://techfundingnews.com/wp-content/uploads/2026/11/CrowdStrike-.jpg"
-    },
-    {
-      "id": "0ea6011bab9f24a6",
-      "title": "Global consultation shapes cyber law reforms",
-      "summary": "Government prioritises security alongside fundamental rights Development partners welcome judicial approval for journalist arrests Recommendations seek safeguards for content blocking and journalism",
-      "source": "Digi Bangla Local",
-      "countries": [
-        "BD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-11-24T09:51:20Z",
-      "url": "https://digibanglatech.news/196601",
-      "image": "https://digibanglatech.news/uploads/images/202611/image_870x580_6b057004cf472.jpg"
-    },
-    {
-      "id": "95b9265ae3be1dc5",
-      "title": "Amsterdam’s Good Heat raises €2 million to replace industrial gas-fired steam boilers with heat batteries",
-      "summary": "Good Heat, an Amsterdam-based startup that delivers zero-carbon heat as a service to industrial heat users, has raised €2 million to support its growing project pipeline. The round is led by SET Ventures, Europe’s leading energy VC, with participation from…",
-      "source": "EU-Startups",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Startups",
-      "publishedAt": "2026-11-24T09:00:10Z",
-      "url": "https://www.eu-startups.com/2026/11/amsterdams-good-heat-raises-e2-million-to-replace-industrial-gas-fired-steam-boilers-with-heat-batteries"
-    },
-    {
-      "id": "0c4fc644a3279d88",
-      "title": "Good Heat snaps €2M to replace industrial gas boilers with heat batteries it owns and operates",
-      "summary": "In late 2024, Bauke van Gent asked Rondo, Antora, and other thermal storage companies for a budget so…",
-      "source": "Tech Funding News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Funding",
-      "publishedAt": "2026-11-24T09:00:00Z",
-      "url": "https://techfundingnews.com/good-heat-raises-2m-industrial-heat-batteries",
-      "image": "https://techfundingnews.com/wp-content/uploads/2026/11/Good-Heat-co-founders.png"
-    },
-    {
-      "id": "63045753ac008998",
-      "title": "WHMCS SQL Injection Could Expose Customer Data and Admin Password Hashes without Login",
-      "summary": "A flaw in WHMCS's shopping cart, the billing and automation platform many web hosting companies use to run their businesses, could allow anyone on the internet to retrieve customer records and administrator password hashes from an installation's database. No…",
-      "source": "The Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Cybersecurity",
-      "publishedAt": "2026-11-24T08:34:20Z",
-      "url": "https://thehackernews.com/2026/11/whmcs-sql-injection-flaw-could-expose.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgK7wXAof6nH7PDC5-3qxXZJgJvZODTjQcrWFOjO8jeb9yGkK6bUkzm27MzMy5n0S_Xywsj0npu_F0FmQ4JcKxPXNEoezLrpKoSStaYK4Ww46QUuzySTeQnnzcIXs_NADunlqeyuMIl5Wm5PKWc3c0JyNmYPxfbInIWx2tfosieI_QS_e4PX-JILlLH-1U/s1600/hosting.jpg"
-    },
-    {
-      "id": "2d975af36b30405a",
-      "title": "ILS raises $11M Series A co-led by Aquiline and BlackFin to expand legaltech platform for private funds",
-      "summary": "Intelligent Legal Solutions (ILS), a London-based legaltech company behind the ProVision platform, has raised $11 million in a…",
-      "source": "Tech Funding News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Funding",
-      "publishedAt": "2026-11-24T08:30:00Z",
-      "url": "https://techfundingnews.com/ils-raises-11m-series-a-co-led-by-aquiline-and-blackfin-to-expand-legaltech-platform-for-private-funds",
-      "image": "https://techfundingnews.com/wp-content/uploads/2026/11/ILS-founders-.jpg"
-    },
-    {
-      "id": "42eb97d319ba186c",
-      "title": "Frankfurt-based CommerzVentures closes €50 million Fund IV, betting on early-stage FinTech and AI",
-      "summary": "CommerzVentures, a Frankfurt-based specialist venture capital firm focused on financial services, has closed its fourth fund at €50 million. The fourth fund — CommerzVentures IV (Fund IV) — is anchored by Commerzbank and is deliberately smaller than its…",
-      "source": "EU-Startups",
-      "countries": [
-        "DE"
-      ],
-      "category": "Startups",
-      "publishedAt": "2026-11-24T08:09:41Z",
-      "url": "https://www.eu-startups.com/2026/11/frankfurt-based-commerzventures-closes-e50-million-fund-iv-betting-on-early-stage-fintech-and-ai"
-    },
-    {
-      "id": "c216843d5302f087",
-      "title": "Adyen’s co-founder Pieter van der Does to retire as Co-CEO; Ingo Uytdehaage to become sole CEO",
-      "summary": "Pieter van der Does, co-founder and Co-CEO of Dutch Fintech Adyen, is stepping down from his executive role after 20 years at the helm of one of Europe’s most prominent technology companies. In an announcement on 23 November 2026, marking Adyen’s 20th…",
-      "source": "EU-Startups",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Startups",
-      "publishedAt": "2026-11-24T06:27:55Z",
-      "url": "https://www.eu-startups.com/2026/11/adyens-co-founder-pieter-van-der-does-to-retire-as-co-ceo-ingo-uytdehaage-to-become-sole-ceo"
     }
   ]
 }
