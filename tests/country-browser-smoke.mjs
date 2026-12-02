@@ -48,12 +48,17 @@ async function eventually(label,fn,max=15000){
  while(Date.now()-start<max){if(chromeError)throw chromeError;const v=await fn();if(v)return v;await sleep(100);}
  throw Error("Timed out waiting for "+label);
 }
+let navigation=0;
 async function page(route){
  stage="Navigate "+route;
- const nav=await cmd("Page.navigate",{url:url+route});
+ const token=String(++navigation);
+ const nav=await cmd("Page.navigate",{url:url+route+"?__qa="+token});
  if(nav.errorText)throw Error(nav.errorText);
- // Wait for the new document and country UI, not external images or fonts.
- await eventually(stage,()=>js('location.pathname==='+JSON.stringify(route)+'&&document.readyState!=="loading"&&!!document.querySelector("#country-edition-select")'));
+ // A unique navigation token prevents a stale document satisfying the next wait.
+ await eventually(stage,async()=>{
+  try{return await js('location.pathname==='+JSON.stringify(route)+'&&new URLSearchParams(location.search).get("__qa")==='+JSON.stringify(token)+'&&document.readyState!=="loading"&&!!document.querySelector("#country-edition-select")');}
+  catch(e){if(/execution context|context with specified id|inspected target navigated/i.test(e.message))return false;throw e;}
+ });
 }
 async function homepageReady(){
  stage="Homepage news render";
