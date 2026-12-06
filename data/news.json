@@ -1,14 +1,704 @@
 {
-  "generatedAt": "2026-12-06T07:36:39Z",
+  "generatedAt": "2026-12-06T20:33:07Z",
   "status": "live",
   "successfulFeeds": 21,
   "totalFeeds": 24,
   "articleCount": 360,
   "articles": [
     {
+      "id": "506897dade422ccd",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-06T20:29:22Z",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes"
+    },
+    {
+      "id": "1c98627341431d2f",
+      "title": "Why you should never dock your Nintendo Switch 2 without a screen protector",
+      "summary": "The Switch 2 is a big upgrade over the original model, but can still fall victim to scratches in a similar way.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T20:15:00Z",
+      "url": "https://www.engadget.com/2334412/nintendo-switch-2-docking-without-screen-protector-warning",
+      "image": "https://www.engadget.com/img/gallery/why-you-should-never-dock-your-nintendo-switch-2-without-a-screen-protector/l-intro-1796258140.jpg"
+    },
+    {
+      "id": "5428d9fbc2754239",
+      "title": "Don't throw away your old security cameras – use them to deter burglars instead",
+      "summary": "Making your home an unlikely burglary target involves several layers, which decommissioned cameras can be a part of.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T20:00:00Z",
+      "url": "https://www.engadget.com/2334399/dont-throw-away-old-security-cameras-use-deter-burglars",
+      "image": "https://www.engadget.com/img/gallery/dont-throw-away-your-old-security-cameras-use-them-to-deter-burglars-instead/l-intro-1796256360.jpg"
+    },
+    {
+      "id": "01e99fd402e11b88",
+      "title": "What the different cloud icons mean on your Mac files",
+      "summary": "Apple doesn't do a great job of explaining what all the cloud icons mean in Finder, but they give you important clues about the cloud status of your files.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T19:45:00Z",
+      "url": "https://www.engadget.com/2334385/cloud-icons-on-mac-files-meaning",
+      "image": "https://www.engadget.com/img/gallery/what-the-different-cloud-icons-mean-on-your-mac-files/l-intro-1796254150.jpg"
+    },
+    {
+      "id": "fff7644b188099c9",
+      "title": "The state with the most operational data centers probably isn't where you think",
+      "summary": "One state is home to far more data centers than any other. Learn what drew them there and what residents and lawmakers are saying about it now.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T19:30:00Z",
+      "url": "https://www.engadget.com/2334329/state-with-most-data-centers-virginia",
+      "image": "https://www.engadget.com/img/gallery/the-state-with-the-most-operational-data-centers-probably-isnt-where-you-think/l-intro-1796249950.jpg"
+    },
+    {
+      "id": "1a4f910000a9030e",
+      "title": "Five fitness tracker alternatives for those looking to ditch their Fitbit",
+      "summary": "Fitbit is hardly the only good option on the market now.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T19:15:00Z",
+      "url": "https://www.engadget.com/2334324/fitness-tracker-alternatives-to-ditch-fitbit",
+      "image": "https://www.engadget.com/img/gallery/five-fitness-tracker-alternatives-for-those-looking-to-ditch-their-fitbit/l-intro-1796249801.jpg"
+    },
+    {
+      "id": "2d5f451276cd678e",
+      "title": "Apple could build an App Store for AI agents",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "AI",
+      "publishedAt": "2026-12-06T19:11:59Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+    },
+    {
+      "id": "21f1e75dfdad51ff",
+      "title": "6 old tech habits you can finally let go of",
+      "summary": "Some of these common device-related habits can actually make it more difficult for your devices to operate smoothly.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T19:00:00Z",
+      "url": "https://www.engadget.com/2334273/old-tech-habits-you-can-let-go-of",
+      "image": "https://www.engadget.com/img/gallery/6-old-tech-habits-you-can-finally-let-go-of/l-intro-1796247240.jpg"
+    },
+    {
+      "id": "c97bee3a3abb1256",
+      "title": "How to cancel your SiriusXM account",
+      "summary": "Canceling SiriusXM doesn't have to be a hassle. Learn which route fits your situation and how to avoid paying for one more month you won't use.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T18:45:00Z",
+      "url": "https://www.engadget.com/2334233/how-to-cancel-siriusxm-account",
+      "image": "https://www.engadget.com/img/gallery/how-to-cancel-your-siriusxm-account/l-intro-1796245792.jpg"
+    },
+    {
+      "id": "6374c56a313a745f",
+      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "summary": "Article URL: https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/ Comments URL: https://news.ycombinator.com/item?id=50786310 Points: 16 # Comments: 20",
+      "source": "Hacker News",
+      "countries": [
+        "JP"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-06T18:38:33Z",
+      "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306"
+    },
+    {
+      "id": "c7c9c99d91128001",
+      "title": "Here's why your emails might be going to spam (and how you can fix it)",
+      "summary": "Your emails could be landing in spam without you ever knowing. Learn why filters flag messages and what can help your emails reach the inbox.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T18:30:00Z",
+      "url": "https://www.engadget.com/2334168/why-emails-go-to-spam-how-to-fix",
+      "image": "https://www.engadget.com/img/gallery/heres-why-your-emails-might-be-going-to-spam-and-how-you-can-fix-it/l-intro-1796243698.jpg"
+    },
+    {
+      "id": "ead0e370247757cf",
+      "title": "The uncredited father of the CD has died",
+      "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encoded music and remove cracks and…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-06T18:25:27Z",
+      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died"
+    },
+    {
+      "id": "37725d93649aeb0d",
+      "title": "Why plugging in your laptop always gives the best gaming performance",
+      "summary": "Gaming on battery sounds convenient until your laptop starts to struggle. Learn why it happens and when playing unplugged can still be worth it.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T18:15:00Z",
+      "url": "https://www.engadget.com/2334046/why-laptops-need-plugged-in-best-gaming-performance",
+      "image": "https://www.engadget.com/img/gallery/why-plugging-in-your-laptop-always-gives-the-best-gaming-performance/l-intro-1796241201.jpg"
+    },
+    {
+      "id": "4584e587c3eab927",
+      "title": "The reasons why you shouldn't set your video doorbell to record longer",
+      "summary": "It's all about the storage (and other things.)",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T18:00:00Z",
+      "url": "https://www.engadget.com/2334109/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer",
+      "image": "https://www.engadget.com/img/gallery/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer/l-intro-1796240703.jpg"
+    },
+    {
+      "id": "5b66d2c902a48d1e",
+      "title": "How to schedule a text on your iPhone using the send later feature",
+      "summary": "As long as both you and the recipient are on iPhones, you can queue a text up 14 days ahead of time. You can even edit or cancel it as you please.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T17:45:00Z",
+      "url": "https://www.engadget.com/2334029/how-to-schedule-text-on-iphone-send-later-feature",
+      "image": "https://www.engadget.com/img/gallery/how-to-schedule-a-text-on-your-iphone-using-the-send-later-feature/l-intro-1796144622.jpg"
+    },
+    {
+      "id": "204c9deb418e2e03",
+      "title": "How fast can you break an elliptic curve?",
+      "summary": "Article URL: https://ecdlp.live/ Comments URL: https://news.ycombinator.com/item?id=50785772 Points: 126 # Comments: 30",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-06T17:44:04Z",
+      "url": "https://ecdlp.live/"
+    },
+    {
+      "id": "83ede7a1ceddb04f",
+      "title": "Which Windows laptop is most similar to the MacBook Pro?",
+      "summary": "This Windows machine can go toe-to-toe with Apple's latest MBP when it comes to display quality and battery life, but still lags in one key aspect.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T17:30:00Z",
+      "url": "https://www.engadget.com/2334027/which-windows-laptop-similar-to-macbook-pro",
+      "image": "https://www.engadget.com/img/gallery/which-windows-laptop-is-most-similar-to-the-macbook-pro/l-intro-1796143535.jpg"
+    },
+    {
+      "id": "fc31618b140d4cbd",
+      "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+      "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+      "source": "Ars Technica",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-06T17:29:12Z",
+      "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/vought4-1152x648-1796576342.jpg"
+    },
+    {
+      "id": "acdc81f6f3f93367",
+      "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+      "summary": "Article URL: https://opsh.dev/ Comments URL: https://news.ycombinator.com/item?id=50785564 Points: 20 # Comments: 11",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-06T17:20:26Z",
+      "url": "https://opsh.dev/"
+    },
+    {
+      "id": "87cd99b8967c7dcf",
+      "title": "The pros and cons of buying a larger TV",
+      "summary": "A huge TV may be great for watch parties, video games and action movies, but there is such a thing as a television that's too big for your space.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T17:15:00Z",
+      "url": "https://www.engadget.com/2333880/pros-cons-buying-larger-tv",
+      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-buying-a-larger-tv/l-intro-1796231446.jpg"
+    },
+    {
+      "id": "df58cd0364f80ffd",
+      "title": "10 useful Samsung Galaxy Modes and Routines you're probably not using",
+      "summary": "Don't waste time on boring, repetitive tasks when your Samsung phone can customize itself and take actions based on what you're doing.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T17:15:00Z",
+      "url": "https://www.engadget.com/2330842/samsung-galaxy-phone-useful-modes-routines",
+      "image": "https://www.engadget.com/img/gallery/10-useful-samsung-galaxy-modes-and-routines-youre-probably-not-using/l-intro-1795202508.jpg"
+    },
+    {
+      "id": "4346a676d698d15a",
+      "title": "Mid-conversation system instructions in the Gemini API",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/ Comments URL: https://news.ycombinator.com/item?id=50785466 Points: 62 # Comments: 18",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-06T17:08:35Z",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
+    },
+    {
+      "id": "e1b226ceba425f04",
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-06T17:05:00Z",
+      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis"
+    },
+    {
+      "id": "15dd289643d0022b",
+      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+      "summary": "Article URL: https://artie.com/careers Comments URL: https://news.ycombinator.com/item?id=50785408 Points: 0 # Comments: 0",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-06T17:04:06Z",
+      "url": "https://artie.com/careers"
+    },
+    {
+      "id": "03961585c4a1246a",
+      "title": "3 ways you can put an old monitor to good use",
+      "summary": "Repurposing that old computer monitor not only cuts down on electronic waste, but it can also help you be more productive as a second screen.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T17:00:00Z",
+      "url": "https://www.engadget.com/2333877/good-uses-for-old-monitor",
+      "image": "https://www.engadget.com/img/gallery/3-ways-you-can-put-an-old-monitor-to-good-use/l-intro-1796233053.jpg"
+    },
+    {
+      "id": "e82be6126b78f7e6",
+      "title": "Don't throw out your old PC power supply — do this instead",
+      "summary": "If you're the type who knows what an Arduino board is, the power supply in that PC you're about to dismantle could be part of your next project.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T16:45:00Z",
+      "url": "https://www.engadget.com/2333733/dont-throw-out-old-power-supply-do-this-instead",
+      "image": "https://www.engadget.com/img/gallery/dont-throw-out-your-old-pc-power-supply-do-this-instead/l-intro-1796163306.jpg"
+    },
+    {
+      "id": "f5a99fe173c931f5",
+      "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+      "summary": "Article URL: https://issei.space/blog/kindle-paperwhite-5th-gen-2026/ Comments URL: https://news.ycombinator.com/item?id=50785178 Points: 51 # Comments: 36",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-06T16:38:31Z",
+      "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026"
+    },
+    {
+      "id": "d41c1bffcfa1219b",
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "summary": "Article URL: https://cactuscompute.com/blog/mirage Comments URL: https://news.ycombinator.com/item?id=50785139 Points: 40 # Comments: 10",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-06T16:35:19Z",
+      "url": "https://cactuscompute.com/blog/mirage"
+    },
+    {
+      "id": "4a2e47593504bf01",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Startups",
+      "publishedAt": "2026-12-06T16:32:36Z",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible"
+    },
+    {
+      "id": "0ffc79a8d1555ba3",
+      "title": "Project Gutenberg stuck offline after vandal turns book pages into link farm",
+      "summary": "Article URL: https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326 Comments URL: https://news.ycombinator.com/item?id=50785118 Points: 82 # Comments: 31",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-06T16:32:32Z",
+      "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326"
+    },
+    {
+      "id": "70395122031292a2",
+      "title": "3 easy smart home gadget upgrades you can set up in one day",
+      "summary": "These quick and relatively painless house upgrades can make a big difference when it comes to convenience and safety.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T16:30:00Z",
+      "url": "https://www.engadget.com/2333741/smart-home-gadget-upgrades-setup-in-one-day",
+      "image": "https://www.engadget.com/img/gallery/3-easy-smart-home-gadget-upgrades-you-can-set-up-in-one-day/l-intro-1796232604.jpg"
+    },
+    {
+      "id": "37a15557d782a080",
+      "title": "YouTube is demonetizing AI music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-06T16:21:15Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+    },
+    {
+      "id": "b41ac3545b2253de",
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "summary": "Article URL: https://www.dogatekin.com/blog/zurich-cryptogram/ Comments URL: https://news.ycombinator.com/item?id=50785014 Points: 256 # Comments: 41",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-06T16:20:37Z",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram"
+    },
+    {
+      "id": "2ec63df20ef8084b",
+      "title": "Watch China's Tianwen-2 space probe pluck a sample from the surface of an asteroid",
+      "summary": "China has become the third country to pull off this kind of feat.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T16:20:16Z",
+      "url": "https://www.engadget.com/2337303/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid",
+      "image": "https://www.engadget.com/img/gallery/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/l-intro-1796573932.jpg"
+    },
+    {
+      "id": "1cd818da703dcd8f",
+      "title": "What your old Android phone is actually worth (and where to sell it)",
+      "summary": "Wondering what that old Android in your drawer could fetch? See what popular Samsung and Pixel phones sell for and where to sell or trade in yours.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T16:15:00Z",
+      "url": "https://www.engadget.com/2333701/android-phone-how-much-its-worth-where-to-sell",
+      "image": "https://www.engadget.com/img/gallery/what-your-old-android-phone-is-actually-worth-and-where-to-sell-it/l-intro-1796229820.jpg"
+    },
+    {
+      "id": "15836b6a47a7b08c",
+      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "summary": "Article URL: https://hy.tencent.ai/research/hymath?langVersion=en Comments URL: https://news.ycombinator.com/item?id=50784883 Points: 598 # Comments: 225",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-06T16:04:41Z",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+    },
+    {
+      "id": "05db621734591391",
+      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-06T16:00:00Z",
+      "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats"
+    },
+    {
+      "id": "169e42eaf7b99122",
+      "title": "You can keep your private pictures hidden with Google Photos' Locked Folder",
+      "summary": "This folder is protected by your phone's login passcode or Google password.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T16:00:00Z",
+      "url": "https://www.engadget.com/2333688/hide-private-pictures-with-google-photos-locked-folder",
+      "image": "https://www.engadget.com/img/gallery/you-can-keep-your-private-pictures-hidden-with-google-photos-locked-folder/l-intro-1796231198.jpg"
+    },
+    {
+      "id": "4b0282cec2e3b7db",
+      "title": "Dhaka University Plans AI, Sports Science Departments",
+      "summary": "Two new departments are under preliminary consideration. Three disaster and climate entities may be merged. Names, staffing and infrastructure plans remain undecided.",
+      "source": "Digi Bangla English",
+      "countries": [
+        "BD"
+      ],
+      "category": "Science",
+      "publishedAt": "2026-12-06T15:47:24Z",
+      "url": "https://digibanglatech.news/197784",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b15ba33ea169.jpg"
+    },
+    {
+      "id": "1340e8f9aae7659f",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "summary": "Article URL: https://twitter.com/ns123abc/status/2128911006709457268 Comments URL: https://news.ycombinator.com/item?id=50784182 Points: 289 # Comments: 157",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-06T14:46:23Z",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268"
+    },
+    {
+      "id": "290ceb91964241e5",
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "summary": "Article URL: https://blog.everstrike.io/mt-gox-repayment-timeline/ Comments URL: https://news.ycombinator.com/item?id=50784058 Points: 166 # Comments: 92",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-06T14:28:54Z",
+      "url": "https://blog.everstrike.io/mt-gox-repayment-timeline"
+    },
+    {
+      "id": "b1e95c059f8c69ce",
+      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T14:00:00Z",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review"
+    },
+    {
+      "id": "a433a1cb678b1666",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 455 # Comments: 207",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-06T13:36:11Z",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+    },
+    {
+      "id": "070c60c7599b03f5",
+      "title": "There are too many yearly app recaps",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-06T13:00:00Z",
+      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many"
+    },
+    {
+      "id": "fa35f42c0d18d90a",
+      "title": "An Antikythera Field Trip",
+      "summary": "Article URL: https://analogue.press/p/an-antikythera-field-trip Comments URL: https://news.ycombinator.com/item?id=50783448 Points: 59 # Comments: 9",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-06T12:57:20Z",
+      "url": "https://analogue.press/p/an-antikythera-field-trip"
+    },
+    {
+      "id": "619778b05e1ce62f",
+      "title": "Local models are good enough now",
+      "summary": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 424 # Comments: 356",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-06T12:32:50Z",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
+    },
+    {
+      "id": "456d0f031d40a36f",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "source": "Ars Technica",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-06T12:15:42Z",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg"
+    },
+    {
+      "id": "25187c8352bb32f8",
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-06T12:00:00Z",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
+      "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg"
+    },
+    {
+      "id": "5e099775ac42ce17",
+      "title": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated",
+      "summary": "These portable heaters will heat a room quickly, quietly, and safely.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-06T11:30:00Z",
+      "url": "https://www.wired.com/gallery/the-best-space-heaters",
+      "image": "https://media.wired.com/photos/6b130f94b3df1e6e4a7f3d83/master/pass/The-Best-Space-Heaters-for-Portable-Warmth.jpg"
+    },
+    {
+      "id": "d31a3933b69126ec",
+      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+      "summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T11:05:00Z",
+      "url": "https://www.wired.com/review/akai-mpc-sample",
+      "image": "https://media.wired.com/photos/6b130e45cfff6bd3b7898cd6/master/pass/Review--Akai-Professional-MPC-Sample-Standalone-Sampler.jpg"
+    },
+    {
+      "id": "c0a2da62a7966c81",
+      "title": "Global Smartphone Brand vivo Celebrates 9 Years in Bangladesh",
+      "summary": "vivo Bangladesh marks 9th anniversary on December 6 since its 2017 launch Imaging milestones include ZEISS partnership, gimbal stabilization, and 200MP camera …",
+      "source": "Digi Bangla Local",
+      "countries": [
+        "BD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-06T10:58:01Z",
+      "url": "https://digibanglatech.news/197748",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b155a3a4ccbe.jpg"
+    },
+    {
+      "id": "a67188de40440ff3",
+      "title": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed",
+      "summary": "Astronomers have largely ignored the interstellar medium, but new research shows that this matter between stars—long assumed to be inert—is constantly changing.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-06T10:30:00Z",
+      "url": "https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed",
+      "image": "https://media.wired.com/photos/6b0fee200f68a2c8b8582e86/master/pass/Mapping-ISM-cr.NASA-Lede.jpg"
+    },
+    {
+      "id": "2b3f5a7da313dd8b",
+      "title": "IT Minister Inspects Mobile Network Setup at Third Terminal",
+      "summary": "Minister inspects Teletalk-implemented mobile network at HSIA Third Terminal Networks of Grameenphone, Robi, Banglalink, and Teletalk active at terminal",
+      "source": "Digi Bangla Local",
+      "countries": [
+        "BD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-06T10:15:52Z",
+      "url": "https://digibanglatech.news/197736",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b1542f818561.jpg"
+    },
+    {
+      "id": "105c18707eabc25b",
+      "title": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond",
+      "summary": "The biologist saw creatures he never expected to encounter and, in some cases, didn’t even recognize—thriving in a vibrant ecosystem despite being surrounded by concrete.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-06T10:00:00Z",
+      "url": "https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond",
+      "image": "https://media.wired.com/photos/6b13424f1b7b568cd5ab6141/master/pass/Climate-Desk-Science-Home-Depot-Thumbnail.jpg"
+    },
+    {
+      "id": "2b62da49872c716e",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 271 # Comments: 128",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-06T07:53:47Z",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m"
+    },
+    {
       "id": "e967b2d6fe9d742f",
       "title": "Minisign 2 Is Here",
-      "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 4 # Comments: 0",
+      "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 183 # Comments: 21",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -32,7 +722,7 @@
     {
       "id": "8716eaf93dc3ca3a",
       "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 54 # Comments: 13",
+      "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 385 # Comments: 129",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -80,7 +770,7 @@
     {
       "id": "d54e10d2ce1b1b31",
       "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 164 # Comments: 36",
+      "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 387 # Comments: 118",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -128,7 +818,7 @@
     {
       "id": "0125f82617943e2f",
       "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 104 # Comments: 34",
+      "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 310 # Comments: 108",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -429,19 +1119,6 @@
       "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction"
     },
     {
-      "id": "d1b3466045c54125",
-      "title": "Stop accidentally triggering Siri by changing these accessibility settings",
-      "summary": "Siri can be over-eager to help, but there are ways to make sure it only wakes up when you say the right phrase.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T21:00:00Z",
-      "url": "https://www.engadget.com/2332136/reduce-siri-accidental-triggers-accessibility-settings",
-      "image": "https://www.engadget.com/img/gallery/stop-accidentally-triggering-siri-by-changing-these-accessibility-settings/l-intro-1796138661.jpg"
-    },
-    {
       "id": "059cb6c328773e79",
       "title": "Cryptography rumors are getting more specific",
       "summary": "Article URL: https://www.johndcook.com/blog/2026/12/05/dlp-attack/ Comments URL: https://news.ycombinator.com/item?id=50777765 Points: 178 # Comments: 124",
@@ -466,19 +1143,6 @@
       "url": "https://www.theverge.com/tech/1050940/yo-social-app-back"
     },
     {
-      "id": "c10b29f1d39a67c1",
-      "title": "Why the Raspberry Pi 5 now costs three times its launch price",
-      "summary": "Why the 16GB Raspberry Pi 5 costs over 3x its launch price after a year of rises driven by AI-fueled memory shortages that haven't eased.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T20:45:00Z",
-      "url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase",
-      "image": "https://www.engadget.com/img/gallery/why-the-raspberry-pi-5-now-costs-three-times-its-launch-price/l-intro-1796136259.jpg"
-    },
-    {
       "id": "46f61d842503b95b",
       "title": "Fortnite launches its ‘next era’ with a new way to play",
       "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show…",
@@ -489,19 +1153,6 @@
       "category": "Tech",
       "publishedAt": "2026-12-05T20:33:04Z",
       "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"
-    },
-    {
-      "id": "d3142579960845da",
-      "title": "5 iPhone 18 Pro Max features that can come in handy while traveling",
-      "summary": "There's more here than just a bigger battery.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T20:30:00Z",
-      "url": "https://www.engadget.com/2331687/travel-handy-features-iphone-18-pro-max",
-      "image": "https://www.engadget.com/img/gallery/5-iphone-18-pro-max-features-that-can-come-in-handy-while-traveling/l-intro-1796064458.jpg"
     },
     {
       "id": "56f5d3074b53602f",
@@ -529,32 +1180,6 @@
       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
     },
     {
-      "id": "d52fdbc68f4eee1e",
-      "title": "VRM is not VRAM, but both are crucial for your computer",
-      "summary": "Computing is full of acronyms, some of which are close enough to cause confusion. But VRM and VRAM, despite their similar names, are very different.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T20:15:00Z",
-      "url": "https://www.engadget.com/2332068/vrm-vs-vram-crucial-computer-parts",
-      "image": "https://www.engadget.com/img/gallery/vrm-is-not-vram-but-both-are-crucial-for-your-computer/l-intro-1796095525.jpg"
-    },
-    {
-      "id": "3cc1eed77e31b5f4",
-      "title": "How is the Amazon Echo Time different from the rest of the lineup?",
-      "summary": "Amazon's Echo Time wants to wake you up at the right moment. Here's what sets it apart from other Echo devices and who should think about buying one.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T20:00:00Z",
-      "url": "https://www.engadget.com/2332037/what-makes-amazon-echo-time-different",
-      "image": "https://www.engadget.com/img/gallery/how-is-the-amazon-echo-time-different-from-the-rest-of-the-lineup/l-intro-1796076926.jpg"
-    },
-    {
       "id": "5eba77a44ffc04eb",
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
       "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they…",
@@ -567,95 +1192,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
     },
     {
-      "id": "150c42e1879d82a2",
-      "title": "4 easy ways to reduce your daily screen time",
-      "summary": "Your devices have a lot of ways to waste your time, but there are settings and practical changes you can use to get this under control.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T19:45:00Z",
-      "url": "https://www.engadget.com/2332017/easy-ways-reduce-daily-screen-time",
-      "image": "https://www.engadget.com/img/gallery/4-easy-ways-to-reduce-your-daily-screen-time/l-intro-1796134639.jpg"
-    },
-    {
-      "id": "21020efe8fdc510b",
-      "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
-      "summary": "US security agencies sounded the alarm earlier this week about threats to current cryptographic systems.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T19:44:38Z",
-      "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption",
-      "image": "https://www.engadget.com/img/gallery/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/l-intro-1796499255.jpg"
-    },
-    {
-      "id": "e78807b5697078d3",
-      "title": "The need for at least a third mobile OS option",
-      "summary": "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 224 # Comments: 158",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-05T19:30:07Z",
-      "url": "https://blog.ovalerio.net/archives/3359"
-    },
-    {
-      "id": "ef6a250cda79ad64",
-      "title": "3 smart home gadgets that can make winter a bit easier",
-      "summary": "Remote controls and energy efficiency help take the edge off the winter chill.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T19:30:00Z",
-      "url": "https://www.engadget.com/2331752/smart-home-gadgets-for-winter-ease",
-      "image": "https://www.engadget.com/img/gallery/3-smart-home-gadgets-that-can-make-winter-a-bit-easier/l-intro-1796081172.jpg"
-    },
-    {
-      "id": "13b6cd2a24aa0064",
-      "title": "This Nintendo Switch 2 controller is a treat for Pokémon Pokopia fans",
-      "summary": "If you've ever wanted your Switch controller to look like the shapeshifting protagonist of Pokémon Pokopia, this PowerA gamepad is available now.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T19:15:00Z",
-      "url": "https://www.engadget.com/2331701/nintendo-switch-2-new-controller-pokemon-pokopia-fans",
-      "image": "https://www.engadget.com/img/gallery/this-nintendo-switch-2-controller-is-a-treat-for-pokmon-pokopia-fans/l-intro-1796062363.jpg"
-    },
-    {
-      "id": "e8f0a4315c6880ed",
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 69 # Comments: 5",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-05T19:12:56Z",
-      "url": "https://dreamstation.systems/personal/dkimdebian.html"
-    },
-    {
-      "id": "9c1851830cd7a5ea",
-      "title": "What you should look for when buying workout headphones",
-      "summary": "AirPods may not be the most secure choice for your daily run.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T19:00:00Z",
-      "url": "https://www.engadget.com/2331684/workout-headphones-buying-guide",
-      "image": "https://www.engadget.com/img/gallery/what-you-should-look-for-when-buying-workout-headphones/l-intro-1795901655.jpg"
-    },
-    {
       "id": "a1f1ba25014fd4f5",
       "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
       "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
@@ -666,57 +1202,6 @@
       "category": "Tech",
       "publishedAt": "2026-12-05T18:51:03Z",
       "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts"
-    },
-    {
-      "id": "f53d8098a3c9816a",
-      "title": "6 products and services Microsoft discontinued in 2026",
-      "summary": "Publisher, Windows 11 SE and the 2TB Xbox Series X all reached the end of the line this year.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T18:45:00Z",
-      "url": "https://www.engadget.com/2331681/microsoft-products-services-discontinued-2026",
-      "image": "https://www.engadget.com/img/gallery/6-products-and-services-microsoft-discontinued-in-2026/l-intro-1796062934.jpg"
-    },
-    {
-      "id": "8bf7db41037ada85",
-      "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
-      "summary": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame: from ibex_polars import IbexEngine df =…",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-05T18:37:56Z",
-      "url": "https://ibexlang.org/polars.html"
-    },
-    {
-      "id": "399602595391bae2",
-      "title": "How to set up X-Mouse Button Control on your Windows PC",
-      "summary": "Your mouse can do far more than point and click. Learn how a free Windows utility lets you customize your buttons and make everyday tasks faster.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T18:30:00Z",
-      "url": "https://www.engadget.com/2331680/how-to-set-up-x-mouse-button-controls-windows-pc",
-      "image": "https://www.engadget.com/img/gallery/how-to-set-up-x-mouse-button-control-on-your-windows-pc/l-intro-1796074264.jpg"
-    },
-    {
-      "id": "308aaabca6dbeedd",
-      "title": "What is the 80-20 charging rule for your phone battery?",
-      "summary": "Keeping your phone fully charged seems like the safe move, but your battery may disagree. Here's what the 80-20 rule means and why it matters.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T18:15:00Z",
-      "url": "https://www.engadget.com/2331678/phone-battery-80-20-charging-rule-meaning",
-      "image": "https://www.engadget.com/img/gallery/what-is-the-80-20-charging-rule-for-your-phone-battery/l-intro-1795816919.jpg"
     },
     {
       "id": "5c77d82f12d5ea51",
@@ -732,70 +1217,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1600/open-ai.jpg"
     },
     {
-      "id": "ff4a062636c253ab",
-      "title": "The pros and cons of using a Fitbit instead of a full smartwatch",
-      "summary": "Is a Fitbit enough, or do you really need a smartwatch? We break down what each one does best so you can pick the right wearable for your wrist.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T18:00:00Z",
-      "url": "https://www.engadget.com/2331676/pros-and-cons-using-fitbit-instead-of-full-smartwatch",
-      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-using-a-fitbit-instead-of-a-full-smartwatch/l-intro-1795808878.jpg"
-    },
-    {
-      "id": "b394348afe04a272",
-      "title": "5 useful apps you can use on your new Mac mini",
-      "summary": "Your new Mac mini comes with great apps out of the box, but some of macOS's most handy tools are third-party downloads.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T17:45:00Z",
-      "url": "https://www.engadget.com/2331674/useful-mac-mini-apps",
-      "image": "https://www.engadget.com/img/gallery/5-useful-apps-you-can-use-on-your-new-mac-mini/l-intro-1796061198.jpg"
-    },
-    {
-      "id": "24a79709bbb3f9ad",
-      "title": "Yes, P-256 is probably cooked",
-      "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 57 # Comments: 19",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-05T17:37:21Z",
-      "url": "https://www.int08h.com/post/how-cooked-are-your-keys"
-    },
-    {
-      "id": "86c0eb56158adda5",
-      "title": "eBay shuts down GameStop's $100 million auction of the Game Informer Vault",
-      "summary": "The Vault is a trove of gaming history curated by Game Informer editors over three decades.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T17:31:58Z",
-      "url": "https://www.engadget.com/2337104/ebay-shuts-down-gamestops-100-million-auction-of-the-game-informer-vault",
-      "image": "https://www.engadget.com/img/gallery/ebay-shuts-down-gamestops-100-million-auction-of-the-game-informer-vault/l-intro-1796491577.jpg"
-    },
-    {
-      "id": "692d90d217f8a9d6",
-      "title": "How to get your Apple Music Replay 2026",
-      "summary": "It's that time of year again. Apple Music Replay 2026 is now available with a fresh look and some new features. Here's how to join in the fun.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T17:30:00Z",
-      "url": "https://www.engadget.com/2334441/how-to-get-apple-music-replay-2026",
-      "image": "https://www.engadget.com/img/gallery/how-to-get-your-apple-music-replay-2026/l-intro-1796187318.jpg"
-    },
-    {
       "id": "3ccc371bffd4038a",
       "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
       "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been…",
@@ -809,56 +1230,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png"
     },
     {
-      "id": "4dc1b7a8c0508de0",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 491 # Comments: 411",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-05T17:22:31Z",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-    },
-    {
-      "id": "4179fa2b7da62823",
-      "title": "How long and how far can the DJI Mini 4K drone fly?",
-      "summary": "For $299 it can do a lot more than you'd expect.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T17:15:00Z",
-      "url": "https://www.engadget.com/2331669/dji-mini-4k-drone-how-long-far-can-fly",
-      "image": "https://www.engadget.com/img/gallery/how-long-and-how-far-can-the-dji-mini-4k-drone-fly/l-intro-1796046375.jpg"
-    },
-    {
-      "id": "52a49030908ebbb6",
-      "title": "10 of the coolest Chinese gadgets you won't find in the US",
-      "summary": "China is producing a lot more tech than cheap toys on Amazon, including these wild innovations that haven't hit the States yet.",
-      "source": "Engadget",
-      "countries": [
-        "US"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T17:15:00Z",
-      "url": "https://www.engadget.com/2330822/coolest-chinese-gadgets-wont-find-in-us",
-      "image": "https://www.engadget.com/img/gallery/10-of-the-coolest-chinese-gadgets-you-wont-find-in-the-us/l-intro-1794940251.jpg"
-    },
-    {
-      "id": "1cc9a735521b676e",
-      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
-      "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 118 # Comments: 24",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-05T17:09:04Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
-    },
-    {
       "id": "56730ccaa4d9718f",
       "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
       "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
@@ -869,19 +1240,6 @@
       "category": "Tech",
       "publishedAt": "2026-12-05T17:00:00Z",
       "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package"
-    },
-    {
-      "id": "78eeae00b324061f",
-      "title": "If Chrome's built-in password manager is no longer right for you, use these instead",
-      "summary": "With multiple weak points and issues with overall security, Chrome's password manager doesn't measure up to other, more secure third-party options.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-05T17:00:00Z",
-      "url": "https://www.engadget.com/2331667/google-chrome-password-manager-not-right-use-these-instead-alternatives",
-      "image": "https://www.engadget.com/img/gallery/if-chromes-built-in-password-manager-is-no-longer-right-for-you-use-these-instead/l-intro-1796058002.jpg"
     },
     {
       "id": "6006ed602d69be6e",
@@ -932,18 +1290,6 @@
       "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale"
     },
     {
-      "id": "415333925118b1a8",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 203 # Comments: 69",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-05T15:38:36Z",
-      "url": "https://mistral.ai/products/vibe"
-    },
-    {
       "id": "1ca7c249fafb0407",
       "title": "8 more iPhone Duo apps that put its foldable screen to good use",
       "summary": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
@@ -959,49 +1305,13 @@
       "id": "9f4c5b3a363371b3",
       "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
       "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real…",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "countries": [
         "WORLD"
       ],
-      "category": "Tech",
+      "category": "AI",
       "publishedAt": "2026-12-05T15:00:00Z",
       "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
-    },
-    {
-      "id": "14db10f982a5b3dc",
-      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
-      "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 130 # Comments: 39",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-05T14:34:08Z",
-      "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1"
-    },
-    {
-      "id": "6f826dc815f6f027",
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-      "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 76 # Comments: 26",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-05T14:23:49Z",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442"
-    },
-    {
-      "id": "54a23482e3b9956b",
-      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-      "summary": "Article URL: https://rlvrbook.com/ Comments URL: https://news.ycombinator.com/item?id=50773827 Points: 79 # Comments: 3",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-05T14:18:04Z",
-      "url": "https://rlvrbook.com/"
     },
     {
       "id": "4bd77a2a057fc80c",
@@ -1015,18 +1325,6 @@
       "publishedAt": "2026-12-05T14:07:35Z",
       "url": "https://digibanglatech.news/197687",
       "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b145222a6d44.jpg"
-    },
-    {
-      "id": "3d282a74e61a9842",
-      "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
-      "summary": "Article URL: https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/ Comments URL: https://news.ycombinator.com/item?id=50773634 Points: 55 # Comments: 30",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-05T14:00:02Z",
-      "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe"
     },
     {
       "id": "dad2b2a39bab12c6",
@@ -1055,64 +1353,17 @@
       "image": "https://digibanglatech.news/uploads/images/202511/image_870x580_6911826e38be8.jpg"
     },
     {
-      "id": "2f7b88194f0cb460",
-      "title": "Website where an animated cat generates your password",
-      "summary": "Article URL: https://www.catpassword.com Comments URL: https://news.ycombinator.com/item?id=50773516 Points: 187 # Comments: 64",
-      "source": "Hacker News",
+      "id": "c6e82fbcc6d7c04d",
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "source": "Wired",
       "countries": [
         "WORLD"
       ],
-      "category": "Software",
-      "publishedAt": "2026-12-05T13:49:49Z",
-      "url": "https://www.catpassword.com/"
-    },
-    {
-      "id": "10bbe6f5280e5443",
-      "title": "A growing number of heists target cargoes of kit for data centres",
-      "summary": "Article URL: https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme Comments URL: https://news.ycombinator.com/item?id=50773480 Points: 35 # Comments: 6",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-05T13:46:02Z",
-      "url": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme"
-    },
-    {
-      "id": "67d586e9f8ecc6dc",
-      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-      "summary": "Article URL: https://kidger.site/thoughts/just-know-stuff/ Comments URL: https://news.ycombinator.com/item?id=50773386 Points: 61 # Comments: 16",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-05T13:36:57Z",
-      "url": "https://kidger.site/thoughts/just-know-stuff"
-    },
-    {
-      "id": "f35cca35fb99f9a7",
-      "title": "Why not rewrite ESLint in Rust?",
-      "summary": "Article URL: https://github.com/eslint/eslint/discussions/21626 Comments URL: https://news.ycombinator.com/item?id=50773224 Points: 171 # Comments: 170",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-05T13:19:55Z",
-      "url": "https://github.com/eslint/eslint/discussions/21626"
-    },
-    {
-      "id": "31a5d4a34c0336ac",
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "summary": "Article URL: https://github.com/openai/mcpfs Comments URL: https://news.ycombinator.com/item?id=50773105 Points: 90 # Comments: 47",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-05T13:06:08Z",
-      "url": "https://github.com/openai/mcpfs"
+      "category": "Tech",
+      "publishedAt": "2026-12-05T13:00:00Z",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
+      "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg"
     },
     {
       "id": "b42f28c430613c5e",
@@ -1137,19 +1388,6 @@
       "category": "Tech",
       "publishedAt": "2026-12-05T13:00:00Z",
       "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer"
-    },
-    {
-      "id": "c6e82fbcc6d7c04d",
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-05T13:00:00Z",
-      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic",
-      "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg"
     },
     {
       "id": "152f395bdde313eb",
@@ -2076,7 +2314,7 @@
       "id": "571f9d81793008c1",
       "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
       "summary": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
-      "source": "TechCrunch",
+      "source": "TechCrunch Startups",
       "countries": [
         "WORLD"
       ],
@@ -2123,19 +2361,6 @@
       "url": "https://www.eu-startups.com/2026/12/danish-podcast-platform-podimo-raises-e31-million-and-makes-fifth-acquisition-with-berlins-campfirefm"
     },
     {
-      "id": "4c8534bddadc7270",
-      "title": "Surfshark Promo Codes: 87% Off | December 2026",
-      "summary": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-04T06:00:00Z",
-      "url": "https://www.wired.com/story/surfshark-coupon",
-      "image": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg"
-    },
-    {
       "id": "67fb0b1c6bb330f7",
       "title": "Disney Plus Discount Codes: 52% Off December 2026",
       "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
@@ -2146,6 +2371,19 @@
       "category": "Tech",
       "publishedAt": "2026-12-04T06:00:00Z",
       "url": "https://www.wired.com/story/disney-plus-discounts",
+      "image": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg"
+    },
+    {
+      "id": "4c8534bddadc7270",
+      "title": "Surfshark Promo Codes: 87% Off | December 2026",
+      "summary": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-04T06:00:00Z",
+      "url": "https://www.wired.com/story/surfshark-coupon",
       "image": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg"
     },
     {
@@ -2188,19 +2426,6 @@
       "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg"
     },
     {
-      "id": "f6e412f898324735",
-      "title": "30% VistaPrint Coupon & Promo Codes | December 2026",
-      "summary": "From personalized gifts to business essentials, WIRED can help you save with our selection of VistaPrint promo codes.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-04T06:00:00Z",
-      "url": "https://www.wired.com/story/vistaprint-coupon-code",
-      "image": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png"
-    },
-    {
       "id": "99a7bb0ffd774b71",
       "title": "Alo Discount Code: 20% Off December 2026",
       "summary": "Refresh your workout wardrobe. Save on buttery-soft leggings, chic streetwear, and activewear essentials with verified Alo Yoga discount codes, free shipping, and loyalty program perks.",
@@ -2225,6 +2450,19 @@
       "publishedAt": "2026-12-04T06:00:00Z",
       "url": "https://www.wired.com/story/verizon-promo-code",
       "image": "https://media.wired.com/photos/66ea076e97780c31bf362cf9/master/pass/WIRED-Coupons-14.jpg"
+    },
+    {
+      "id": "f6e412f898324735",
+      "title": "30% VistaPrint Coupon & Promo Codes | December 2026",
+      "summary": "From personalized gifts to business essentials, WIRED can help you save with our selection of VistaPrint promo codes.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-04T06:00:00Z",
+      "url": "https://www.wired.com/story/vistaprint-coupon-code",
+      "image": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png"
     },
     {
       "id": "9e48467cb26d4f0b",
@@ -2269,11 +2507,11 @@
       "id": "651af21b5cfa3cab",
       "title": "T. Rowe Price raises $880M for late-stage startups",
       "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-      "source": "TechCrunch",
+      "source": "TechCrunch Startups",
       "countries": [
         "WORLD"
       ],
-      "category": "Funding",
+      "category": "Startups",
       "publishedAt": "2026-12-04T00:38:56Z",
       "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups"
     },
@@ -2281,11 +2519,11 @@
       "id": "cc2b04bff32fdace",
       "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
       "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "countries": [
         "WORLD"
       ],
-      "category": "Tech",
+      "category": "AI",
       "publishedAt": "2026-12-04T00:35:52Z",
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate"
     },
@@ -2293,11 +2531,11 @@
       "id": "7d90f4cce3eee6f5",
       "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
       "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "countries": [
         "WORLD"
       ],
-      "category": "Tech",
+      "category": "AI",
       "publishedAt": "2026-12-04T00:14:12Z",
       "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says"
     },
@@ -2539,11 +2777,11 @@
       "id": "94bcc8641b1b8f6d",
       "title": "OpenAI slapped with a human rights complaint over its climate pollution",
       "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing…",
-      "source": "The Verge AI",
+      "source": "The Verge Science",
       "countries": [
         "WORLD"
       ],
-      "category": "AI",
+      "category": "Science",
       "publishedAt": "2026-12-03T20:22:46Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
     },
@@ -3098,19 +3336,6 @@
       "image": "https://media.wired.com/photos/6b10dc01b13083be21219660/master/pass/Review--Motorola-Signature-27.jpg"
     },
     {
-      "id": "a4b0dfebef6ac557",
-      "title": "Farts Are Taking Over the Internet",
-      "summary": "Data from adult website Clips4Sale shows fart fetish content has been soaring in popularity—and censorship is partly to blame.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-03T14:00:00Z",
-      "url": "https://www.wired.com/story/farts-are-taking-over-the-internet",
-      "image": "https://media.wired.com/photos/6b108e13386974474b21671c/master/pass/Fart-Content-Culture.jpg"
-    },
-    {
       "id": "fa27759fa4a0de69",
       "title": "Rethinking governance for AI at scale",
       "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational…",
@@ -3160,19 +3385,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmz0DxsvHGpt8NCkvrRmF9Yl7UEnR1us6AyW67cBUnGFaT_gZFe03UfsXeb7WB-uR1ol03Tej61aeAeXmDXB_G2w5ab-8fON6L2ZN0CgxBSLslGfWgYHp7BNpL-eFkRCfMkmnK9b641-jKWpcggZgiYEkYVVB9V-I-7cOn00a_eLOk6pn644AebNDYTdg/s1600/codes.png"
     },
     {
-      "id": "9fab2aadf26bbb77",
-      "title": "Helix Mattress Cyber Monday Sale (2026): Save on Midnight Luxe",
-      "summary": "Our number-one-ranked mattress, the Helix Sleep Midnight Luxe Hybrid Mattress, is 25 percent off right now.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-03T12:30:00Z",
-      "url": "https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026",
-      "image": "https://media.wired.com/photos/6ae49deb5cf673ee98624b17/master/pass/Deal%20Post%20Early%20BFCM%20Mattress%20deals%20102026%20top%20art%20SOURCE%20Helix.jpg"
-    },
-    {
       "id": "9946db3f913ac5dc",
       "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
       "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
@@ -3212,19 +3424,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHmf_T2kHgojmro9wbhd56yDlNSrjFCupyCTJ3XtO4L6B1TpNXXUIhNFyS_TBxyKV6nq6E3I-MNYsl-QAL-AIi_7JRRemx7EojAnWReCo9WZUILb4Jxz69fjQI0chjQ0b6EcRml6cztWE92dCGOaxb19WbR4WNEweeAgBzrBA4SXpyUjHl6jRWnUJh_As/s1600/picus.png"
     },
     {
-      "id": "b24cbfe537158016",
-      "title": "Peloton Tread+ Vision Review: Is It Worth It?",
-      "summary": "After more than 30 years of running, I thought I knew my pace. Three weeks on Peloton’s highest-tier treadmill made me rethink everything.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-03T12:02:00Z",
-      "url": "https://www.wired.com/review/review-peloton-tread-plus-vision",
-      "image": "https://media.wired.com/photos/6b10cc8f359a454ea35ebc7f/master/pass/Review--Peloton-Tread+-Vision.jpg"
-    },
-    {
       "id": "7a41781f9b9eb85d",
       "title": "JOIN Impact Fund launches today with €50 million – Europe’s first dedicated social impact fund-of-funds",
       "summary": "Dutch impact investor Wire Group has today launched the “first European fund-of-funds dedicated to social impact“; JOIN Impact Fund, with an initial size of €50 million and a specific focus on the Benelaux – aiming to grow to €100 million over the next year…",
@@ -3235,32 +3434,6 @@
       "category": "Startups",
       "publishedAt": "2026-12-03T12:01:25Z",
       "url": "https://www.eu-startups.com/2026/12/join-impact-fund-launches-today-with-e50-million-europes-first-dedicated-social-impact-fund-of-funds"
-    },
-    {
-      "id": "146d177c9228f0a8",
-      "title": "Asus ROG Xbox Ally X20 Anniversary Bundle Review: Gaming Handheld Luxury",
-      "summary": "Asus celebrates ROG’s 20th anniversary by improving on its Xbox gaming handheld collab—for a steep price.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-03T12:00:00Z",
-      "url": "https://www.wired.com/review/asus-rog-xbox-ally-x20-anniversary-bundle",
-      "image": "https://media.wired.com/photos/6b10934d578785c4b9df6d4a/master/pass/ROG%20Xbox%20Ally%20X20%20Bundle%20SOURCE%20Asus.jpg"
-    },
-    {
-      "id": "c067bfaff664f176",
-      "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
-      "summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-03T12:00:00Z",
-      "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security",
-      "image": "https://media.wired.com/photos/6b1154bb28b0476d76c8ca70/master/pass/Untitled-1.jpg"
     },
     {
       "id": "6dbc6d0bcda21589",
@@ -3726,18 +3899,6 @@
       "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities"
     },
     {
-      "id": "7e95bc8e43d76f0f",
-      "title": "Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects",
-      "summary": "Some of the most thoughtful holiday gifts are the ones that let you make stuff yourself. The Cricut Joy 2 is a small cutting machine that makes it easy to create personalized tote bags, stickers, water bottles, bookmarks, cards, and other presents, even if…",
-      "source": "The Verge",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-02T21:00:00Z",
-      "url": "https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale"
-    },
-    {
       "id": "d07382721eba0882",
       "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
       "summary": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.",
@@ -3836,42 +3997,6 @@
       "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients"
     },
     {
-      "id": "d7a4a1e1febff055",
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which…",
-      "source": "The Verge",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-02T19:01:43Z",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
-    },
-    {
-      "id": "23377b3d1b49aa8f",
-      "title": "Xbox is cracking down on achievement stacking",
-      "summary": "Xbox is announcing several changes today that are largely geared toward developers, with one update intended to tamp down on giving players a way to get duplicate achievements from different versions of the same game. \"Achievements are a record of what…",
-      "source": "The Verge",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-02T19:00:00Z",
-      "url": "https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review"
-    },
-    {
-      "id": "ddef38d8ed042798",
-      "title": "This big and bold Bose Bluetooth speaker is $120 off right now",
-      "summary": "The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, and matches the speaker’s lowest…",
-      "source": "The Verge",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-02T18:52:33Z",
-      "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale"
-    },
-    {
       "id": "b3d5b4c5de80e677",
       "title": "Minister Seeks AI for Primary Education",
       "summary": "Bengali AI could assess children’s reading skills Practical methods needed for teacher training World Bank urged to provide research-based support",
@@ -3934,19 +4059,6 @@
       "image": "https://techfundingnews.com/wp-content/uploads/2026/12/Branding-.jpg"
     },
     {
-      "id": "036c105f3ac62624",
-      "title": "How new materials can beat copper for internal chip wiring",
-      "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
-      "source": "Ars Technica",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-02T17:05:18Z",
-      "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-164502072-1152x648.jpg"
-    },
-    {
       "id": "fe060be6bd696d06",
       "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
       "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
@@ -3993,19 +4105,6 @@
       "category": "AI",
       "publishedAt": "2026-12-02T16:55:23Z",
       "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes"
-    },
-    {
-      "id": "d15068eee891f807",
-      "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
-      "summary": "State spent years digging through Amazon's trash to prevent pollution.",
-      "source": "Ars Technica",
-      "countries": [
-        "US"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-02T16:32:33Z",
-      "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-672963356-1152x648.jpg"
     },
     {
       "id": "48da73961e743bfe",
@@ -4408,105 +4507,6 @@
       "publishedAt": "2026-12-02T06:30:00Z",
       "url": "https://techfundingnews.com/re-twin-raises-4-5m-battery-storage-digital-twins",
       "image": "https://techfundingnews.com/wp-content/uploads/2026/12/Re-Twin-co-founders.png"
-    },
-    {
-      "id": "3821056ce961c81f",
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely…",
-      "source": "The Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Cybersecurity",
-      "publishedAt": "2026-12-02T06:22:12Z",
-      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhMTC6GoMGs9f2H8jgdBIP_vj6GiPGhlzg5xVRasYDoxiVXEAooE3BR7IxndN50ZH4G6dZ-o1_ihKBJPNcGSgLikD4NdqFRMTLF4zLXfAR3FSs9rbSIYaobeGv9TEmjy-dGKll2D8OueZoGcaEcWpm4ZZnCeOeZSFjBkUR1SlLr2TgCVeaFpDoMSuOD60D/s1600/ms-ai.jpg"
-    },
-    {
-      "id": "79ec3d66b04a0baf",
-      "title": "LionVolt raises €31M Series A to take 3D lithium-metal batteries from drones to EVs",
-      "summary": "Dutch deeptech company LionVolt has raised €31 million in a Series A round to commercialise its 3D lithium-metal…",
-      "source": "Tech Funding News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Funding",
-      "publishedAt": "2026-12-02T05:00:00Z",
-      "url": "https://techfundingnews.com/lionvolt-raises-e31m-series-a-to-take-3d-lithium-metal-batteries-from-drones-to-evs",
-      "image": "https://techfundingnews.com/wp-content/uploads/2026/12/LionVolt.jpg"
-    },
-    {
-      "id": "676f56873cab55ef",
-      "title": "KERNEL raises $60M at $600M valuation: Can it become the browser layer for AI agents?",
-      "summary": "KERNEL, a browser infrastructure company for AI agents, has raised a $60 million Series B led by Lightspeed…",
-      "source": "Tech Funding News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Funding",
-      "publishedAt": "2026-12-02T04:00:00Z",
-      "url": "https://techfundingnews.com/kernel-raises-60m-at-600m-valuation-can-it-become-the-browser-layer-for-ai-agents",
-      "image": "https://techfundingnews.com/wp-content/uploads/2026/12/Kernel-team.jpg"
-    },
-    {
-      "id": "37aaabfdfb8745e6",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "source": "TechCrunch AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-01T23:45:58Z",
-      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline"
-    },
-    {
-      "id": "e8bc786bcefd719a",
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "source": "TechCrunch AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-01T23:25:16Z",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch"
-    },
-    {
-      "id": "1cff578cefd06031",
-      "title": "Tariffs and taxes push battery prices up, but maybe not for long",
-      "summary": "Lithium-ion battery prices rose 5% this year, but they're still down 92% since 2010, a trend that has reshaped energy markets worldwide.",
-      "source": "TechCrunch",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-01T23:00:00Z",
-      "url": "https://techcrunch.com/2026/12/01/tariffs-and-taxes-push-battery-prices-up-but-maybe-not-for-long"
-    },
-    {
-      "id": "952e6773a27e9434",
-      "title": "Congress passed a giant infrastructure bill",
-      "summary": "A sweeping bill that overhauls how the US builds energy infrastructure just cleared the House, and President Donald Trump is expected to sign it into law. The Bipartisan American Affordability and Jobs Act (BAAJA) is designed to fast-track power projects -…",
-      "source": "The Verge Science",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Science",
-      "publishedAt": "2026-12-01T22:59:01Z",
-      "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
-    },
-    {
-      "id": "168bf55a76147ee1",
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to…",
-      "source": "The Verge AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-01T22:15:33Z",
-      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
     }
   ]
 }
