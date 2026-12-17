@@ -1,10 +1,266 @@
 {
-  "generatedAt": "2026-12-16T21:05:03Z",
+  "generatedAt": "2026-12-17T05:54:02Z",
   "status": "live",
   "successfulFeeds": 21,
   "totalFeeds": 24,
   "articleCount": 360,
   "articles": [
+    {
+      "id": "c98840d649ee9ede",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Startups",
+      "publishedAt": "2026-12-17T04:53:24Z",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video"
+    },
+    {
+      "id": "2012b529e3c76ae1",
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "summary": "Article URL: https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/ Comments URL: https://news.ycombinator.com/item?id=50930674 Points: 56 # Comments: 37",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-17T04:20:49Z",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior"
+    },
+    {
+      "id": "dd134258a9e9f140",
+      "title": "US Senate approves ban on cars made by Chinese automakers",
+      "summary": "The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.",
+      "source": "Engadget",
+      "countries": [
+        "US"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-17T03:41:54Z",
+      "url": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers",
+      "image": "https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg"
+    },
+    {
+      "id": "3b48c37547b596cb",
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "summary": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635 Comments URL: https://news.ycombinator.com/item?id=50929378 Points: 48 # Comments: 7",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-17T01:49:38Z",
+      "url": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635"
+    },
+    {
+      "id": "62873862dff14350",
+      "title": "The Justice Department was targeted in an AI-powered cyberattack",
+      "summary": "The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-17T01:39:32Z",
+      "url": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack",
+      "image": "https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg"
+    },
+    {
+      "id": "e7475ce66a5223d6",
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-17T01:25:21Z",
+      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff"
+    },
+    {
+      "id": "2a1788c4296b0e21",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 112 # Comments: 13",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-17T01:12:08Z",
+      "url": "https://www.pgbouncer.org/changelog.html"
+    },
+    {
+      "id": "c414574a156a1941",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-17T01:09:22Z",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop"
+    },
+    {
+      "id": "8518ed88916f0a01",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "AI",
+      "publishedAt": "2026-12-17T00:21:58Z",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive"
+    },
+    {
+      "id": "5293ec28b050c0db",
+      "title": "Muse can now create and edit longer videos",
+      "summary": "The AI agent's image generation tools have also gotten an upgrade.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-17T00:09:42Z",
+      "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos",
+      "image": "https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg"
+    },
+    {
+      "id": "0a572194eb253719",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "summary": "https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 259 # Comments: 89",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-17T00:04:32Z",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214"
+    },
+    {
+      "id": "97190e9d67943364",
+      "title": "CU scientists discover first new land mammal from the US in 8 decades",
+      "summary": "Article URL: https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades Comments URL: https://news.ycombinator.com/item?id=50927987 Points: 63 # Comments: 6",
+      "source": "Hacker News",
+      "countries": [
+        "US"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-16T23:45:36Z",
+      "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades"
+    },
+    {
+      "id": "2934b9bf608131d3",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization…",
+      "source": "Hacker News",
+      "countries": [
+        "CA"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-16T23:44:46Z",
+      "url": "https://news.ycombinator.com/item?id=50927980"
+    },
+    {
+      "id": "32376f983eb9989b",
+      "title": "I don't want your goddamn Claude output",
+      "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at…",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-16T23:28:40Z",
+      "url": "https://news.ycombinator.com/item?id=50927814"
+    },
+    {
+      "id": "c81a3d17ff63a6c8",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad…",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-16T23:02:25Z",
+      "url": "https://wisdomtable.ai/"
+    },
+    {
+      "id": "ff16246ed131edb9",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+      "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Funding",
+      "publishedAt": "2026-12-16T22:40:04Z",
+      "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds"
+    },
+    {
+      "id": "9320e06b9b19d0ff",
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+      "source": "TechCrunch",
+      "countries": [
+        "US"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-16T22:30:49Z",
+      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california"
+    },
+    {
+      "id": "5dd1f0f219cfe4eb",
+      "title": "Windscribe Is Leaving Canada",
+      "summary": "Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/ Comments URL: https://news.ycombinator.com/item?id=50926931 Points: 254 # Comments: 30",
+      "source": "Hacker News",
+      "countries": [
+        "CA"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-16T22:05:48Z",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada"
+    },
+    {
+      "id": "c4216e1eab126aa1",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Cybersecurity",
+      "publishedAt": "2026-12-16T22:01:11Z",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model"
+    },
+    {
+      "id": "13f88c1d8484bf58",
+      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "summary": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+      "source": "TechCrunch",
+      "countries": [
+        "US"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-16T21:51:20Z",
+      "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x"
+    },
+    {
+      "id": "4ec4654b069b549d",
+      "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
+      "summary": "OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-16T21:43:25Z",
+      "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity",
+      "image": "https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg"
+    },
     {
       "id": "90c45ae2363bfb3d",
       "title": "The risks of giving ChatGPT access to your computer",
@@ -33,7 +289,7 @@
     {
       "id": "c64ced234a59e0dc",
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
       "source": "TechCrunch",
       "countries": [
         "WORLD"
@@ -57,7 +313,7 @@
     },
     {
       "id": "cba2c481b62d1b12",
-      "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
       "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
       "source": "Wired",
       "countries": [
@@ -107,7 +363,7 @@
     {
       "id": "bd48a4f3622af70d",
       "title": "Muse Ember 1.1",
-      "summary": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 10 # Comments: 3",
+      "summary": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 163 # Comments: 70",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -155,7 +411,7 @@
     {
       "id": "aca19848d698d837",
       "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 69 # Comments: 13",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 276 # Comments: 110",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -178,8 +434,8 @@
     },
     {
       "id": "27e88fcdd4c75603",
-      "title": "Own Your Phone Initiative",
-      "summary": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 116 # Comments: 25",
+      "title": "Own Your Phone",
+      "summary": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 920 # Comments: 264",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -189,9 +445,21 @@
       "url": "https://www.ownyourphone.org/"
     },
     {
+      "id": "c8c26da0c20664a3",
+      "title": "Upcoming Critical PHP Security Release",
+      "summary": "Article URL: https://www.php.net/archive/2026.php Comments URL: https://news.ycombinator.com/item?id=50925121 Points: 190 # Comments: 117",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-16T19:56:01Z",
+      "url": "https://www.php.net/archive/2026.php"
+    },
+    {
       "id": "e4f290e6fb9bf3c4",
       "title": "Xorg-Server 26.1.0",
-      "summary": "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html Comments URL: https://news.ycombinator.com/item?id=50925118 Points: 31 # Comments: 2",
+      "summary": "Article URL: https://lists.x.org/archives/xorg-announce/2026-December/003775.html Comments URL: https://news.ycombinator.com/item?id=50925118 Points: 158 # Comments: 78",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -266,7 +534,7 @@
     {
       "id": "9c46253e50615a91",
       "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "summary": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 125 # Comments: 29",
+      "summary": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 397 # Comments: 114",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -278,7 +546,7 @@
     {
       "id": "75ff4be922ef8944",
       "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html Comments URL: https://news.ycombinator.com/item?id=50924467 Points: 65 # Comments: 16",
+      "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html Comments URL: https://news.ycombinator.com/item?id=50924467 Points: 145 # Comments: 101",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -313,8 +581,8 @@
     },
     {
       "id": "ce029cb48018689e",
-      "title": "The End of Anna's Archive",
-      "summary": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 1072 # Comments: 252",
+      "title": "The end of Anna's Archive",
+      "summary": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 2742 # Comments: 675",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -352,7 +620,7 @@
     {
       "id": "1b120732bd2e080f",
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "summary": "Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 104 # Comments: 25",
+      "summary": "Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 317 # Comments: 83",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -450,7 +718,7 @@
     {
       "id": "2bee64f6b591aed7",
       "title": "SDR32 – A Modern RTL-SDR Alternative",
-      "summary": "Article URL: https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative Comments URL: https://news.ycombinator.com/item?id=50923155 Points: 63 # Comments: 20",
+      "summary": "Article URL: https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative Comments URL: https://news.ycombinator.com/item?id=50923155 Points: 155 # Comments: 42",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -635,7 +903,7 @@
     {
       "id": "d1d50c1b2152b1e2",
       "title": "AI undermines decades of research on effective problem solving",
-      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 222 # Comments: 95",
+      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 436 # Comments: 193",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -758,11 +1026,11 @@
       "id": "37bc355ac7ada19a",
       "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
       "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "countries": [
         "WORLD"
       ],
-      "category": "Tech",
+      "category": "AI",
       "publishedAt": "2026-12-16T15:34:04Z",
       "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement"
     },
@@ -783,7 +1051,7 @@
       "id": "c29167878524b140",
       "title": "Orange Collective has a new playbook for AI-native venture capital",
       "summary": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
-      "source": "TechCrunch",
+      "source": "TechCrunch Venture",
       "countries": [
         "WORLD"
       ],
@@ -846,7 +1114,7 @@
       "id": "3ad34c68a8bfed70",
       "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
       "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "countries": [
         "WORLD"
       ],
@@ -1253,11 +1521,11 @@
       "id": "bfbc5c1772e9b705",
       "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
       "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
-      "source": "TechCrunch",
+      "source": "TechCrunch Startups",
       "countries": [
         "WORLD"
       ],
-      "category": "Tech",
+      "category": "Startups",
       "publishedAt": "2026-12-16T06:45:18Z",
       "url": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew"
     },
@@ -1287,6 +1555,19 @@
       "url": "https://mm7382.github.io/pec-ai-agent-training/connector-panel-cutouts.html"
     },
     {
+      "id": "c2e58a5cbf5753d3",
+      "title": "Vimeo Promo Codes: 40% Off This December 2026",
+      "summary": "Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-16T06:00:00Z",
+      "url": "https://www.wired.com/story/vimeo-promo-code",
+      "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png"
+    },
+    {
       "id": "75822efb8b9e2f54",
       "title": "HBO Max Promo Code: 50% Off | December 2026",
       "summary": "Stream your favorite shows and save up to 50% today with HBO Max discount codes and subscription deals.",
@@ -1298,45 +1579,6 @@
       "publishedAt": "2026-12-16T06:00:00Z",
       "url": "https://www.wired.com/story/max-promo-code",
       "image": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg"
-    },
-    {
-      "id": "b6650a5bc0b1fd7b",
-      "title": "Total Wireless Promo Codes & Deals: 50% Off Select Plans",
-      "summary": "Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-16T06:00:00Z",
-      "url": "https://www.wired.com/story/total-wireless-promo-code",
-      "image": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg"
-    },
-    {
-      "id": "194487bd0d258329",
-      "title": "Home Depot Promo Codes: 30% Off in December 2026",
-      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-16T06:00:00Z",
-      "url": "https://www.wired.com/story/home-depot-promo-code",
-      "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png"
-    },
-    {
-      "id": "c8135deb00271f4a",
-      "title": "Therabody Promo Codes: 15% Off December 2026",
-      "summary": "Save on the science-backed devices you’ve been eyeing with 15% off Theragun discount code and 30% off other great deals.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Science",
-      "publishedAt": "2026-12-16T06:00:00Z",
-      "url": "https://www.wired.com/story/therabody-promo-code",
-      "image": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg"
     },
     {
       "id": "ecae6d941fd361b6",
@@ -1352,56 +1594,17 @@
       "image": "https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg"
     },
     {
-      "id": "dd07c1bd9a0e565c",
-      "title": "Motorola Coupon Code for December 2026",
-      "summary": "Upgrade your smartphone for less with the latest Motorola promo codes, free shipping offers, and exclusive seasonal discounts.",
+      "id": "c8135deb00271f4a",
+      "title": "Therabody Promo Codes: 15% Off December 2026",
+      "summary": "Save on the science-backed devices you’ve been eyeing with 15% off Theragun discount code and 30% off other great deals.",
       "source": "Wired",
       "countries": [
         "WORLD"
       ],
-      "category": "Gadgets",
+      "category": "Science",
       "publishedAt": "2026-12-16T06:00:00Z",
-      "url": "https://www.wired.com/story/motorola-coupon-code",
-      "image": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png"
-    },
-    {
-      "id": "3499b2393ffc6e8e",
-      "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
-      "summary": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-16T06:00:00Z",
-      "url": "https://www.wired.com/story/ulta-coupon",
-      "image": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png"
-    },
-    {
-      "id": "c2e58a5cbf5753d3",
-      "title": "Vimeo Promo Codes: 40% Off This December 2026",
-      "summary": "Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-16T06:00:00Z",
-      "url": "https://www.wired.com/story/vimeo-promo-code",
-      "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png"
-    },
-    {
-      "id": "697187ea47083ab3",
-      "title": "Nike Promo Codes and Discounts: 30% for December 2026",
-      "summary": "Check out our deals for Nike this December 2026, including 15% off select purchases.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-16T06:00:00Z",
-      "url": "https://www.wired.com/story/nike-promo-code",
-      "image": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg"
+      "url": "https://www.wired.com/story/therabody-promo-code",
+      "image": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg"
     },
     {
       "id": "c5ceb6b2160aebf2",
@@ -1417,6 +1620,19 @@
       "image": "https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg"
     },
     {
+      "id": "dd07c1bd9a0e565c",
+      "title": "Motorola Coupon Code for December 2026",
+      "summary": "Upgrade your smartphone for less with the latest Motorola promo codes, free shipping offers, and exclusive seasonal discounts.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-16T06:00:00Z",
+      "url": "https://www.wired.com/story/motorola-coupon-code",
+      "image": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png"
+    },
+    {
       "id": "c979b8c67b1b0e03",
       "title": "LG Promo Code: 20% Off for December 2026",
       "summary": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
@@ -1428,6 +1644,58 @@
       "publishedAt": "2026-12-16T06:00:00Z",
       "url": "https://www.wired.com/story/lg-promo-code",
       "image": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png"
+    },
+    {
+      "id": "3499b2393ffc6e8e",
+      "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
+      "summary": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-16T06:00:00Z",
+      "url": "https://www.wired.com/story/ulta-coupon",
+      "image": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png"
+    },
+    {
+      "id": "194487bd0d258329",
+      "title": "Home Depot Promo Codes: 30% Off in December 2026",
+      "summary": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-16T06:00:00Z",
+      "url": "https://www.wired.com/story/home-depot-promo-code",
+      "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png"
+    },
+    {
+      "id": "b6650a5bc0b1fd7b",
+      "title": "Total Wireless Promo Codes & Deals: 50% Off Select Plans",
+      "summary": "Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-16T06:00:00Z",
+      "url": "https://www.wired.com/story/total-wireless-promo-code",
+      "image": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg"
+    },
+    {
+      "id": "697187ea47083ab3",
+      "title": "Nike Promo Codes and Discounts: 30% for December 2026",
+      "summary": "Check out our deals for Nike this December 2026, including 15% off select purchases.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-16T06:00:00Z",
+      "url": "https://www.wired.com/story/nike-promo-code",
+      "image": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg"
     },
     {
       "id": "99a7bb0ffd774b71",
@@ -1560,11 +1828,11 @@
       "id": "5d88a7249303c6ae",
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
       "summary": "The Muse app will be available only on iOS in India at launch.",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "countries": [
         "IN"
       ],
-      "category": "Tech",
+      "category": "AI",
       "publishedAt": "2026-12-16T03:42:00Z",
       "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp"
     },
@@ -1592,30 +1860,6 @@
       "publishedAt": "2026-12-16T03:15:56Z",
       "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users",
       "image": "https://www.engadget.com/img/gallery/google-makes-geminis-ability-to-do-repetitive-tasks-on-mac-available-to-free-users/l-intro-1797390731.jpg"
-    },
-    {
-      "id": "b15104217f6b82aa",
-      "title": "Way faster lossless compression with LLMs",
-      "summary": "Article URL: https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/ Comments URL: https://news.ycombinator.com/item?id=50913660 Points: 122 # Comments: 44",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-16T01:42:12Z",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms"
-    },
-    {
-      "id": "9c71f68cbb51e0de",
-      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-      "summary": "Article URL: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/ Comments URL: https://news.ycombinator.com/item?id=50913292 Points: 56 # Comments: 54",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-16T01:02:34Z",
-      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out"
     },
     {
       "id": "d6db97c165aa2499",
@@ -1656,26 +1900,14 @@
       "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"
     },
     {
-      "id": "fec49a11119163b3",
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "summary": "https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 727 # Comments: 254",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-16T00:36:57Z",
-      "url": "https://openintelligence.foundation/protect-open-models"
-    },
-    {
       "id": "a0fb9b3e4b4ff77a",
       "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
       "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
-      "source": "TechCrunch",
+      "source": "TechCrunch Venture",
       "countries": [
         "IN"
       ],
-      "category": "Startups",
+      "category": "Funding",
       "publishedAt": "2026-12-16T00:30:00Z",
       "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders"
     },
@@ -1692,38 +1924,14 @@
       "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b"
     },
     {
-      "id": "1331141b491dc772",
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "summary": "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 581 # Comments: 120",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-16T00:26:59Z",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
-    },
-    {
-      "id": "05e828640474487c",
-      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "summary": "Article URL: https://www.aeaweb.org/articles?id=10.1257/aer.20231366 Comments URL: https://news.ycombinator.com/item?id=50912733 Points: 109 # Comments: 73",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-16T00:03:43Z",
-      "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.20231366"
-    },
-    {
       "id": "30311b347e62b076",
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "countries": [
         "WORLD"
       ],
-      "category": "Cybersecurity",
+      "category": "AI",
       "publishedAt": "2026-12-15T23:48:41Z",
       "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks"
     },
@@ -1779,30 +1987,6 @@
       "image": "https://www.engadget.com/img/gallery/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/l-intro-1797374002.jpg"
     },
     {
-      "id": "c876e3b0ceac1fe4",
-      "title": "Gemini Decision 2",
-      "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 386 # Comments: 111",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-15T22:07:20Z",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2"
-    },
-    {
-      "id": "2216db65db911c61",
-      "title": "AI was cheap until we couldn't work without it",
-      "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 209 # Comments: 254",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-15T21:57:34Z",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it"
-    },
-    {
       "id": "cb54ba7291cbad39",
       "title": "Gemini’s computer use is now free on Mac",
       "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like…",
@@ -1840,18 +2024,6 @@
       "image": "https://www.engadget.com/img/gallery/you-can-now-edit-your-bluesky-posts/l-intro-1797369822.jpg"
     },
     {
-      "id": "6dd4920c28922dff",
-      "title": "Statement on Blacklight Findings",
-      "summary": "Article URL: https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/ Comments URL: https://news.ycombinator.com/item?id=50910904 Points: 99 # Comments: 30",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-15T21:21:36Z",
-      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings"
-    },
-    {
       "id": "ab546075fe29a37c",
       "title": "The New York Times reaches AI licensing deal with Google",
       "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI…",
@@ -1887,18 +2059,6 @@
       "category": "AI",
       "publishedAt": "2026-12-15T20:49:47Z",
       "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents"
-    },
-    {
-      "id": "aac0e6565cdfb04a",
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "summary": "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 367 # Comments: 103",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-15T20:48:44Z",
-      "url": "https://www.health100.com/phr_privacy_policy"
     },
     {
       "id": "f34c6f03dd84ceb4",
@@ -2037,18 +2197,6 @@
       "category": "Tech",
       "publishedAt": "2026-12-15T19:15:36Z",
       "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button"
-    },
-    {
-      "id": "f3f6dc27be455fcb",
-      "title": "OpenPilot 1.0",
-      "summary": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 816 # Comments: 302",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-15T19:14:36Z",
-      "url": "https://blog.comma.ai/openpilot1.0"
     },
     {
       "id": "36b77b871f4efee6",
@@ -2466,19 +2614,6 @@
       "image": "https://www.engadget.com/img/gallery/apple-starts-shipping-mac-minis-assembled-at-its-houston-campus/l-intro-1797350340.jpg"
     },
     {
-      "id": "2662bbc02555b0a7",
-      "title": "The simplest way to move your Android Auto taskbar anywhere you want",
-      "summary": "Your Android Auto taskbar is stuck on the bottom or the side, and there's no setting to move it. A few quirks decide which one you get and how to switch.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-15T15:45:00Z",
-      "url": "https://www.engadget.com/2340238/move-android-auto-taskbar-anywhere-simple-guide",
-      "image": "https://www.engadget.com/img/gallery/the-simplest-way-to-move-your-android-auto-taskbar-anywhere-you-want/l-intro-1796766169.jpg"
-    },
-    {
       "id": "96c100de90a96131",
       "title": "BTRC commission meeting to sit 6 days early",
       "summary": "314th BTRC Commission meeting moved to December 22.",
@@ -2583,11 +2718,11 @@
       "id": "e06c34739e0138a8",
       "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
       "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "source": "TechCrunch AI",
+      "source": "TechCrunch Startups",
       "countries": [
         "WORLD"
       ],
-      "category": "AI",
+      "category": "Startups",
       "publishedAt": "2026-12-15T14:00:00Z",
       "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools"
     },
@@ -3250,19 +3385,6 @@
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9KRMDEX31ZGY8Q4TSC7V8HR.png"
     },
     {
-      "id": "09c87c2e8818f586",
-      "title": "How to clear the browsing history on your Amazon account (and why you should)",
-      "summary": "You can also temporarily pause the tracking tools or turn them off completely.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-14T13:45:00Z",
-      "url": "https://www.engadget.com/2338836/how-to-clear-browsing-history-amazon-account",
-      "image": "https://www.engadget.com/img/gallery/how-to-clear-the-browsing-history-on-your-amazon-account-and-why-you-should/l-intro-1796589928.jpg"
-    },
-    {
       "id": "49721ee77d6b396d",
       "title": "Micro Bot Wins; Experts Urge AI Mastery",
       "summary": "Micro Bot wins LFR; RoboCare tops BizTech Project Showcase Top two teams surpass 1.227-km Guinness World Record mark Experts stress AI prompting, robotics, and interdisciplinary teamwork",
@@ -3300,19 +3422,6 @@
       "publishedAt": "2026-12-14T13:16:08Z",
       "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUQzeLXjj09vZGu-27pFPB8Epa2JaIeplYofMSTlQqVFEmmkC7h_KjMmqOIrl6rLF-qw-TEwKL__K-0eJJX79r3OyaiStqP3yecVlIeYbWDrhTVbcuWBt6VwFoTETmDhFF4jk1_tvKysEal9pSlKwjVhYnQjJMbStzV-BkyBvZSe_EJp1sd40ydiVmN8vi/s1600/zzz.jpg"
-    },
-    {
-      "id": "4fa93a2416582a9a",
-      "title": "What happens to subscription accounts when the owner dies?",
-      "summary": "If you're handling a loved one's affairs, find out what happens to their subscription accounts after death and how to stop charges you shouldn't be paying.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-14T13:15:00Z",
-      "url": "https://www.engadget.com/2338834/what-happens-to-subscriptions-when-owner-dies",
-      "image": "https://www.engadget.com/img/gallery/what-happens-to-subscription-accounts-when-the-owner-dies/l-intro-1796577848.jpg"
     },
     {
       "id": "b31bc1f3f2f222c2",
@@ -3569,19 +3678,6 @@
       "publishedAt": "2026-12-14T01:50:41Z",
       "url": "https://digibanglatech.news/198549",
       "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b200fc847807.jpg"
-    },
-    {
-      "id": "2d60965df42c780d",
-      "title": "How to find Wi-Fi dead zones in your home using a Samsung Galaxy phone",
-      "summary": "A hidden tool can help you locate spots your network doesn't reach.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-14T01:30:00Z",
-      "url": "https://www.engadget.com/2338832/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone",
-      "image": "https://www.engadget.com/img/gallery/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/l-intro-1796419626.jpg"
     },
     {
       "id": "19160af9e800082f",
@@ -3925,18 +4021,6 @@
       "category": "Tech",
       "publishedAt": "2026-12-12T18:00:00Z",
       "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte"
-    },
-    {
-      "id": "90ea77f72bdc46b9",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "source": "TechCrunch",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-12T17:27:55Z",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown"
     },
     {
       "id": "145f5dd3b2f3ae57",
@@ -4427,91 +4511,6 @@
       "category": "Science",
       "publishedAt": "2026-12-11T13:10:00Z",
       "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling"
-    },
-    {
-      "id": "6a56f766ef28d043",
-      "title": "Meta’s Muse Charm is a little too cute",
-      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
-      "source": "The Verge AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-11T13:00:00Z",
-      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review"
-    },
-    {
-      "id": "afe76e65272a854f",
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal…",
-      "source": "The Verge AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-11T13:00:00Z",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
-    },
-    {
-      "id": "27f3583bc2ea7d75",
-      "title": "Four not-quite-breakthroughs that will shape 2027",
-      "summary": "Every year, our newsroom produces a list of 10 Breakthrough Technologies. It’s one of our favorite projects, and one we put a lot of thought into. We hope it helps our audience know which advances are really worth your attention. This is not that list. Rest…",
-      "source": "MIT Technology Review",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Science",
-      "publishedAt": "2026-12-11T10:00:00Z",
-      "url": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech"
-    },
-    {
-      "id": "84fedbbac0ca6634",
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and…",
-      "source": "MIT Technology Review",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Science",
-      "publishedAt": "2026-12-11T10:00:00Z",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping"
-    },
-    {
-      "id": "15192b221ddbcae2",
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster…",
-      "source": "The Verge AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-11T09:07:13Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
-    },
-    {
-      "id": "85efe5f06476eeac",
-      "title": "ICC Communication Showcases Technology at DU",
-      "summary": "Starlink, broadband and corporate connectivity solutions on display. Solar-powered and motion-detecting surveillance cameras attract visitors. Company seeks new customers and business…",
-      "source": "Digi Bangla English",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-11T08:07:16Z",
-      "url": "https://digibanglatech.news/198215",
-      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b1bbc71ab904.jpg"
-    },
-    {
-      "id": "f2fe3f5e68f9af74",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "source": "TechCrunch AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-11T07:41:20Z",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal"
     }
   ]
 }
