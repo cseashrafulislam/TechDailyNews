@@ -1,10 +1,230 @@
 {
-  "generatedAt": "2026-12-17T22:07:00Z",
+  "generatedAt": "2026-12-18T05:25:42Z",
   "status": "live",
   "successfulFeeds": 21,
   "totalFeeds": 24,
   "articleCount": 360,
   "articles": [
+    {
+      "id": "bc3b7049edb44023",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "summary": "Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 29 # Comments: 3",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-18T02:53:49Z",
+      "url": "https://arxiv.org/abs/2612.26424"
+    },
+    {
+      "id": "d415438f019b6b66",
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "summary": "Article URL: https://github.com/tczajka/slow-sort Comments URL: https://news.ycombinator.com/item?id=50946046 Points: 15 # Comments: 6",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-18T02:14:33Z",
+      "url": "https://github.com/tczajka/slow-sort"
+    },
+    {
+      "id": "9f85da13e9371d8e",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-18T02:01:55Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+    },
+    {
+      "id": "2a479877d2b07d12",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "AI",
+      "publishedAt": "2026-12-18T01:32:25Z",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it"
+    },
+    {
+      "id": "019c9b4a2a8a02e5",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "source": "TechCrunch",
+      "countries": [
+        "IN"
+      ],
+      "category": "Funding",
+      "publishedAt": "2026-12-18T01:02:00Z",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite"
+    },
+    {
+      "id": "7abe01ac4b23e6ca",
+      "title": "Mathocalypse Tracker",
+      "summary": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 102 # Comments: 83",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-18T00:33:39Z",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker"
+    },
+    {
+      "id": "a022d5edfb27bdc8",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "summary": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 74 # Comments: 19",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-18T00:32:18Z",
+      "url": "https://www.pi.website/blog/pi1"
+    },
+    {
+      "id": "98e36d9006898ae4",
+      "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+      "summary": "Parents told the company in 2023 they were worried about the effect AI could have on their kids.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-18T00:09:49Z",
+      "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says",
+      "image": "https://www.engadget.com/img/gallery/google-was-reportedly-aware-schools-wouldnt-like-gemini-being-forced-on-children/l-intro-1797552368.jpg"
+    },
+    {
+      "id": "91969b34ea7fca89",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-17T23:52:44Z",
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"
+    },
+    {
+      "id": "9cbec51ba202a55e",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from…",
+      "source": "GitHub Blog",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-17T23:34:10Z",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day"
+    },
+    {
+      "id": "34e215484257392c",
+      "title": "Scout Motors will manufacture an Audi vehicle in the US",
+      "summary": "The vehicle will be the first US-made Audi (whenever it actually goes to production).",
+      "source": "Engadget",
+      "countries": [
+        "US"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-17T23:25:27Z",
+      "url": "https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us",
+      "image": "https://www.engadget.com/img/gallery/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/l-intro-1797549758.jpg"
+    },
+    {
+      "id": "e7161e36b56f5ba1",
+      "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
+      "summary": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-17T23:18:08Z",
+      "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler",
+      "image": "https://media.wired.com/photos/6b24687ca270127231ddec8a/master/pass/The-Gear-That%E2%80%99s-Helping-Me-Become-a-Minimalist-Traveler.jpg"
+    },
+    {
+      "id": "12dee5560a34cf2c",
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-17T23:05:35Z",
+      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble"
+    },
+    {
+      "id": "ddd84a515280649b",
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-17T23:04:20Z",
+      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034"
+    },
+    {
+      "id": "80cc93c197182272",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-17T22:55:45Z",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion"
+    },
+    {
+      "id": "f0c7d4c2ebcd6203",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "summary": "Article URL: https://github.com/FedNazar/KittenRed Comments URL: https://news.ycombinator.com/item?id=50944081 Points: 62 # Comments: 16",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-17T22:46:15Z",
+      "url": "https://github.com/FedNazar/KittenRed"
+    },
+    {
+      "id": "7229c1f3964c7c45",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-17T22:16:36Z",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says"
+    },
+    {
+      "id": "83b4cfd594c0e107",
+      "title": "NYC passes bill limiting Amazon's control over delivery drivers",
+      "summary": "The company says the new law will raise prices and force it to serve customers from outside the city.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-17T22:15:00Z",
+      "url": "https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers",
+      "image": "https://www.engadget.com/img/gallery/nyc-passes-bill-limiting-amazons-control-over-delivery-drivers/l-intro-1797450950.jpg"
+    },
     {
       "id": "638de0d7619431d1",
       "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
@@ -181,8 +401,8 @@
     },
     {
       "id": "2ea3de41600aa857",
-      "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
-      "summary": "Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-127227 Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 113 # Comments: 22",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 318 # Comments: 93",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -194,7 +414,7 @@
     {
       "id": "5b36d5beb01f796d",
       "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 35 # Comments: 3",
+      "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 222 # Comments: 33",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -370,7 +590,7 @@
     {
       "id": "f6299332e3be4c75",
       "title": "Mojo v1.3.0",
-      "summary": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 65 # Comments: 23",
+      "summary": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 124 # Comments: 44",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -378,6 +598,19 @@
       "category": "Software",
       "publishedAt": "2026-12-17T19:02:31Z",
       "url": "https://mojolang.org/releases/v1.3.0"
+    },
+    {
+      "id": "408c928a581b31cf",
+      "title": "Hi-Tech Park Officials Visit NovoOFC Fibre Optic Cable Plant",
+      "summary": "Production began in July at Kaliakair Hi-Tech Park The plant manufactures armoured, non-armoured and aerial fibre cables Annual production target stands at 100,000 kilometres",
+      "source": "Digi Bangla Local",
+      "countries": [
+        "BD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-17T19:01:45Z",
+      "url": "https://digibanglatech.news/198891",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b24af14be749.jpg"
     },
     {
       "id": "e721a6d3cb7ca8b8",
@@ -445,7 +678,7 @@
     {
       "id": "12be5a024826a820",
       "title": "Mistral 5 Nano and Flash",
-      "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 634 # Comments: 188",
+      "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 1132 # Comments: 311",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -495,11 +728,11 @@
       "id": "26bf876358f1e7ad",
       "title": "You can use Claude to dictate text in other apps and websites now",
       "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's…",
-      "source": "The Verge",
+      "source": "The Verge AI",
       "countries": [
         "WORLD"
       ],
-      "category": "Tech",
+      "category": "AI",
       "publishedAt": "2026-12-17T18:12:25Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
     },
@@ -580,7 +813,7 @@
     {
       "id": "293e9cf8213772ef",
       "title": "1Password autofill leaked name, email and partial card numbers",
-      "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 195 # Comments: 100",
+      "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 393 # Comments: 191",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -616,7 +849,7 @@
     {
       "id": "eb570c8874224c4b",
       "title": "Go 1.28 Release Candidate is released",
-      "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 133 # Comments: 57",
+      "summary": "Article URL: https://go.dev/doc/go1.28 Comments URL: https://news.ycombinator.com/item?id=50938897 Points: 184 # Comments: 72",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -628,7 +861,7 @@
     {
       "id": "699859a80f98f8df",
       "title": "Claude Conjectures",
-      "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 385 # Comments: 224",
+      "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 540 # Comments: 316",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -817,18 +1050,18 @@
       "id": "c0edce07187341a7",
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
       "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "countries": [
         "WORLD"
       ],
-      "category": "Science",
+      "category": "AI",
       "publishedAt": "2026-12-17T15:21:16Z",
       "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing"
     },
     {
       "id": "fffab87673621b44",
       "title": "USB Lidar",
-      "summary": "Article URL: https://github.com/RemiFM/USB-LiDAR-VL53L9 Comments URL: https://news.ycombinator.com/item?id=50937027 Points: 158 # Comments: 47",
+      "summary": "Article URL: https://github.com/RemiFM/USB-LiDAR-VL53L9 Comments URL: https://news.ycombinator.com/item?id=50937027 Points: 207 # Comments: 50",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -852,7 +1085,7 @@
     {
       "id": "a510a3146ad2bf78",
       "title": "Goodbye Electron: Native desktop and web on Rune",
-      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 718 # Comments: 401",
+      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 868 # Comments: 501",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -1000,7 +1233,7 @@
     {
       "id": "8cb6b6a4d1d1c7e3",
       "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-      "summary": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 205 # Comments: 76",
+      "summary": "Article URL: https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp Comments URL: https://news.ycombinator.com/item?id=50936130 Points: 231 # Comments: 96",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -1025,7 +1258,7 @@
     {
       "id": "df90261094ffcffb",
       "title": "BX3D Engine for NES",
-      "summary": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 56 # Comments: 6",
+      "summary": "https://x.com/benjedwards/status/2133306912720486587 Comments URL: https://news.ycombinator.com/item?id=50935913 Points: 153 # Comments: 22",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -1049,7 +1282,7 @@
     },
     {
       "id": "8d0106d598cb3aed",
-      "title": "Cybersecurity leaders are not all right",
+      "title": "Cybersecurity leaders are not alright",
       "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
       "source": "TechCrunch Security",
       "countries": [
@@ -1843,18 +2076,6 @@
       "url": "https://news.ycombinator.com/item?id=50927814"
     },
     {
-      "id": "c81a3d17ff63a6c8",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad…",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-16T23:02:25Z",
-      "url": "https://wisdomtable.ai/"
-    },
-    {
       "id": "ff16246ed131edb9",
       "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
       "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
@@ -1877,18 +2098,6 @@
       "category": "Tech",
       "publishedAt": "2026-12-16T22:30:49Z",
       "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california"
-    },
-    {
-      "id": "5dd1f0f219cfe4eb",
-      "title": "Windscribe Is Leaving Canada",
-      "summary": "Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/ Comments URL: https://news.ycombinator.com/item?id=50926931 Points: 549 # Comments: 117",
-      "source": "Hacker News",
-      "countries": [
-        "CA"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-16T22:05:48Z",
-      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada"
     },
     {
       "id": "c4216e1eab126aa1",
@@ -1939,18 +2148,6 @@
       "publishedAt": "2026-12-16T21:00:00Z",
       "url": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access",
       "image": "https://www.engadget.com/img/gallery/the-risks-of-giving-chatgpt-access-to-your-computer/l-intro-1797446770.jpg"
-    },
-    {
-      "id": "97134709d683b10c",
-      "title": "OpenCode – Degraded Performance",
-      "summary": "Article URL: https://opencode.ai/status/ Comments URL: https://news.ycombinator.com/item?id=50926021 Points: 3 # Comments: 0",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-16T20:58:30Z",
-      "url": "https://opencode.ai/status"
     },
     {
       "id": "c64ced234a59e0dc",
@@ -2027,18 +2224,6 @@
       "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us"
     },
     {
-      "id": "bd48a4f3622af70d",
-      "title": "Muse Ember 1.1",
-      "summary": "Article URL: https://dev.meta.ai/models/muse-ember Comments URL: https://news.ycombinator.com/item?id=50925648 Points: 202 # Comments: 83",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-16T20:31:53Z",
-      "url": "https://dev.meta.ai/models/muse-ember"
-    },
-    {
       "id": "9b3a007e391caf6a",
       "title": "This compact 45W power bank with two built-in cables is down to $30",
       "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50…",
@@ -2073,18 +2258,6 @@
       "category": "Tech",
       "publishedAt": "2026-12-16T20:21:56Z",
       "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"
-    },
-    {
-      "id": "aca19848d698d837",
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 331 # Comments: 121",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-16T20:07:25Z",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1"
     },
     {
       "id": "7595c0831db15b98",
@@ -2723,19 +2896,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGpmyzpZyNcGiLDkBYMkaN6kEH9F7bV9PVlaW5qnR2uEbzAVM35yelmO4WLp3HLTXSQcP7WYtQ0F0FWClLQMJBTW3Seqgd2dnIw6CbAFF6UGeuLj8NR6TbhWi7QNhzAkdscYsqeHg_BXe8fHGr7RB5zW8Pz1MeKINdNSobhcv-v-wCz9ALAhX1QwWsDpQ/s1600/redis-breach.jpg"
     },
     {
-      "id": "b366475540d28f3d",
-      "title": "Trettitre Retro Ambient Audio System review: A compact, stylish hub for all your physical music",
-      "summary": "Futuristic design and modern comforts will have you revisiting your music collection with the Trettitre Retro Ambient Audio System.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-16T12:30:00Z",
-      "url": "https://www.engadget.com/2347503/trettitre-retro-ambient-audio-system-review",
-      "image": "https://www.engadget.com/img/gallery/trettitre-retro-ambient-audio-system-review-a-compact-stylish-hub-for-all-your-physical-music/l-intro-1797391717.jpg"
-    },
-    {
       "id": "96476df30ebad320",
       "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
       "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
@@ -3032,32 +3192,6 @@
       "image": "https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg"
     },
     {
-      "id": "697187ea47083ab3",
-      "title": "Nike Promo Codes and Discounts: 30% for December 2026",
-      "summary": "Check out our deals for Nike this December 2026, including 15% off select purchases.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-16T06:00:00Z",
-      "url": "https://www.wired.com/story/nike-promo-code",
-      "image": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg"
-    },
-    {
-      "id": "dd07c1bd9a0e565c",
-      "title": "Motorola Coupon Code for December 2026",
-      "summary": "Upgrade your smartphone for less with the latest Motorola promo codes, free shipping offers, and exclusive seasonal discounts.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-16T06:00:00Z",
-      "url": "https://www.wired.com/story/motorola-coupon-code",
-      "image": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png"
-    },
-    {
       "id": "b6650a5bc0b1fd7b",
       "title": "Total Wireless Promo Codes & Deals: 50% Off Select Plans",
       "summary": "Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.",
@@ -3069,6 +3203,19 @@
       "publishedAt": "2026-12-16T06:00:00Z",
       "url": "https://www.wired.com/story/total-wireless-promo-code",
       "image": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg"
+    },
+    {
+      "id": "697187ea47083ab3",
+      "title": "Nike Promo Codes and Discounts: 30% for December 2026",
+      "summary": "Check out our deals for Nike this December 2026, including 15% off select purchases.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-16T06:00:00Z",
+      "url": "https://www.wired.com/story/nike-promo-code",
+      "image": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg"
     },
     {
       "id": "60487b18e1191178",
@@ -3097,19 +3244,6 @@
       "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b223394b0165.jpg"
     },
     {
-      "id": "470da2449307b8b7",
-      "title": "NASA probe reveals a heliosphere structure we've never seen before",
-      "summary": "NASA's Interstellar Mapping and Acceleration Probe (IMAP) has already made new discoveries about the heliosphere, six months after starting its mission.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-16T04:43:02Z",
-      "url": "https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament",
-      "image": "https://www.engadget.com/img/gallery/nasa-probe-reveals-a-heliosphere-structure-weve-never-seen-before/l-intro-1797396035.jpg"
-    },
-    {
       "id": "5d88a7249303c6ae",
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
       "summary": "The Muse app will be available only on iOS in India at launch.",
@@ -3120,19 +3254,6 @@
       "category": "AI",
       "publishedAt": "2026-12-16T03:42:00Z",
       "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp"
-    },
-    {
-      "id": "a9f2ff97c8604147",
-      "title": "Google makes Gemini's ability to do 'repetitive tasks' on Mac available to free users",
-      "summary": "Google Gemini's 'Computer Use' feature on Mac doesn't require a paid subscription anymore.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-16T03:15:56Z",
-      "url": "https://www.engadget.com/2347493/google-gemini-computer-use-mac-app-free-users",
-      "image": "https://www.engadget.com/img/gallery/google-makes-geminis-ability-to-do-repetitive-tasks-on-mac-available-to-free-users/l-intro-1797390731.jpg"
     },
     {
       "id": "a6ff971a36aeffdb",
@@ -3565,18 +3686,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2twyvoA5J5un4Ux9nHdaa2Bgok-JKxSBV-X19OY1_6Z4rxQVCtUH_lJarI6_j2DOW4o89zORemDpGy_8eT93lVuZjSqWy8bLSJqeSJz-s3ikhgjWbMJMS7qbPj_jmTkWi3pjkA8EVakhpDjrUIy5DebSXm_c3zHtjOQOLDl7HLARwO7_IXfvwKCmNlI0/s1600/bitcoin-taproot.jpg"
     },
     {
-      "id": "b4630c6f8c34f2dd",
-      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
-      "summary": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
-      "source": "TechCrunch",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-15T16:07:47Z",
-      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions"
-    },
-    {
       "id": "ff95f8a8cc405d74",
       "title": "Public’s new trading platform is built around AI",
       "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create…",
@@ -3637,18 +3746,6 @@
       "category": "AI",
       "publishedAt": "2026-12-15T15:11:14Z",
       "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china"
-    },
-    {
-      "id": "accd3381e12f7a0e",
-      "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
-      "summary": "The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes.",
-      "source": "TechCrunch",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-15T15:02:42Z",
-      "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays"
     },
     {
       "id": "7d5b7e383d0051de",
@@ -4405,106 +4502,6 @@
       "publishedAt": "2026-12-14T07:45:47Z",
       "url": "https://digibanglatech.news/198516",
       "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b1fc7e290dfa.jpg"
-    },
-    {
-      "id": "5a269643bc55c13f",
-      "title": "Instagram, Facebook, WhatsApp and Other Meta Services Hit by US Outage",
-      "summary": "Meta Platforms services, including Instagram, Facebook, Muse and WhatsApp, became unavailable to thousands of users in the United States on Sunday. According to outage monitoring website Downdetector, more…",
-      "source": "Digi Bangla English",
-      "countries": [
-        "US"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-14T06:06:40Z",
-      "url": "https://digibanglatech.news/198477",
-      "image": "https://digibanglatech.news/uploads/images/202501/image_870x580_67879d405b678.jpg"
-    },
-    {
-      "id": "3a0c89d0a392b63f",
-      "title": "UFTB Pledges Tech-Driven Knowledge Nation",
-      "summary": "UFTB VC Prof. Moktar Ali lays wreath at Mirpur Registrar, proctor, research director, faculty, and staff attend VC calls for building a knowledge-based, tech-driven Bangladesh",
-      "source": "Digi Bangla Local",
-      "countries": [
-        "BD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-14T06:04:40Z",
-      "url": "https://digibanglatech.news/198512",
-      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b1fbe8ff201a.jpg"
-    },
-    {
-      "id": "72690fdd6e22fe7b",
-      "title": "Internet Governance in the Age of AI: New Responsibilities Before Bangladesh’s Parliament",
-      "summary": "",
-      "source": "Digi Bangla English",
-      "countries": [
-        "BD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-14T04:47:25Z",
-      "url": "https://digibanglatech.news/198500",
-      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b1fb7e097dbb.jpg"
-    },
-    {
-      "id": "c8ab27427ff05882",
-      "title": "Fintech Inclusion Draws Global Attention",
-      "summary": "World Bank Chief Economist Michael Kremer visits bKash headquarters Kamal Quadir briefs him on 15-year digital finance journey Kremer praises bKash's role toward a cashless economy",
-      "source": "Digi Bangla Local",
-      "countries": [
-        "BD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-14T01:50:41Z",
-      "url": "https://digibanglatech.news/198549",
-      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b200fc847807.jpg"
-    },
-    {
-      "id": "19160af9e800082f",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "source": "TechCrunch AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-13T21:51:05Z",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones"
-    },
-    {
-      "id": "88738abe2da38ba9",
-      "title": "The best apps to make new friends right now",
-      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-      "source": "TechCrunch",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-13T20:00:00Z",
-      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help"
-    },
-    {
-      "id": "f39ba0158385aaf4",
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit of their career, and…",
-      "source": "The Verge",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-13T19:43:13Z",
-      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview"
-    },
-    {
-      "id": "caef79540627ec14",
-      "title": "Claude users’ biggest request is AI safety",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "source": "TechCrunch AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-13T19:33:17Z",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety"
     }
   ]
 }
