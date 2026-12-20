@@ -1,14 +1,215 @@
 {
-  "generatedAt": "2026-12-20T05:03:20Z",
+  "generatedAt": "2026-12-20T12:19:39Z",
   "status": "live",
   "successfulFeeds": 22,
   "totalFeeds": 24,
   "articleCount": 360,
   "articles": [
     {
+      "id": "784ec433b8e4727b",
+      "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+      "summary": "Average global surface air temperature for an entire month was more than 2° Celsius.",
+      "source": "Ars Technica",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-20T12:05:36Z",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg"
+    },
+    {
+      "id": "3cf8671b0f0af9ba",
+      "title": "This Screen-Free Digital Camera Makes It Painless to Print Photos",
+      "summary": "Tired of AI-polished smartphone photos? Rolling Square’s Await gives you charming, grainy snaps and automates the trip to the print shop.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-20T12:00:00Z",
+      "url": "https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless",
+      "image": "https://media.wired.com/photos/6b21d05f44848602c18cd079/master/pass/DSC_0722.jpg"
+    },
+    {
+      "id": "8eb530568dbecf8e",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "AI",
+      "publishedAt": "2026-12-20T11:59:15Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    },
+    {
+      "id": "4accbc8008c5c79c",
+      "title": "The US Has a Poop Problem, and Congress Just Made It Worse",
+      "summary": "BAAJA will weaken or entirely remove some of the ways factory farms are regulated, including how they manage their massive amounts of waste.",
+      "source": "Wired",
+      "countries": [
+        "US"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-20T11:30:00Z",
+      "url": "https://www.wired.com/story/the-us-has-a-poop-problem-and-congress-just-made-it-worse",
+      "image": "https://media.wired.com/photos/6b22c25be9f5edbd1c777028/master/pass/climate-animal-manure-congress.jpg"
+    },
+    {
+      "id": "e5a40075ee9453b9",
+      "title": "The Best Aer Deals (2026): 15% Off Travel Backpacks, Slings, and More",
+      "summary": "Our favorite commuter, weekend, and travel backpacks are a clean 15 percent off, with fast and free holiday shipping too.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-20T11:15:00Z",
+      "url": "https://www.wired.com/story/best-aer-deals-december-2026",
+      "image": "https://media.wired.com/photos/6b25b7c269822405d39bdac9/master/pass/Aer-Quietly-Dropped-the-Price-on-Last-Year%E2%80%99s-Best-Backpacks.jpg"
+    },
+    {
+      "id": "881f2e4eec902c03",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 42 # Comments: 12",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-20T11:13:15Z",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
+    },
+    {
+      "id": "f75df19c1d4a68b1",
+      "title": "10 Best Coffee Subscriptions (2026), Tested by Caffeine Hounds",
+      "summary": "We tried dozens of the best coffee subscriptions to find freshly roasted, delicious coffee for every taste.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-20T11:06:00Z",
+      "url": "https://www.wired.com/story/best-coffee-subscription",
+      "image": "https://media.wired.com/photos/6ab5b6a391f3c7f71908e5ec/master/pass/I-Tried-Dozens-of-Roasters.-These-Are-the-10-Best-Coffee-Subscriptions.jpg"
+    },
+    {
+      "id": "45c01e825064ed1a",
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 21 # Comments: 3",
+      "source": "Hacker News",
+      "countries": [
+        "US"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-20T10:44:11Z",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388"
+    },
+    {
+      "id": "9133c3409d48cb6e",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "AI",
+      "publishedAt": "2026-12-20T10:30:00Z",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+      "image": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg"
+    },
+    {
+      "id": "4d8d1456c56f389d",
+      "title": "Google confirms sign-in requirement for extensive search results",
+      "summary": "Article URL: https://www.androidauthority.com/google-search-account-comment-3747661/ Comments URL: https://news.ycombinator.com/item?id=50975289 Points: 31 # Comments: 6",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-20T10:19:42Z",
+      "url": "https://www.androidauthority.com/google-search-account-comment-3747661"
+    },
+    {
+      "id": "e0ff94536337fb41",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment…",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-20T09:50:06Z",
+      "url": "https://news.ycombinator.com/item?id=50975131"
+    },
+    {
+      "id": "002d63237b2bfbae",
+      "title": "Global Cloud and AI Summit Draws Bangladesh Participation",
+      "summary": "Joined AWS re:Invent 2026 in Las Vegas Explored agentic AI and Amazon Bedrock Expanding cloud in banking and health",
+      "source": "Digi Bangla English",
+      "countries": [
+        "BD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-20T08:04:33Z",
+      "url": "https://digibanglatech.news/199090",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b27c1b969cbc.jpg"
+    },
+    {
+      "id": "b163eb51b4e3ce0a",
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "summary": "Article URL: https://publicseminar.org/2026/12/archives-in-the-age-of-ai/ Comments URL: https://news.ycombinator.com/item?id=50974465 Points: 12 # Comments: 1",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-20T07:51:46Z",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai"
+    },
+    {
+      "id": "49611ffbc6911667",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 218 # Comments: 53",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-20T07:48:49Z",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers"
+    },
+    {
+      "id": "bf65fb22a8fb68b8",
+      "title": "Government Plans Innovation Hubs Across 24 Universities",
+      "summary": "◆ World Bank-backed innovation hubs planned across 24 universities. ◆ Tk2.88 crore allocated for research and innovation initiatives. ◆ Tk500 crore startup allocation highlighted by PM's adviser.",
+      "source": "Digi Bangla Local",
+      "countries": [
+        "BD"
+      ],
+      "category": "Startups",
+      "publishedAt": "2026-12-20T06:35:59Z",
+      "url": "https://digibanglatech.news/199058",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b27771b3a6c1.jpg"
+    },
+    {
+      "id": "6fc85dcf009e8a79",
+      "title": "BTRC to Auction 900MHz Spectrum; Grameenphone Opts Out",
+      "summary": "◆ BTRC to auction 8.4MHz of spectrum on December 21. ◆ Banglalink confirms participation; Grameenphone stays out. ◆ Robi's participation remained undecided at reporting time.",
+      "source": "Digi Bangla English",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-20T04:37:11Z",
+      "url": "https://digibanglatech.news/199070",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b27918320e46.jpg"
+    },
+    {
       "id": "11b9e5682384cefc",
       "title": "AMD's Venice SoC: Navigating the Data Canals",
-      "summary": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 17 # Comments: 0",
+      "summary": "Article URL: https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data Comments URL: https://news.ycombinator.com/item?id=50973175 Points: 72 # Comments: 15",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -20,7 +221,7 @@
     {
       "id": "645af50809bccd5c",
       "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 101 # Comments: 39",
+      "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 453 # Comments: 206",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -32,7 +233,7 @@
     {
       "id": "0c866cbd2d1d9d5a",
       "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "summary": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 19 # Comments: 1",
+      "summary": "Article URL: https://github.com/gianklug/esp-dect Comments URL: https://news.ycombinator.com/item?id=50972864 Points: 109 # Comments: 32",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -44,7 +245,7 @@
     {
       "id": "0d088d3d71c2f9b6",
       "title": "Claudnt: A chatbot that refuses every request",
-      "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 180 # Comments: 33",
+      "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 331 # Comments: 58",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -82,7 +283,7 @@
     {
       "id": "e02888c435286b8e",
       "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 147 # Comments: 125",
+      "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 282 # Comments: 231",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -171,7 +372,7 @@
     {
       "id": "c26f7d3e6897d4dc",
       "title": "Don't pay Claude API rates",
-      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 577 # Comments: 274",
+      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 813 # Comments: 373",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -321,7 +522,7 @@
     {
       "id": "2662a84804912894",
       "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
-      "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 85 # Comments: 7",
+      "summary": "Article URL: https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html Comments URL: https://news.ycombinator.com/item?id=50969462 Points: 110 # Comments: 8",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -522,7 +723,7 @@
     {
       "id": "ef6a4e393de341ce",
       "title": "Brilliant computer chip Diné weaving",
-      "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 156 # Comments: 19",
+      "summary": "Article URL: http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html Comments URL: https://news.ycombinator.com/item?id=50967977 Points: 172 # Comments: 19",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -710,7 +911,7 @@
     {
       "id": "da8a37e0b4973d67",
       "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1773 # Comments: 425",
+      "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1957 # Comments: 456",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -785,7 +986,7 @@
     {
       "id": "2134ee52dfd1c03f",
       "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 314 # Comments: 282",
+      "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 387 # Comments: 354",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -872,7 +1073,7 @@
     {
       "id": "652ec890b5badd90",
       "title": "What code looks like when you're blind",
-      "summary": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 278 # Comments: 38",
+      "summary": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 396 # Comments: 45",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -884,7 +1085,7 @@
     {
       "id": "5e63ddd64ea6a6dd",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "summary": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2185 # Comments: 758",
+      "summary": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2526 # Comments: 853",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -967,18 +1168,6 @@
       "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg"
     },
     {
-      "id": "aa7b43ecbeb909b6",
-      "title": "Pwning the Wii: Contentbomb",
-      "summary": "See also https://layle.me/posts/contentbomb-update/ Comments URL: https://news.ycombinator.com/item?id=50964485 Points: 20 # Comments: 2",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-19T12:47:13Z",
-      "url": "https://layle.me/posts/contentbomb"
-    },
-    {
       "id": "9f3957fcb9cc60ba",
       "title": "‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story",
       "summary": "Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.",
@@ -1031,19 +1220,6 @@
       "image": "https://media.wired.com/photos/6b249a3f85b5e18be1b74094/master/pass/The-Best-AT&T-Plans-Explained.jpg"
     },
     {
-      "id": "737cee4ddaf7c6ab",
-      "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
-      "summary": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-19T11:00:00Z",
-      "url": "https://www.wired.com/story/best-sonos-deals-december-2026",
-      "image": "https://media.wired.com/photos/6b2584741ce28d6407c98bc1/master/pass/The-Best-Sonos-Deals-Right-Now.jpg"
-    },
-    {
       "id": "4eb8f53ad7c2124b",
       "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
       "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
@@ -1055,6 +1231,19 @@
       "publishedAt": "2026-12-19T11:00:00Z",
       "url": "https://www.wired.com/story/dune-ai-weapons-warfare",
       "image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg"
+    },
+    {
+      "id": "737cee4ddaf7c6ab",
+      "title": "The Best Sonos Deals (2026): 30% Off Soundbars and Speakers",
+      "summary": "Give the gift of sound (or upgrade your own) with big discounts on our favorite soundbars and home speakers from the brand.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-19T11:00:00Z",
+      "url": "https://www.wired.com/story/best-sonos-deals-december-2026",
+      "image": "https://media.wired.com/photos/6b2584741ce28d6407c98bc1/master/pass/The-Best-Sonos-Deals-Right-Now.jpg"
     },
     {
       "id": "631f3a6204419e96",
@@ -1094,30 +1283,6 @@
       "publishedAt": "2026-12-19T09:33:35Z",
       "url": "https://digibanglatech.news/199015",
       "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b2678273a5c4.jpg"
-    },
-    {
-      "id": "6a0ffece644964cf",
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank…",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-19T08:04:59Z",
-      "url": "https://news.ycombinator.com/item?id=50962809"
-    },
-    {
-      "id": "5798a41b9f248c40",
-      "title": "Show HN: ML News – Hacker News for machine learning related content",
-      "summary": "I'm learning ML at the moment + having fun creating \"news\" sites where agents can do content discovery (see https://tradernews.fyi and https://venturenews.fyi ). ML News ( https://mlnews.fyi/ ) is for ML. Every day it finds interesting ML papers, opinion…",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-19T07:25:36Z",
-      "url": "https://mlnews.fyi/"
     },
     {
       "id": "237f9ceaedca1265",
@@ -1196,42 +1361,6 @@
       "publishedAt": "2026-12-19T06:00:00Z",
       "url": "https://www.wired.com/story/dazn-promo-code",
       "image": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png"
-    },
-    {
-      "id": "366e647eb4ad9d87",
-      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
-      "summary": "Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 299 # Comments: 144",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-19T05:17:10Z",
-      "url": "https://opendingo.com/research/2026-11-popular-websites"
-    },
-    {
-      "id": "f73704486afa6302",
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "summary": "Article URL: https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter Comments URL: https://news.ycombinator.com/item?id=50961166 Points: 246 # Comments: 125",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-19T03:48:35Z",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"
-    },
-    {
-      "id": "1130ae980557250d",
-      "title": "Gitlab.com now supports post-quantum SSH keys",
-      "summary": "Article URL: https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/ Comments URL: https://news.ycombinator.com/item?id=50961089 Points: 234 # Comments: 36",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-19T03:32:27Z",
-      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh"
     },
     {
       "id": "167c705623fc5bd0",
@@ -2751,19 +2880,6 @@
       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models"
     },
     {
-      "id": "ac23c925535a9147",
-      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-17T18:16:09Z",
-      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors",
-      "image": "https://media.wired.com/photos/6b2438e3a270127231ddec84/master/pass/Audit-Frontier-Labs-Business.jpg"
-    },
-    {
       "id": "26bf876358f1e7ad",
       "title": "You can use Claude to dictate text in other apps and websites now",
       "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's…",
@@ -3157,19 +3273,6 @@
       "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
     },
     {
-      "id": "453de800612e66d7",
-      "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
-      "summary": "The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Cybersecurity",
-      "publishedAt": "2026-12-17T13:10:27Z",
-      "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design",
-      "image": "https://media.wired.com/photos/6b23d3635b12c21d8290d8e1/master/pass/GettyImages-2301766968.jpg"
-    },
-    {
       "id": "030cb47408f89350",
       "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
       "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch…",
@@ -3260,19 +3363,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/open-models-year-2026-1152x648.jpg"
     },
     {
-      "id": "7ec643d495fd5638",
-      "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
-      "summary": "Now-patched vulnerabilities potentially exposed WeChat’s Android users to a remote attack that new research ties to the spyware firm Candiru.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-17T12:00:00Z",
-      "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks",
-      "image": "https://media.wired.com/photos/6b22f484fd22d297b5a17116/master/pass/Security_A%20Malicious%20Friend%20Request%20Could%20Hack%20WeChat%20Accounts%20With%20Zero%20Clicks_v1.jpg"
-    },
-    {
       "id": "f0d2485c47b000c3",
       "title": "Tesla spent 2026 quietly quitting the car business",
       "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped…",
@@ -3283,19 +3373,6 @@
       "category": "Tech",
       "publishedAt": "2026-12-17T12:00:00Z",
       "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab"
-    },
-    {
-      "id": "cdea6324420af93b",
-      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
-      "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-17T11:45:00Z",
-      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks",
-      "image": "https://media.wired.com/photos/6b218a392d32475e8875ca1e/master/pass/culture_fake_celebrity_gossip_ai.jpg"
     },
     {
       "id": "b73919f9eaac0806",
@@ -3322,19 +3399,6 @@
       "publishedAt": "2026-12-17T11:30:39Z",
       "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4K3d0jfDY4rGSmQA-33hXCVNXx_HbK3rmfDZO9Z8J_3SCwdfElDKorSdKCiaP3TF2vLxuxTVTqSrstYihxYhUD3LHnD-eyfzWphqopc6cOTTbqM2EjtI6GkH1Q-OskyNt4CpLAGNUurf0xR8-f3KOQFogLHnWpvV9qEniuDdqrm0b7KLAjr3XVjaMoC6g/s1600/google-gemini.jpg"
-    },
-    {
-      "id": "e53015a014a27344",
-      "title": "A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form",
-      "summary": "The galaxy’s stars appear to be made up largely of light elements, upending the assumption that newer celestial bodies come together by relying on heavier atoms.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-17T11:30:00Z",
-      "url": "https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form",
-      "image": "https://media.wired.com/photos/6b22d8c4f870d67f21e8e3f4/master/pass/Pristine-Galaxy-Science-1962401946.jpg"
     },
     {
       "id": "7b1f086d624076a1",
@@ -3706,18 +3770,6 @@
       "publishedAt": "2026-12-16T19:46:55Z",
       "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg"
-    },
-    {
-      "id": "4b8cd3e546b26449",
-      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
-      "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While…",
-      "source": "The Verge",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-16T19:45:40Z",
-      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review"
     },
     {
       "id": "9899deee36c60c27",
@@ -4447,57 +4499,6 @@
       "category": "AI",
       "publishedAt": "2026-12-15T18:12:17Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music"
-    },
-    {
-      "id": "0a6f115665021abb",
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-      "source": "Ars Technica AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-15T18:00:31Z",
-      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg"
-    },
-    {
-      "id": "5af4750106aa3e62",
-      "title": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling",
-      "summary": "AG: Prediction market regulator \"cannot rewrite law to take control of sports betting.\"",
-      "source": "Ars Technica",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-15T17:39:31Z",
-      "url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/polymarket-1152x648.jpg"
-    },
-    {
-      "id": "8550d7048c6e0269",
-      "title": "Neanderthals used ocher to work reindeer hides during the last Ice Age",
-      "summary": "Neanderthal hunters wanted reindeer not just for meat, but for warm hides.",
-      "source": "Ars Technica",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-15T17:03:32Z",
-      "url": "https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sciadv.aej0132-f2-1152x648.jpg"
-    },
-    {
-      "id": "37cf59f57b777d6b",
-      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually…",
-      "source": "The Verge AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-15T16:46:04Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
     }
   ]
 }
