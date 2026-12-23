@@ -1,10 +1,125 @@
 {
-  "generatedAt": "2026-12-22T23:08:48Z",
+  "generatedAt": "2026-12-23T06:02:10Z",
   "status": "live",
-  "successfulFeeds": 22,
+  "successfulFeeds": 21,
   "totalFeeds": 24,
   "articleCount": 360,
   "articles": [
+    {
+      "id": "e88ffaa983e47f30",
+      "title": "BTRC to Hold Public Hearings Three Times a Year",
+      "summary": "BTRC plans to hold public hearings every four months. A total of 2,863 questions, complaints and opinions were submitted. Consumers urged to use the 100 shortcode and GRS for complaints. …",
+      "source": "Digi Bangla English",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-23T05:36:02Z",
+      "url": "https://digibanglatech.news/199337",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b2b5bf96ea61.jpg"
+    },
+    {
+      "id": "5414ae35ee64d68b",
+      "title": "Sweden’s Einride secures over €18.72 million in non-dilutive financing backed by a new customer contract",
+      "summary": "Einride, a Stockholm-based company developing electric and autonomous freight technology, has raised more than €18.72 million ($20 million). The raise comes in the form of a non-dilutive financing deal tied to a new customer contract, but the company did not…",
+      "source": "EU-Startups",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Startups",
+      "publishedAt": "2026-12-23T05:15:16Z",
+      "url": "https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract"
+    },
+    {
+      "id": "ecf7a5f6e9667746",
+      "title": "Beyond obesity and diabetes: Oviva agrees to buy HelloBetter to offer mental healthcare",
+      "summary": "Oviva, a Zurich-based digital health provider that treats weight-related conditions, has agreed to acquire German digital mental health company HelloBetter. The deal is expected to close in the first quarter of 2027, and HelloBetter will remain the group’s…",
+      "source": "EU-Startups",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Startups",
+      "publishedAt": "2026-12-23T04:14:45Z",
+      "url": "https://www.eu-startups.com/2026/12/beyond-obesity-and-diabetes-oviva-agrees-to-buy-hellobetter-to-offer-mental-healthcare"
+    },
+    {
+      "id": "2ee50f5fe68ac317",
+      "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
+      "summary": "SpaceX says it's the first time an entire orbital launch system was recovered.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-23T01:40:59Z",
+      "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time",
+      "image": "https://www.engadget.com/img/gallery/spacex-recovers-its-entire-starship-launch-system-for-the-first-time/l-intro-1797989894.jpg"
+    },
+    {
+      "id": "ca97a2ef0e4b8587",
+      "title": "How to clear the cache on your Apple TV",
+      "summary": "Is your Apple TV lagging or stuttering? Here's how to clear its system and app caches in seconds, plus a few extra tricks to keep tvOS running smoothly.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-23T01:00:00Z",
+      "url": "https://www.engadget.com/2347941/how-to-clear-cache-apple-tv",
+      "image": "https://www.engadget.com/img/gallery/how-to-clear-the-cache-on-your-apple-tv/l-intro-1796839912.jpg"
+    },
+    {
+      "id": "b2a1b65ffeb70e4b",
+      "title": "One UI 9's best privacy feature is buried where almost no one will find it",
+      "summary": "AI Network Guard cuts apps off from the internet altogether.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "url": "https://www.engadget.com/2347938/one-ui-9-best-privacy-feature-buried",
+      "image": "https://www.engadget.com/img/gallery/one-ui-9s-best-privacy-feature-is-buried-where-almost-no-one-will-find-it/l-intro-1797022915.jpg"
+    },
+    {
+      "id": "d4539cd8cc39cd06",
+      "title": "Google Home received an update in time for Christmas: Here's what's different",
+      "summary": "Google has pushed a lot of updates to its Home ecosystem in recent weeks.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-22T23:29:46Z",
+      "url": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different",
+      "image": "https://www.engadget.com/img/gallery/google-home-received-an-update-in-time-for-christmas-heres-whats-different/l-intro-1797981774.jpg"
+    },
+    {
+      "id": "557449ecd0473e0e",
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+      "source": "Ars Technica",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Science",
+      "publishedAt": "2026-12-22T23:14:44Z",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg"
+    },
+    {
+      "id": "b5c9784b8b31ff01",
+      "title": "Why it's important to regularly clean your Fitbit",
+      "summary": "Your fitness tracker can pick up a ton of bacteria.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-22T23:00:00Z",
+      "url": "https://www.engadget.com/2347935/why-important-regularly-clean-fitbit",
+      "image": "https://www.engadget.com/img/gallery/why-its-important-to-regularly-clean-your-fitbit/l-intro-1797020707.jpg"
+    },
     {
       "id": "b3ec849ea60b66db",
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
@@ -168,7 +283,7 @@
     {
       "id": "b364f0c034ed7c26",
       "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "source": "TechCrunch",
       "countries": [
         "WORLD"
@@ -1128,19 +1243,6 @@
       "image": "https://media.wired.com/photos/6b2078e2ed53b98c1d9d242c/master/pass/politics_usaid_lawsuits_files.jpg"
     },
     {
-      "id": "9396fdd34a2805d5",
-      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-      "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-22T11:00:00Z",
-      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai",
-      "image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg"
-    },
-    {
       "id": "d737c3fb05aacb26",
       "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
       "summary": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.",
@@ -1152,6 +1254,19 @@
       "publishedAt": "2026-12-22T11:00:00Z",
       "url": "https://www.wired.com/story/expired-tired-wired-far-right-2027",
       "image": "https://media.wired.com/photos/6b1c8f1b2209bfc9366f5ba9/master/pass/politics_far_right_hard_year_2027.jpg"
+    },
+    {
+      "id": "9396fdd34a2805d5",
+      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-22T11:00:00Z",
+      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai",
+      "image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg"
     },
     {
       "id": "5ba5f80a555d33cd",
@@ -1953,19 +2068,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
     },
     {
-      "id": "793738f106cbc089",
-      "title": "Why this Nintendo handheld console was rarely seen in the US",
-      "summary": "Between the Gameboy and the Gameboy Color, there was another variant.",
-      "source": "Engadget",
-      "countries": [
-        "US"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-21T19:00:00Z",
-      "url": "https://www.engadget.com/2346277/why-nintendo-handheld-console-gameboy-light-rarely-seen-in-us",
-      "image": "https://www.engadget.com/img/gallery/why-this-nintendo-handheld-console-was-rarely-seen-in-the-us/l-intro-1797328471.jpg"
-    },
-    {
       "id": "7bc89b3673151243",
       "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
       "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used…",
@@ -1990,19 +2092,6 @@
       "publishedAt": "2026-12-21T18:33:29Z",
       "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCMXVPKY25uI2p5ASZTF2LrYI758sOKRWycLs3Y5ziHfkmINKDhCRk4eKkX2kg2GGr-p7odZMPXNYIuS4M4tUJa6OMTvGHDjY9q2OZDQOrUygJgPPcZBfJQOic22VP2VCnsovn16C_-gM2taUvup_hqvsFECWGpzZb7O7uAerMza5qGVAYcDeLAthsAXI/s1600/hackersss.jpg"
-    },
-    {
-      "id": "6f5b72e914f5fc4c",
-      "title": "How much does a refurbished PlayStation 5 typically cost?",
-      "summary": "Is a refurbished PS5 worth buying? What are your other options?",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-21T18:15:00Z",
-      "url": "https://www.engadget.com/2346276/how-much-refurbished-ps5-costs",
-      "image": "https://www.engadget.com/img/gallery/how-much-does-a-refurbished-playstation-5-typically-cost/l-intro-1797326181.jpg"
     },
     {
       "id": "573baa22f4c74270",
@@ -2093,19 +2182,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1bqJZ-7-FIb9gACgdCcFe3bmr7vyI1WWu9IJzrTQ19PsDBJX_jQLuh0nSm9xbLbh7hrwjLkwUFh4mWckQAudlhpq8jvwttj9AsJDQ-DFerNvVVhP0WJkreMGszlPmun92GKRZhiyu4CYY1yIjEDwzerJurVP7wrsrjyvZqdYfw35wu_F_94WfsEXjBHgB/s1600/trle.jpg"
     },
     {
-      "id": "4b87587793f08135",
-      "title": "5 ways your AirPods changed with iOS 27",
-      "summary": "What new features does iOS 27 bring to your AirPods?",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-21T17:45:00Z",
-      "url": "https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27",
-      "image": "https://www.engadget.com/img/gallery/5-ways-your-airpods-changed-with-ios-27/l-intro-1797326617.jpg"
-    },
-    {
       "id": "b2c1c3eca715260e",
       "title": "Proton takes on Google Translate with a privacy-focused translation service",
       "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
@@ -2140,32 +2216,6 @@
       "category": "Cybersecurity",
       "publishedAt": "2026-12-21T17:22:16Z",
       "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
-    },
-    {
-      "id": "1d7650d68e805c51",
-      "title": "OpenAI just announced a program that will give select companies access to its most advanced models",
-      "summary": "It's called Voyager and starts with a limited rollout of the brand-new GPT-Ada.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-21T17:17:57Z",
-      "url": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models",
-      "image": "https://www.engadget.com/img/gallery/openai-just-announced-a-program-that-will-give-select-companies-access-to-its-most-advanced-models/l-intro-1797873396.jpg"
-    },
-    {
-      "id": "7c6c697d3d18924d",
-      "title": "Smart TV updates aren't always for your benefit — Here's why",
-      "summary": "Should you update your smart TV? Firmware updates can add useful features while secretly introducing ads and aggressive data tracking.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-21T17:15:00Z",
-      "url": "https://www.engadget.com/2346273/smart-tv-updates-constantly-not-always-your-benefit",
-      "image": "https://www.engadget.com/img/gallery/smart-tv-updates-arent-always-for-your-benefit-heres-why/l-intro-1797328240.jpg"
     },
     {
       "id": "03c0ca85acbc4827",
@@ -4449,19 +4499,6 @@
       "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang"
     },
     {
-      "id": "eaf935eecdbff368",
-      "title": "Celebrate the holidays with this nanoscale Christmas tree",
-      "summary": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
-      "source": "Ars Technica",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-17T20:51:14Z",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/nanotree-1152x648-1797519408.jpg"
-    },
-    {
       "id": "9d9b0fb52520d1b9",
       "title": "Online System Planned for Teacher Transfers",
       "summary": "Education Minister plans an online system to ensure transparency in teacher transfers Transfers will rely on fixed criteria and tenure rather than personal…",
@@ -4473,43 +4510,6 @@
       "publishedAt": "2026-12-17T20:02:29Z",
       "url": "https://digibanglatech.news/198960",
       "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b258ff49eba1.jpg"
-    },
-    {
-      "id": "7c15b92f8f920c91",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "source": "TechCrunch AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-17T19:55:41Z",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china"
-    },
-    {
-      "id": "73e1e7dda6881f0a",
-      "title": "Small pipes could be a big business — if Autofac can automate it",
-      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a…",
-      "source": "TechCrunch AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-17T19:30:32Z",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it"
-    },
-    {
-      "id": "36acf826c88e0ef0",
-      "title": "Caspian Raven Cyber Espionage Campaign Targets Email Accounts in Bangladesh",
-      "summary": "Attackers attempted to identify valid Microsoft 365 accounts BGD e-GOV CIRT rated the campaign high risk No successful compromise has been confirmed in Bangladesh",
-      "source": "Digi Bangla English",
-      "countries": [
-        "BD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-17T19:21:51Z",
-      "url": "https://digibanglatech.news/198883",
-      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b24350aa6ac4.jpg"
     }
   ]
 }
