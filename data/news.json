@@ -1,10 +1,157 @@
 {
-  "generatedAt": "2026-12-23T22:57:44Z",
+  "generatedAt": "2026-12-24T06:07:06Z",
   "status": "live",
   "successfulFeeds": 22,
   "totalFeeds": 24,
   "articleCount": 360,
   "articles": [
+    {
+      "id": "b2733e77f47da75b",
+      "title": "OpenAI just banned Codex from composing music through code",
+      "summary": "Article URL: https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/ Comments URL: https://news.ycombinator.com/item?id=51033607 Points: 19 # Comments: 5",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-24T05:23:39Z",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music"
+    },
+    {
+      "id": "bc025a59bf0f47c9",
+      "title": "Bangladesh Wins AI Gold in Hong Kong",
+      "summary": "Team Hopium takes first place in the tertiary-level AI category at ETO 2026. Team Satoshi finishes second in blockchain, while Aezakmi earns sixth place and an Award of Merit. The government aims to create one million…",
+      "source": "Digi Bangla English",
+      "countries": [
+        "BD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-24T03:51:28Z",
+      "url": "https://digibanglatech.news/199437",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b2ca3bc5c54a.jpg"
+    },
+    {
+      "id": "37afe2df721e8c29",
+      "title": "Online Audio and Tickets Fuel Hasina Return Claims",
+      "summary": "An audio message of Sheikh Hasina was posted on Awami League's verified social media page on December 23, Wednesday night. AFP and NDTV cite aides claiming land or…",
+      "source": "Digi Bangla Local",
+      "countries": [
+        "BD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-24T03:16:37Z",
+      "url": "https://digibanglatech.news/199427",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b2c953d53be6.jpg"
+    },
+    {
+      "id": "4fab33da78714cc2",
+      "title": "A sonnet for another machine",
+      "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 286 # Comments: 286",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-24T02:13:48Z",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
+    {
+      "id": "1b0e2eb2bb13aefe",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on…",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-24T01:38:28Z",
+      "url": "https://news.ycombinator.com/item?id=51031812"
+    },
+    {
+      "id": "fd0193666bbc421a",
+      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
+      "summary": "Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points: 20 # Comments: 6",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-24T00:50:46Z",
+      "url": "https://nissestyrelsen.dk/en/index.html"
+    },
+    {
+      "id": "73d33e51dcf027f2",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 358 # Comments: 196",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-23T23:53:32Z",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending"
+    },
+    {
+      "id": "77e0dab604d00e6f",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 222 # Comments: 76",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-23T23:51:07Z",
+      "url": "https://devin.ai/blog/neon-vs-opus"
+    },
+    {
+      "id": "b79cbc21cc4d1bd9",
+      "title": "DOSember 2026: Super VGA and the Edge of Yesterday",
+      "summary": "Article URL: https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday/ Comments URL: https://news.ycombinator.com/item?id=51030561 Points: 27 # Comments: 1",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-23T23:22:17Z",
+      "url": "https://bumbershootsoft.wordpress.com/2026/12/19/dosember-2026-super-vga-and-the-edge-of-yesterday"
+    },
+    {
+      "id": "33c0dfa01d9f2189",
+      "title": "In Memoriam: Clint Eastwood",
+      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+      "source": "Ars Technica",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-23T23:10:59Z",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/eastwoodTOP-1152x601.jpg"
+    },
+    {
+      "id": "38aa88eb2db427a5",
+      "title": "I Stand with ASML",
+      "summary": "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 173 # Comments: 136",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-23T23:10:10Z",
+      "url": "https://lithowar.com/stand-with-asml"
+    },
+    {
+      "id": "14679d15f46ed8df",
+      "title": "Ono-Sendai Model 7",
+      "summary": "Article URL: https://runbeyondreality.com/ Comments URL: https://news.ycombinator.com/item?id=51030392 Points: 51 # Comments: 23",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-23T23:06:06Z",
+      "url": "https://runbeyondreality.com/"
+    },
     {
       "id": "d725068dc77236ae",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -16,6 +163,18 @@
       "category": "Tech",
       "publishedAt": "2026-12-23T22:19:38Z",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
+    },
+    {
+      "id": "ef26cd619826a8cc",
+      "title": "The Tragedy of WebRTC",
+      "summary": "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 96 # Comments: 37",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-23T22:12:22Z",
+      "url": "https://pion.ly/blog/the-tragedy-of-webrtc"
     },
     {
       "id": "2cb83cb6c499816f",
@@ -44,7 +203,7 @@
     {
       "id": "2baee512aa0230ed",
       "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 24 # Comments: 6",
+      "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 171 # Comments: 97",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -67,8 +226,8 @@
     },
     {
       "id": "8c9db41b13c61e70",
-      "title": "Exercise does not cause Atrial Fibrillation in men",
-      "summary": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 33 # Comments: 16",
+      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+      "summary": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 106 # Comments: 37",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -118,7 +277,7 @@
     {
       "id": "a3169c4dd54effaa",
       "title": "Paged Out Issue #10 [pdf]",
-      "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 76 # Comments: 7",
+      "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 189 # Comments: 13",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -142,7 +301,7 @@
     {
       "id": "887ee030255d5970",
       "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-      "summary": "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 34 # Comments: 5",
+      "summary": "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 93 # Comments: 16",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -154,7 +313,7 @@
     {
       "id": "85bbee8419a9f73d",
       "title": "Perplexity for Engineering",
-      "summary": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Comments URL: https://news.ycombinator.com/item?id=51028620 Points: 26 # Comments: 9",
+      "summary": "Article URL: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering Comments URL: https://news.ycombinator.com/item?id=51028620 Points: 68 # Comments: 31",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -179,7 +338,7 @@
     {
       "id": "84126dd3ddb2595a",
       "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 99 # Comments: 22",
+      "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 159 # Comments: 40",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -191,7 +350,7 @@
     {
       "id": "af2e248fe0dadfbf",
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 81 # Comments: 44",
+      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 148 # Comments: 75",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -212,6 +371,19 @@
       "publishedAt": "2026-12-23T19:40:41Z",
       "url": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027",
       "image": "https://www.engadget.com/img/gallery/lg-is-updating-the-webos-home-screen-for-2027/l-intro-1798054790.jpg"
+    },
+    {
+      "id": "53f3443a1f30ef41",
+      "title": "We Agree on the Internet, But Can We Save It?",
+      "summary": "Consensus vs. Reality: The Battle to Save the Open Internet",
+      "source": "Digi Bangla English",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-23T19:38:17Z",
+      "url": "https://digibanglatech.news/199421",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b2c83cf5cacf.jpg"
     },
     {
       "id": "97dd3880847afd9a",
@@ -253,7 +425,7 @@
     {
       "id": "b8042be1d34f762a",
       "title": "The Technobenedictine Way",
-      "summary": "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/ Comments URL: https://news.ycombinator.com/item?id=51027650 Points: 47 # Comments: 19",
+      "summary": "Article URL: https://longnow.org/ideas/digital-monasticism-benedict-john-last/ Comments URL: https://news.ycombinator.com/item?id=51027650 Points: 94 # Comments: 37",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -340,7 +512,7 @@
     {
       "id": "ac00329a4f2ae1d7",
       "title": "What happened to SkyMall's IP addresses?",
-      "summary": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 101 # Comments: 30",
+      "summary": "Article URL: https://quin.fyi/posts/skymall.html Comments URL: https://news.ycombinator.com/item?id=51026488 Points: 154 # Comments: 48",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -365,7 +537,7 @@
     {
       "id": "7c874882b5df32f6",
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 285 # Comments: 138",
+      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 394 # Comments: 184",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -751,6 +923,19 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-1152x648.jpg"
     },
     {
+      "id": "be7f03a642ad9741",
+      "title": "Ten Banks Restore Digital Services After Cyber Alert",
+      "summary": "en banks resumed digital transactions by Wednesday, December 23 noon, under tighter security limits. Sonali Bank's e-wallet remains suspended while its other digital…",
+      "source": "Digi Bangla Local",
+      "countries": [
+        "BD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-23T14:27:05Z",
+      "url": "https://digibanglatech.news/199425",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b2c8f6858b30.jpg"
+    },
+    {
       "id": "5d1b26b5d52d8c2e",
       "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
       "summary": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber and Nuro.",
@@ -1100,18 +1285,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjMgB804LMD9LuSIROkCFxhZGRnpEpfcoT_hcxV4OxoHV3TS3-VT3tzOBpNFTLuXN3Ae9eSnoBsf9FZinijGidlQIr7SvsdO8gGtXW2dZy-Id5pLRfzvODnt-jiRjFMuusfPQUR4fG_ey_H2jdGA2U3ueYpZWqbEhy6J79QMXSsFzTpsvRpJ4c5HcsCpr/s1600/news-iphone.jpg"
     },
     {
-      "id": "340449fcf9e01bfd",
-      "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
-      "summary": "Article URL: https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace Comments URL: https://news.ycombinator.com/item?id=51021662 Points: 33 # Comments: 33",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-23T11:41:05Z",
-      "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace"
-    },
-    {
       "id": "a2e557dd01b63b23",
       "title": "Best Unlimited Phone Plan: T-Mobile, AT&T, Verizon Compared",
       "summary": "We sifted through objective metrics and fine print to score the best deal on all the major carriers—AT&T, T-Mobile, and Verizon.",
@@ -1123,18 +1296,6 @@
       "publishedAt": "2026-12-23T11:30:00Z",
       "url": "https://www.wired.com/story/best-unlimited-phone-plans",
       "image": "https://media.wired.com/photos/6996524941ef0d6569ebc9b3/master/pass/Update-%20What%E2%80%99s%20the%20Best%20Unlimited%20Cell%20Phone%20Plan%20in%202026_%20Let%E2%80%99s%20Break%20It%20Down.png"
-    },
-    {
-      "id": "6a22612906dc1e7c",
-      "title": "Ask HN: What is your experience with DeepSeek harness?",
-      "summary": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience. Comments URL…",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-23T11:29:39Z",
-      "url": "https://news.ycombinator.com/item?id=51021542"
     },
     {
       "id": "5318097e171e7023",
@@ -1212,18 +1373,6 @@
       "url": "https://www.eu-startups.com/2026/12/we-need-to-get-rid-of-this-myth-that-technology-belongs-to-developers-says-lila-fernandez-delgado-amazons-europe-director-of-sas"
     },
     {
-      "id": "f44f442a6a543523",
-      "title": "How the Clipboard Works (2022)",
-      "summary": "Article URL: https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/ Comments URL: https://news.ycombinator.com/item?id=51021098 Points: 34 # Comments: 3",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-23T10:34:21Z",
-      "url": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works"
-    },
-    {
       "id": "52f9b1b2c39daee1",
       "title": "Best Dell Laptops and Monitors (2026)",
       "summary": "Dell makes some of my favorite laptops and monitors, including picks from its gaming brand, Alienware.",
@@ -1288,18 +1437,6 @@
       "url": "https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars"
     },
     {
-      "id": "9e941dedbfb398dd",
-      "title": "The PhD System in Mathematics",
-      "summary": "Article URL: https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/ Comments URL: https://news.ycombinator.com/item?id=51020661 Points: 84 # Comments: 43",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-23T09:36:47Z",
-      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab"
-    },
-    {
       "id": "b161602e8d7cfb6e",
       "title": "Mistral takes aim at closed AI ecosystems with new scientific research division",
       "summary": "Paris-based AI scale-up Mistral AI has announced the launch of Mistral Discovery, a dedicated research division focused on developing open AI models and computational tools for scientific discovery, working with research institutions and industrial partners…",
@@ -1325,18 +1462,6 @@
       "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b2b94f7b23c8.jpg"
     },
     {
-      "id": "0d031580265256b3",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS…",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-23T08:57:45Z",
-      "url": "https://news.ycombinator.com/item?id=51020354"
-    },
-    {
       "id": "c64642f5acc640f9",
       "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
       "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand…",
@@ -1348,18 +1473,6 @@
       "publishedAt": "2026-12-23T08:21:46Z",
       "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg"
-    },
-    {
-      "id": "bf0b0fed3c4178cc",
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a…",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-23T08:07:08Z",
-      "url": "https://news.ycombinator.com/item?id=51019938"
     },
     {
       "id": "6ecc14606646cf05",
@@ -1388,18 +1501,6 @@
       "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b2b8a5cb181f.jpg"
     },
     {
-      "id": "b9858b8fa3905fe7",
-      "title": "Microsoft's 1.4B Buildings",
-      "summary": "Article URL: https://tech.marksblogg.com/ms-buildings-2026-11.html Comments URL: https://news.ycombinator.com/item?id=51019777 Points: 120 # Comments: 21",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-23T07:44:01Z",
-      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html"
-    },
-    {
       "id": "ae25ed569b2e739a",
       "title": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
       "summary": "Grammarly and its parent company Superhuman are paying between $3 million and $3.5 million to settle the class-action lawsuit.",
@@ -1413,30 +1514,6 @@
       "image": "https://www.engadget.com/img/gallery/grammarly-agrees-to-pay-up-to-3-5-million-to-settle-lawsuit-over-expert-review-ai-tool/l-intro-1798009739.jpg"
     },
     {
-      "id": "9ecb765f664ef112",
-      "title": "Baldur's Gate II",
-      "summary": "Article URL: https://www.filfre.net/2026/12/baldurs-gate-ii/ Comments URL: https://news.ycombinator.com/item?id=51019482 Points: 168 # Comments: 67",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-23T07:10:24Z",
-      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii"
-    },
-    {
-      "id": "f9a44dea463ff68b",
-      "title": "Using GitHub from IPv6-only hosts",
-      "summary": "Article URL: https://bitblueten.de/posts/2026-01-24-github-ipv6/ Comments URL: https://news.ycombinator.com/item?id=51019417 Points: 108 # Comments: 47",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-23T07:02:00Z",
-      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6"
-    },
-    {
       "id": "92cc124d0bad7593",
       "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
       "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
@@ -1448,18 +1525,6 @@
       "publishedAt": "2026-12-23T07:00:00Z",
       "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place",
       "image": "https://media.wired.com/photos/6b23b982e846ac18fa572aab/master/pass/GettyImages-2306478260.jpg"
-    },
-    {
-      "id": "3eacec4bc83a1474",
-      "title": "Targeted model compression leads to compute multipliers",
-      "summary": "Article URL: https://www.doubleai.com/research/compression-and-mechanistic-intervention Comments URL: https://news.ycombinator.com/item?id=51019239 Points: 76 # Comments: 19",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-23T06:36:28Z",
-      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention"
     },
     {
       "id": "e88ffaa983e47f30",
@@ -4363,19 +4428,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
     },
     {
-      "id": "c8b29c540f5d4524",
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "source": "Ars Technica",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-18T22:55:08Z",
-      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
-    },
-    {
       "id": "459b9f1e320ff2ad",
       "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
       "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy…",
@@ -4460,57 +4512,6 @@
       "category": "Startups",
       "publishedAt": "2026-12-18T19:29:10Z",
       "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt"
-    },
-    {
-      "id": "2c116512c6b18a3a",
-      "title": "Leapmotor Brings Advanced EV Technology to Bangladesh",
-      "summary": "◆ B10 and C10 SUVs launched through Anwar Group. ◆ Tk300 crore planned investment in local vehicle assembly. ◆ Proposed annual assembly capacity of 3,000 vehicles.",
-      "source": "Digi Bangla Local",
-      "countries": [
-        "BD"
-      ],
-      "category": "Funding",
-      "publishedAt": "2026-12-18T18:56:19Z",
-      "url": "https://digibanglatech.news/198985",
-      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b260c97c28cf.jpg"
-    },
-    {
-      "id": "80b349214a0eeb7b",
-      "title": "Women Account for 54.5% of Digital Skills Trainees",
-      "summary": "◆ 77,729 people trained, including 42,327 women. ◆ Training covers 128 occupations across 62 districts. ◆ 56,518 recognised as competent; 39,297 employment records.",
-      "source": "Digi Bangla English",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-18T18:28:33Z",
-      "url": "https://digibanglatech.news/198974",
-      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b25f6564bbfb.jpg"
-    },
-    {
-      "id": "e5289e3843955dea",
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "source": "Ars Technica AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-18T17:59:32Z",
-      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg"
-    },
-    {
-      "id": "8aba922f1f88c8e1",
-      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-      "source": "TechCrunch Security",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Cybersecurity",
-      "publishedAt": "2026-12-18T17:04:15Z",
-      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern"
     }
   ]
 }
