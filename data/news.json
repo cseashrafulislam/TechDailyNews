@@ -1,10 +1,341 @@
 {
-  "generatedAt": "2026-12-25T13:49:41Z",
+  "generatedAt": "2026-12-25T22:56:59Z",
   "status": "live",
   "successfulFeeds": 22,
   "totalFeeds": 24,
   "articleCount": 360,
   "articles": [
+    {
+      "id": "7ea4e871c1dc1b41",
+      "title": "Show HN: Zr – Ruby compiler written in Ruby",
+      "summary": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary…",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T21:17:37Z",
+      "url": "https://github.com/ryanseys/zr"
+    },
+    {
+      "id": "bf97c729389acf71",
+      "title": "/visualize (open-source skill to visualize anything)",
+      "summary": "Article URL: https://aaryan1524.github.io/Visualize/ Comments URL: https://news.ycombinator.com/item?id=51053961 Points: 51 # Comments: 9",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T21:11:10Z",
+      "url": "https://aaryan1524.github.io/Visualize"
+    },
+    {
+      "id": "3ccc9ff7685e6ab7",
+      "title": "Your next set of power tools may include Bluetooth — here's why",
+      "summary": "Bluetooth power tools have some legitimate perks, but not everyone needs to purchase them.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-25T21:00:00Z",
+      "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth",
+      "image": "https://www.engadget.com/img/gallery/your-next-set-of-power-tools-may-include-bluetooth-heres-why/l-intro-1797108529.jpg"
+    },
+    {
+      "id": "55bc776a91ca125a",
+      "title": "Recreation of the EIM-1 wedding alignment incident",
+      "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 16 # Comments: 14",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T20:44:57Z",
+      "url": "https://heartofthelake.art/"
+    },
+    {
+      "id": "30c9e9989bca1a5d",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 59 # Comments: 14",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T20:26:59Z",
+      "url": "https://github.com/daedlock/hyperbox"
+    },
+    {
+      "id": "438c1b43d44ad662",
+      "title": "I Built a Ruby Compiler",
+      "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 61 # Comments: 43",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T20:05:39Z",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2"
+    },
+    {
+      "id": "d71b1494e47c5cb5",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted…",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T19:53:20Z",
+      "url": "https://news.ycombinator.com/item?id=51053147"
+    },
+    {
+      "id": "d9d12853c3c150aa",
+      "title": "Hy4.1 Flash",
+      "summary": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 80 # Comments: 9",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T19:50:33Z",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+    },
+    {
+      "id": "0633cc0096e4c15b",
+      "title": "Jev 1.16",
+      "summary": "Article URL: https://typesafe.ai/blog/jev-1-16 Comments URL: https://news.ycombinator.com/item?id=51052794 Points: 112 # Comments: 59",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T19:15:02Z",
+      "url": "https://typesafe.ai/blog/jev-1-16"
+    },
+    {
+      "id": "604fccb39e0d56bf",
+      "title": "Why does England have green belts?",
+      "summary": "Article URL: https://worksinprogress.co/issue/why-does-england-have-green-belts/ Comments URL: https://news.ycombinator.com/item?id=51052555 Points: 24 # Comments: 8",
+      "source": "Hacker News",
+      "countries": [
+        "GB"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T18:49:05Z",
+      "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts"
+    },
+    {
+      "id": "78f29f8d4a00e091",
+      "title": "Digital Banking: Preparedness, Not Panic, Is the Way Forward",
+      "summary": "",
+      "source": "Digi Bangla English",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-25T18:41:06Z",
+      "url": "https://digibanglatech.news/199593",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b2eada84172e.jpg"
+    },
+    {
+      "id": "9c2d2e7cb62830ea",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "summary": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 66 # Comments: 0",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T18:32:19Z",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss"
+    },
+    {
+      "id": "b06e0d0936265cd6",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and…",
+      "source": "The Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Cybersecurity",
+      "publishedAt": "2026-12-25T18:28:52Z",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg"
+    },
+    {
+      "id": "c84cd62b2429dd7b",
+      "title": "Challenging projects every programmer should try (2019)",
+      "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 95 # Comments: 39",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T18:26:27Z",
+      "url": "https://austinhenley.com/blog/challengingprojects.html"
+    },
+    {
+      "id": "122c968d7950af2b",
+      "title": "Freenet 1.0",
+      "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 498 # Comments: 165",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T18:01:56Z",
+      "url": "https://freenet.org/about/news/freenet-1-0"
+    },
+    {
+      "id": "18fd0cca96e0123c",
+      "title": "What makes a quantum programming language?",
+      "summary": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 32 # Comments: 6",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T17:59:16Z",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl"
+    },
+    {
+      "id": "7a57b88e52bc068a",
+      "title": "World's largest telescope dome perform its first half-turn",
+      "summary": "Article URL: https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912 Comments URL: https://news.ycombinator.com/item?id=51051998 Points: 34 # Comments: 2",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T17:57:49Z",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912"
+    },
+    {
+      "id": "cb652fa7356336f9",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "summary": "Article URL: https://github.com/italianconcerto/roguelm Comments URL: https://news.ycombinator.com/item?id=51051890 Points: 51 # Comments: 6",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T17:48:18Z",
+      "url": "https://github.com/italianconcerto/roguelm"
+    },
+    {
+      "id": "647948f1e870b945",
+      "title": "Here's how much AppleCare cost in 2020 vs. 2026",
+      "summary": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-25T17:45:00Z",
+      "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026",
+      "image": "https://www.engadget.com/img/gallery/heres-how-much-applecare-cost-in-2020-vs-2026/l-intro-1797103241.jpg"
+    },
+    {
+      "id": "11e0a73776781337",
+      "title": "Leonard Bernstein – What is a Melody? [video]",
+      "summary": "Article URL: https://www.youtube.com/watch?v=rytQgMhjh5I Comments URL: https://news.ycombinator.com/item?id=51051835 Points: 23 # Comments: 4",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T17:44:51Z",
+      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I"
+    },
+    {
+      "id": "039e875e65cd9b2e",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "summary": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 30 # Comments: 1",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T17:35:19Z",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp"
+    },
+    {
+      "id": "29356c40f4d45a35",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its…",
+      "source": "The Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Cybersecurity",
+      "publishedAt": "2026-12-25T17:19:21Z",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg"
+    },
+    {
+      "id": "f30c5b2b39a0254f",
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "summary": "I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow…",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T16:49:28Z",
+      "url": "https://rejigged.app/"
+    },
+    {
+      "id": "5e50cec183d9094c",
+      "title": "Ask HN: Christmas HN Edition?",
+      "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL: https://news.ycombinator.com/item?id=51050983 Points: 127…",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T16:21:43Z",
+      "url": "https://news.ycombinator.com/item?id=51050983"
+    },
+    {
+      "id": "6db379bbc81eb79d",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates…",
+      "source": "The Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Cybersecurity",
+      "publishedAt": "2026-12-25T15:53:47Z",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg"
+    },
+    {
+      "id": "62f77d4ddf9d91aa",
+      "title": "Inference Cooperative",
+      "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 243 # Comments: 92",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-25T15:49:54Z",
+      "url": "https://docs.inference.coop/"
+    },
+    {
+      "id": "3fad97ce5d18cd97",
+      "title": "Common reasons your iPhone battery can drain while charging",
+      "summary": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-25T15:45:00Z",
+      "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons",
+      "image": "https://www.engadget.com/img/gallery/common-reasons-your-iphone-battery-can-drain-while-charging/l-intro-1797967332.jpg"
+    },
     {
       "id": "c1d59ecbf130581f",
       "title": "5 ways Apple's accessibility features have updated with iOS 27",
@@ -416,30 +747,6 @@
       "url": "https://nithinbekal.com/posts/ruby-4-1"
     },
     {
-      "id": "3edafbee37f96a8e",
-      "title": "Zerotier Data Security Incident",
-      "summary": "Article URL: https://status.zerotier.com/posts/details/PEAUZTB Comments URL: https://news.ycombinator.com/item?id=51045551 Points: 151 # Comments: 59",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-25T02:49:27Z",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB"
-    },
-    {
-      "id": "93c3140a5116ef4f",
-      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
-      "summary": "Article URL: https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm Comments URL: https://news.ycombinator.com/item?id=51044928 Points: 41 # Comments: 6",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-25T01:04:56Z",
-      "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm"
-    },
-    {
       "id": "125c1291bcb99fb7",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
@@ -450,54 +757,6 @@
       "category": "AI",
       "publishedAt": "2026-12-24T22:32:42Z",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents"
-    },
-    {
-      "id": "7d92af8bf3713448",
-      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
-      "summary": "Article URL: https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf Comments URL: https://news.ycombinator.com/item?id=51043481 Points: 61 # Comments: 10",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T22:16:21Z",
-      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf"
-    },
-    {
-      "id": "a68b979a309eed3e",
-      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
-      "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 258 # Comments: 69",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T21:58:46Z",
-      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit"
-    },
-    {
-      "id": "525c6cccb8035dcb",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 369 # Comments: 107",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T21:42:31Z",
-      "url": "https://calif.io/research/airdrop"
-    },
-    {
-      "id": "77930173caafc18a",
-      "title": "Tell HN: Merry Christmas",
-      "summary": "If you're in some parts of the world like me, Christmas is here! If there was ever a time to \"touch grass\" (or perhaps even a real Christmas tree), now is it. What a crazy year it has been. Regardless of our individual stances on AI, I think we've all been…",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T21:21:53Z",
-      "url": "https://news.ycombinator.com/item?id=51042923"
     },
     {
       "id": "f40ed380a21689d0",
@@ -513,42 +772,6 @@
       "image": "https://www.engadget.com/img/gallery/4-new-tesla-models-making-their-debut-in-2027/l-intro-1798086239.jpg"
     },
     {
-      "id": "2cb7fe8c45671881",
-      "title": "Roc is sans-io",
-      "summary": "Article URL: https://arjunbajaj.com/roc-is-sans-io/ Comments URL: https://news.ycombinator.com/item?id=51042528 Points: 155 # Comments: 37",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T20:40:16Z",
-      "url": "https://arjunbajaj.com/roc-is-sans-io"
-    },
-    {
-      "id": "99c1cc26f3ee8195",
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "summary": "Article URL: https://github.com/openai/codex/issues/70477 Comments URL: https://news.ycombinator.com/item?id=51042083 Points: 372 # Comments: 139",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T20:02:13Z",
-      "url": "https://github.com/openai/codex/issues/70477"
-    },
-    {
-      "id": "ba7dd503c22ae71f",
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 616 # Comments: 228",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T19:48:05Z",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
-    },
-    {
       "id": "c88849d0e935bfcc",
       "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
       "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
@@ -562,28 +785,17 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg"
     },
     {
-      "id": "dc51b86607f6389c",
-      "title": "An Ode to Header Files (2025)",
-      "summary": "Article URL: https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html Comments URL: https://news.ycombinator.com/item?id=51041097 Points: 119 # Comments: 90",
-      "source": "Hacker News",
+      "id": "6ed373fc6c27ca2e",
+      "title": "Digital banking awaits clearance as CERT issues AI advisory",
+      "summary": "Full digital banking remains halted without NCSA security clearance Banks ignoring security directives will face strict accountability",
+      "source": "Digi Bangla Local",
       "countries": [
-        "WORLD"
+        "BD"
       ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T18:33:57Z",
-      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html"
-    },
-    {
-      "id": "3a61214307424b6e",
-      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
-      "summary": "Article URL: https://github.com/margelo/nitro-ui Comments URL: https://news.ycombinator.com/item?id=51041036 Points: 39 # Comments: 21",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T18:29:22Z",
-      "url": "https://github.com/margelo/nitro-ui"
+      "category": "Tech",
+      "publishedAt": "2026-12-24T18:00:28Z",
+      "url": "https://digibanglatech.news/199571",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b2e8cb10be9a.jpg"
     },
     {
       "id": "3a72219d3dbc15ac",
@@ -598,18 +810,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
     },
     {
-      "id": "a8c731c29d5e9e83",
-      "title": "The App Store and the end of software scarcity",
-      "summary": "Article URL: https://www.manton.org/2026/12/24/the-app-store-and-the.html Comments URL: https://news.ycombinator.com/item?id=51040683 Points: 107 # Comments: 99",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T17:56:56Z",
-      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html"
-    },
-    {
       "id": "8900265354d5f777",
       "title": "4 downsides of using solar thermal energy you should know about",
       "summary": "Heating with solar thermal energy has some efficiency benefits, but it also comes with limitations and costs that may make the investment not worth it.",
@@ -621,18 +821,6 @@
       "publishedAt": "2026-12-24T17:45:00Z",
       "url": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy",
       "image": "https://www.engadget.com/img/gallery/3-downsides-of-using-solar-thermal-energy-you-should-know-about/l-intro-1797540508.jpg"
-    },
-    {
-      "id": "8aa6203422530566",
-      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-      "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 274 # Comments: 130",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T17:05:01Z",
-      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records"
     },
     {
       "id": "ff5b40b3e41cf568",
@@ -696,18 +884,6 @@
       "publishedAt": "2026-12-24T15:45:00Z",
       "url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first",
       "image": "https://www.engadget.com/img/gallery/samsungs-new-mobile-chief-says-he-will-put-existing-galaxy-users-first/l-intro-1798064086.jpg"
-    },
-    {
-      "id": "880ae4e5da57b40a",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 465 # Comments: 214",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T15:42:51Z",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu"
     },
     {
       "id": "62bc3d8a33c84b0d",
@@ -823,18 +999,6 @@
       "image": "https://www.engadget.com/img/gallery/the-popular-tablets-that-are-losing-software-support-in-2027/l-intro-1798082618.jpg"
     },
     {
-      "id": "aba87660740a2885",
-      "title": "Show HN: BUSE – Block Devices in Userspace",
-      "summary": "Article URL: https://github.com/guilt/buse Comments URL: https://news.ycombinator.com/item?id=51037202 Points: 3 # Comments: 0",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T13:12:45Z",
-      "url": "https://github.com/guilt/buse"
-    },
-    {
       "id": "82d3a79dd2bc06d7",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
       "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content…",
@@ -883,18 +1047,6 @@
       "publishedAt": "2026-12-24T13:00:00Z",
       "url": "https://www.engadget.com/2355840/techs-biggest-losers-of-2026",
       "image": "https://www.engadget.com/img/gallery/techs-biggest-losers-of-2026/l-intro-1798053816.jpg"
-    },
-    {
-      "id": "fd1d71762ddf5bd1",
-      "title": "OpenAI has banned composing music in Codex",
-      "summary": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 36 # Comments: 6",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T12:47:51Z",
-      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a"
     },
     {
       "id": "0594a37c93b391af",
@@ -947,42 +1099,6 @@
       "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
     },
     {
-      "id": "bf9c50b6476ee1a2",
-      "title": "Meta Glasses Banned in the Netherlands",
-      "summary": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points: 251 # Comments: 44",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T11:45:46Z",
-      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602"
-    },
-    {
-      "id": "abb76af518b8a46f",
-      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-      "summary": "Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct Comments URL: https://news.ycombinator.com/item?id=51036197 Points: 402 # Comments: 165",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T11:35:41Z",
-      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct"
-    },
-    {
-      "id": "fd9eeb21f7a3e12f",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1152 # Comments: 708",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T11:33:09Z",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
-    },
-    {
       "id": "93833e8ac607c4c2",
       "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
       "summary": "Forget the pricey, postpaid cell plans and two-year contracts. Save money with one of these WIRED-tested options from US Mobile, Boost, Google Fi, and more.",
@@ -994,18 +1110,6 @@
       "publishedAt": "2026-12-24T11:30:00Z",
       "url": "https://www.wired.com/gallery/best-prepaid-phone-plans",
       "image": "https://media.wired.com/photos/6a19b8c5ab5c174f58020ca3/master/pass/Best%20Prepaid%20Phone%20Plans%20052026%20closeup%20of%20hands%20using%20phone%20SOURCE%20Unsplash-Gilles%20Lambert.jpg"
-    },
-    {
-      "id": "47c8381f149827fe",
-      "title": "Sale of Meta glasses banned in the Netherlands",
-      "summary": "Article URL: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden Comments URL: https://news.ycombinator.com/item?id=51036136 Points: 43 # Comments: 8",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-24T11:28:35Z",
-      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden"
     },
     {
       "id": "84741cb529567be3",
@@ -2748,19 +2852,6 @@
       "image": "https://media.wired.com/photos/6b296a6cc60b182103d62d2b/master/pass/Security_Exclusive-Anthropic.gif"
     },
     {
-      "id": "6ae549f07a1841b2",
-      "title": "Is the Fitbit Inspire 3 still worth buying in 2026?",
-      "summary": "You have a lot of fitness tracker options, and the Google Fitbit Inspire 3 remains a contender. Whether it's still worth it depends on your fitness needs.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-22T18:00:00Z",
-      "url": "https://www.engadget.com/2354266/fitbit-inspire-3-still-worth-buying-2026",
-      "image": "https://www.engadget.com/img/gallery/is-the-fitbit-inspire-3-still-worth-buying-in-2026/l-intro-1797956953.jpg"
-    },
-    {
       "id": "d44d065cf4172604",
       "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
       "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some…",
@@ -2771,19 +2862,6 @@
       "category": "Tech",
       "publishedAt": "2026-12-22T17:49:44Z",
       "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale"
-    },
-    {
-      "id": "d5beebe9dbdd833c",
-      "title": "Thin laptops are great, but there are a few drawbacks to consider before buying",
-      "summary": "Ultralight laptops have fixed most of their old flaws, yet a few trade-offs remain that could matter depending on how you work and how long you keep one.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-22T17:45:00Z",
-      "url": "https://www.engadget.com/2347923/thin-laptop-drawbacks-to-consider-before-buying",
-      "image": "https://www.engadget.com/img/gallery/thin-laptops-are-great-but-there-are-a-few-drawbacks-to-consider-before-buying/l-intro-1797339730.jpg"
     },
     {
       "id": "103d800d193f97bd",
@@ -2848,19 +2926,6 @@
       "publishedAt": "2026-12-22T17:20:26Z",
       "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg"
-    },
-    {
-      "id": "5cfcadeff814e819",
-      "title": "Why spam calls keep using your own area code",
-      "summary": "Pretending to call from a certain area code is a social engineering ploy to get you to answer spam calls.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-22T17:15:00Z",
-      "url": "https://www.engadget.com/2347910/spam-calls-use-your-area-code-why",
-      "image": "https://www.engadget.com/img/gallery/why-spam-calls-keep-using-your-own-area-code/l-intro-1797357636.jpg"
     },
     {
       "id": "f956ba8ff4f6aa6c",
@@ -3223,19 +3288,6 @@
       "image": "https://media.wired.com/photos/6b2078e2ed53b98c1d9d242c/master/pass/politics_usaid_lawsuits_files.jpg"
     },
     {
-      "id": "9396fdd34a2805d5",
-      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-      "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-      "source": "Wired",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-22T11:00:00Z",
-      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai",
-      "image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg"
-    },
-    {
       "id": "d737c3fb05aacb26",
       "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
       "summary": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.",
@@ -3247,6 +3299,19 @@
       "publishedAt": "2026-12-22T11:00:00Z",
       "url": "https://www.wired.com/story/expired-tired-wired-far-right-2027",
       "image": "https://media.wired.com/photos/6b1c8f1b2209bfc9366f5ba9/master/pass/politics_far_right_hard_year_2027.jpg"
+    },
+    {
+      "id": "9396fdd34a2805d5",
+      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-22T11:00:00Z",
+      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai",
+      "image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg"
     },
     {
       "id": "5ba5f80a555d33cd",
@@ -3434,45 +3499,6 @@
       "publishedAt": "2026-12-22T03:49:39Z",
       "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311127293-1152x648.jpg"
-    },
-    {
-      "id": "1275d9a358d9f7db",
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary…",
-      "source": "The Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Cybersecurity",
-      "publishedAt": "2026-12-22T02:39:40Z",
-      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg"
-    },
-    {
-      "id": "03e08597edede43f",
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the…",
-      "source": "The Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Cybersecurity",
-      "publishedAt": "2026-12-22T02:28:11Z",
-      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1600/ivanti-hacks.jpg"
-    },
-    {
-      "id": "54b25a0b61cc7207",
-      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical…",
-      "source": "The Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Cybersecurity",
-      "publishedAt": "2026-12-22T02:26:28Z",
-      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVToHsiF5fqHzUwWqm9qkXI7-5BjpvM8g0Bk1DUHMULhE2s3aXz2ndr0aGc71BuJRKn1mgWqOyasT0le3wG47iOdgDwccCC9Iiq8KX6eklJIRr83IGY2Fe76Ms0d_Y8nTYnq5kOIZPvj5K0qdlzJW8iNKiD4Fzn6h8HeBHPYmaTo5UnuDwHsFhyphenhyphenr0dQD-I/s1600/click-down.jpg"
     },
     {
       "id": "aa140ca0ac26bc4a",
@@ -4490,32 +4516,6 @@
       "publishedAt": "2026-12-20T07:34:50Z",
       "url": "https://digibanglatech.news/199149",
       "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b28576b28e24.jpg"
-    },
-    {
-      "id": "bf65fb22a8fb68b8",
-      "title": "Government Plans Innovation Hubs Across 24 Universities",
-      "summary": "◆ World Bank-backed innovation hubs planned across 24 universities. ◆ Tk2.88 crore allocated for research and innovation initiatives. ◆ Tk500 crore startup allocation highlighted by PM's adviser.",
-      "source": "Digi Bangla Local",
-      "countries": [
-        "BD"
-      ],
-      "category": "Startups",
-      "publishedAt": "2026-12-20T06:35:59Z",
-      "url": "https://digibanglatech.news/199058",
-      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b27771b3a6c1.jpg"
-    },
-    {
-      "id": "6fc85dcf009e8a79",
-      "title": "BTRC to Auction 900MHz Spectrum; Grameenphone Opts Out",
-      "summary": "◆ BTRC to auction 8.4MHz of spectrum on December 21. ◆ Banglalink confirms participation; Grameenphone stays out. ◆ Robi's participation remained undecided at reporting time.",
-      "source": "Digi Bangla English",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-20T04:37:11Z",
-      "url": "https://digibanglatech.news/199070",
-      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b27918320e46.jpg"
     }
   ]
 }
