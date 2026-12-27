@@ -1,10 +1,522 @@
 {
-  "generatedAt": "2026-12-27T13:20:01Z",
+  "generatedAt": "2026-12-27T22:17:50Z",
   "status": "live",
   "successfulFeeds": 22,
   "totalFeeds": 24,
   "articleCount": 360,
   "articles": [
+    {
+      "id": "7f526381658765fe",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-27T22:15:00Z",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
+    },
+    {
+      "id": "aa29e6230b60c93f",
+      "title": "Tired of doomscrolling? Try these apps instead",
+      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-27T22:00:00Z",
+      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling"
+    },
+    {
+      "id": "eee33c7aa47c31ca",
+      "title": "The pros and cons of buying an unlocked phone vs. one locked to a carrier",
+      "summary": "Deciding between an unlocked phone and a carrier-locked model? Weigh the pros and cons of upfront costs, carrier deals, travel freedom and resale value.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T22:00:00Z",
+      "url": "https://www.engadget.com/2354119/pros-cons-unlocked-phones-vs-locked",
+      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-buying-an-unlocked-phone-vs-one-locked-to-a-carrier/l-intro-1796813775.jpg"
+    },
+    {
+      "id": "541c38da0814007a",
+      "title": "How to format a USB drive on your MacBook",
+      "summary": "You should also consider which file system is best for your needs.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T21:30:00Z",
+      "url": "https://www.engadget.com/2354118/how-to-format-usb-drive-macbook",
+      "image": "https://www.engadget.com/img/gallery/how-to-format-a-usb-drive-on-your-macbook/l-intro-1796918369.jpg"
+    },
+    {
+      "id": "f008497eeab2cb51",
+      "title": "Every new iPhone expected in 2027",
+      "summary": "The iPhone is celebrating 20 years in 2027, and Apple has a lot planned for the big anniversary.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T21:15:00Z",
+      "url": "https://www.engadget.com/2354325/every-new-iphone-expected-in-2027",
+      "image": "https://www.engadget.com/img/gallery/every-new-iphone-expected-in-2027/l-intro-1797951904.jpg"
+    },
+    {
+      "id": "c7367811b961da74",
+      "title": "What is an equalizer and how is it different from an amplifier for your audio settings?",
+      "summary": "If you're looking to maximize your music listening experience, an equalizer can give you much more fine-tuned control over your audio than an amp.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T21:00:00Z",
+      "url": "https://www.engadget.com/2354117/equalizer-vs-amplifier-for-audio-settings",
+      "image": "https://www.engadget.com/img/gallery/what-is-an-equalizer-and-how-is-it-different-from-an-amplifier-for-your-audio-settings/l-intro-1797008402.jpg"
+    },
+    {
+      "id": "9dc08f7585fa39da",
+      "title": "Elizabeth Holmes has a new legal team",
+      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Startups",
+      "publishedAt": "2026-12-27T20:46:37Z",
+      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team"
+    },
+    {
+      "id": "feab70a564b747e5",
+      "title": "4 ways to help extend the life of your power banks",
+      "summary": "hat battery in your bag loses capacity every time you use it, and where it sits between trips matters more than most people think. Here's how to slow the wear.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T20:30:00Z",
+      "url": "https://www.engadget.com/2354115/ways-extend-power-bank-life",
+      "image": "https://www.engadget.com/img/gallery/4-ways-to-help-extend-the-life-of-your-power-banks/l-intro-1797351305.jpg"
+    },
+    {
+      "id": "5549853f3e6712f2",
+      "title": "How to access your Galaxy phone notifications by swiping anywhere",
+      "summary": "Stop stretching your thumb to the top of your screen. Learn how to enable the Galaxy home screen swipe-down gesture for easier one-handed notifications.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T20:00:00Z",
+      "url": "https://www.engadget.com/2354114/how-change-home-screen-notification-gesture-galaxy-phone",
+      "image": "https://www.engadget.com/img/gallery/how-to-access-your-galaxy-phone-notifications-by-swiping-anywhere/l-intro-1797339039.jpg"
+    },
+    {
+      "id": "6aa76928cf0a0842",
+      "title": "5 clever Raspberry Pi ideas for a better bedroom setup",
+      "summary": "Sleep more soundly with a white noise machine or sunrise alarm clock powered by Pi.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T19:45:00Z",
+      "url": "https://www.engadget.com/2354112/clever-raspberry-pi-ideas-better-bedroom-setup",
+      "image": "https://www.engadget.com/img/gallery/5-clever-raspberry-pi-ideas-for-a-better-bedroom-setup/l-intro-1797355434.jpg"
+    },
+    {
+      "id": "b13631e82767af6c",
+      "title": "The anime girl blocking bots from websites",
+      "summary": "Article URL: https://www.keyspace.blog/p/the-anime-girl-protecting-websites Comments URL: https://news.ycombinator.com/item?id=51077295 Points: 62 # Comments: 76",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T19:34:00Z",
+      "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites"
+    },
+    {
+      "id": "20ffc8394e1413d4",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "AI",
+      "publishedAt": "2026-12-27T19:32:22Z",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
+    },
+    {
+      "id": "bb65a3b1919a7568",
+      "title": "How long can you expect your EV charger to actually last?",
+      "summary": "A home EV charger should last a decade or more. Here's what affects longevity - location, heat, maintenance - and how to avoid an early replacement.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T19:30:00Z",
+      "url": "https://www.engadget.com/2354111/how-long-ev-charger-lasts-lifespan",
+      "image": "https://www.engadget.com/img/gallery/how-long-can-you-expect-your-ev-charger-to-actually-last/l-intro-1797437726.jpg"
+    },
+    {
+      "id": "3cfe295f23021aa8",
+      "title": "AI debt insurance cost surges to record level",
+      "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 91 # Comments: 37",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T19:28:49Z",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+    },
+    {
+      "id": "be313cb2ba6d58a4",
+      "title": "3 tips to make your SSD perform better and extend its lifespan",
+      "summary": "Keep your SSD running at peak performance with our practical guide to storage management, thermal control, and essential maintenance tips.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T19:15:00Z",
+      "url": "https://www.engadget.com/2354110/ssd-tips-perform-better-extend-lifespan",
+      "image": "https://www.engadget.com/img/gallery/3-tips-to-make-your-ssd-perform-better-and-extend-its-lifespan/l-intro-1797361953.jpg"
+    },
+    {
+      "id": "ade07fa69e3a0f94",
+      "title": "6 of the biggest issues with buying digital-only PS5 and Xbox consoles",
+      "summary": "A digital-only console locks you out of playing discs, so you should know what you're getting into to avoid regrets later.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T19:15:00Z",
+      "url": "https://www.engadget.com/2354321/biggest-issues-buying-digital-ps5-xbox-consoles",
+      "image": "https://www.engadget.com/img/gallery/6-of-the-biggest-issues-with-buying-digital-only-ps5-and-xbox-consoles/l-intro-1796927060.jpg"
+    },
+    {
+      "id": "67327a241117356f",
+      "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+      "summary": "Article URL: https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/ Comments URL: https://news.ycombinator.com/item?id=51076992 Points: 16 # Comments: 3",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T19:02:55Z",
+      "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4"
+    },
+    {
+      "id": "48650589250dab8d",
+      "title": "This annoying MacBook Pro desktop feature has an easy fix",
+      "summary": "By default, recent versions of macOS will hide all open windows when you click on the desktop. Not a fan? It's thankfully very easy to change.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T19:00:00Z",
+      "url": "https://www.engadget.com/2353663/how-stop-macbook-pro-windows-disappearing-when-clicking-desktop",
+      "image": "https://www.engadget.com/img/gallery/this-annoying-macbook-pro-desktop-feature-has-an-easy-fix/l-intro-1797922158.jpg"
+    },
+    {
+      "id": "7daf4610eadb4a14",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 150 # Comments: 54",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T18:46:34Z",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+    },
+    {
+      "id": "5460d501d88df80d",
+      "title": "Which Android phones are most similar to the Nothing Phone 4a Pro?",
+      "summary": "Nothing's Phone 4a Pro circles the $500 price point, but what are your other options?",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T18:45:00Z",
+      "url": "https://www.engadget.com/2354109/android-phones-most-similar-nothing-phone-4a-pro",
+      "image": "https://www.engadget.com/img/gallery/which-android-phones-are-most-similar-to-the-nothing-phone-4a-pro/l-intro-1797417983.jpg"
+    },
+    {
+      "id": "4eb140f3bd51f336",
+      "title": "How to use your PlayStation 5 controller on a PC (and keep the haptics)",
+      "summary": "It's time to bring haptics to your controller even when you're gaming on a PC.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T18:30:00Z",
+      "url": "https://www.engadget.com/2354105/how-to-use-playstation-5-controller-pc-with-haptics",
+      "image": "https://www.engadget.com/img/gallery/how-to-use-your-playstation-5-controller-on-a-pc-and-keep-the-haptics/l-intro-1797415161.jpg"
+    },
+    {
+      "id": "ba2052a8022d22d4",
+      "title": "Why doesn't LG make phones anymore?",
+      "summary": "From the G5 to the Wing, LG prioritized innovation over mainstream ideas.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T18:15:00Z",
+      "url": "https://www.engadget.com/2354102/why-doesnt-lg-make-phones-anymore",
+      "image": "https://www.engadget.com/img/gallery/why-doesnt-lg-make-phones-anymore/l-intro-1797359476.jpg"
+    },
+    {
+      "id": "d8266a0b59e6b3b9",
+      "title": "The important ChatGPT security settings you should be using",
+      "summary": "Turn off ChatGPT's memory, personalized ads, location tracking and app connections in minutes. A step-by-step guide to the privacy settings that matter.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T18:15:00Z",
+      "url": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using",
+      "image": "https://www.engadget.com/img/gallery/the-important-chatgpt-security-settings-you-should-be-using/l-intro-1797502304.jpg"
+    },
+    {
+      "id": "5f86eea134baf3ae",
+      "title": "3 budget-friendly ways to speed up your old PC",
+      "summary": "There's never been a worse time to buy a new PC, but there are some free and reasonably affordable ways to make your old one feel a bit perkier.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T18:00:00Z",
+      "url": "https://www.engadget.com/2353616/budget-friendly-ways-speed-up-old-pc",
+      "image": "https://www.engadget.com/img/gallery/3-budget-friendly-ways-to-speed-up-your-old-pc/l-intro-1797909800.jpg"
+    },
+    {
+      "id": "d62e23bcfb9dfef0",
+      "title": "Got a tech gift you don't want? The return deadlines are closer than you think",
+      "summary": "Don't procrastinate bringing in those gifts you want to return.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T17:45:00Z",
+      "url": "https://www.engadget.com/2356816/tech-gift-you-dont-want-return-deadlines-closer-than-you-think",
+      "image": "https://www.engadget.com/img/gallery/got-a-tech-gift-you-dont-want-the-return-deadlines-are-closer-than-you-think/l-intro-1798315078.jpg"
+    },
+    {
+      "id": "a7444112ea935c5d",
+      "title": "How much would it cost to build a PC similar to the Steam Deck?",
+      "summary": "If you want to build a PC like the Steam Deck, you have to factor in several costs that make the Steam Deck a better value than you may realize.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T17:30:00Z",
+      "url": "https://www.engadget.com/2354085/build-pc-similar-steam-deck-how-much-it-would-cost",
+      "image": "https://www.engadget.com/img/gallery/how-much-would-it-cost-to-build-a-pc-similar-to-the-steam-deck/l-intro-1797954413.jpg"
+    },
+    {
+      "id": "acb1203b68e31b1c",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Cybersecurity",
+      "publishedAt": "2026-12-27T17:18:49Z",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers"
+    },
+    {
+      "id": "a0c91e44091d98a2",
+      "title": "YouTube's new messaging feature can doxx you if you don't change this one setting",
+      "summary": "Messaging is back on YouTube, but Google's implementation comes with a generous helping of \"privacy nightmare\" on the side. Here's what to do.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T17:15:00Z",
+      "url": "https://www.engadget.com/2353644/youtube-messaging-feature-doxxing-risk-change-channel-visibility-setting",
+      "image": "https://www.engadget.com/img/gallery/youtubes-new-messaging-feature-can-doxx-you-if-you-dont-change-this-one-setting/l-intro-1797919760.jpg"
+    },
+    {
+      "id": "aa3a13102f26b626",
+      "title": "The electronics you can (and can't) clean with isopropyl alcohol",
+      "summary": "Isopropyl alcohol should be part of your electronics cleaning kit, but don't use it on everything without thinking first.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T17:15:00Z",
+      "url": "https://www.engadget.com/2352443/which-electronics-to-clean-with-isopropyl-alcohol",
+      "image": "https://www.engadget.com/img/gallery/the-electronics-you-can-and-cant-clean-with-isopropyl-alcohol/l-intro-1797356273.jpg"
+    },
+    {
+      "id": "c35754e170ee6053",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Cybersecurity",
+      "publishedAt": "2026-12-27T17:00:00Z",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert"
+    },
+    {
+      "id": "465e3ca5aa506f9c",
+      "title": "Windows 3.1 source code leaked",
+      "summary": "Article URL: https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/ Comments URL: https://news.ycombinator.com/item?id=51075782 Points: 102 # Comments: 21",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T16:58:30Z",
+      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked"
+    },
+    {
+      "id": "65057e1f46fe3d55",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 356 # Comments: 66",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T16:51:00Z",
+      "url": "http://chunkofcoal.com/posts/gpu-json"
+    },
+    {
+      "id": "09821482d1c7be4d",
+      "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers Comments URL: https://news.ycombinator.com/item?id=51075346 Points: 57 # Comments: 3",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T16:16:26Z",
+      "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers"
+    },
+    {
+      "id": "29ef582784311688",
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Startups",
+      "publishedAt": "2026-12-27T16:00:00Z",
+      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield"
+    },
+    {
+      "id": "00cb2bc15e54cf86",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "summary": "Article URL: https://events.ccc.de/congress/2026/infos/startpage.html Comments URL: https://news.ycombinator.com/item?id=51074580 Points: 180 # Comments: 85",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T15:05:27Z",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html"
+    },
+    {
+      "id": "deaa2c61c9908ecd",
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 590 # Comments: 252",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T15:02:38Z",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future"
+    },
+    {
+      "id": "626a9cf1fa76876d",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "summary": "Article URL: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/ Comments URL: https://news.ycombinator.com/item?id=51074534 Points: 160 # Comments: 186",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T15:01:07Z",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+    },
+    {
+      "id": "2fcb514787470ca1",
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "source": "TechCrunch",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Startups",
+      "publishedAt": "2026-12-27T15:00:00Z",
+      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield"
+    },
+    {
+      "id": "7a33fa1f0d31b7bf",
+      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music…",
+      "source": "The Verge",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-27T14:00:00Z",
+      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
+    },
+    {
+      "id": "4802b0d1fa08ce70",
+      "title": "Tinyapps.org: catalog of < 1.44MB software for Windows and Mac",
+      "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 271 # Comments: 52",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T13:45:12Z",
+      "url": "https://tinyapps.org/"
+    },
+    {
+      "id": "460595537776b91b",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 305 # Comments: 219",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T13:29:24Z",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    },
     {
       "id": "44d70f6595d21733",
       "title": "How to wall mount a TV without any wires showing",
@@ -30,6 +542,18 @@
       "publishedAt": "2026-12-27T13:15:00Z",
       "url": "https://www.engadget.com/2353305/still-getting-emails-after-unsubscribing-what-to-do",
       "image": "https://www.engadget.com/img/gallery/keep-getting-emails-after-youve-unsubscribed-heres-what-to-do/l-intro-1797601667.jpg"
+    },
+    {
+      "id": "dbca27bd2e6470b2",
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "summary": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted…",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T12:48:39Z",
+      "url": "https://news.ycombinator.com/item?id=51073273"
     },
     {
       "id": "973960922b6b6535",
@@ -69,6 +593,19 @@
       "image": "https://media.wired.com/photos/6b2b2efde770098e1b804ab4/master/pass/Review--XGody-Gimbal-N8-Projector.jpg"
     },
     {
+      "id": "71064fb3b12bafd0",
+      "title": "DESCO Mobile App and Portal Temporarily Suspended",
+      "summary": "DESCO announced on December 27, Sunday that its app and portal are closed for technical upgrades Prepaid meter recharges remain normal through MFS, banks, POS, and…",
+      "source": "Digi Bangla Local",
+      "countries": [
+        "BD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-27T11:38:27Z",
+      "url": "https://digibanglatech.news/199745",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b3113e97d02d.jpg"
+    },
+    {
       "id": "712e342f01598154",
       "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
       "summary": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
@@ -83,8 +620,8 @@
     },
     {
       "id": "dc60ce0ef1482f89",
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 132 # Comments: 34",
+      "title": "New Collision Attacks on SHA-512",
+      "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 492 # Comments: 157",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -133,16 +670,16 @@
       "image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg"
     },
     {
-      "id": "7e4de2c5936dd129",
-      "title": "He was one of the World's most wanted men. So he bought a west African country",
-      "summary": "Article URL: https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 15 # Comments: 1",
+      "id": "e2284213c3e091ae",
+      "title": "He was one of the world’s most wanted men, so he bought a west African country",
+      "summary": "https://www.economist.com/interactive/1843/2026/09/18/cocain... Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 257 # Comments: 127",
       "source": "Hacker News",
       "countries": [
         "WORLD"
       ],
       "category": "Software",
       "publishedAt": "2026-12-27T10:48:46Z",
-      "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone"
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country"
     },
     {
       "id": "b35fecc2a647b8df",
@@ -173,7 +710,7 @@
     {
       "id": "ddd8d55f2adcbf93",
       "title": "Asahi Linux Progress Linux 7.4",
-      "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 117 # Comments: 57",
+      "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 409 # Comments: 168",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -208,9 +745,22 @@
       "image": "https://media.wired.com/photos/6b2a065b2a46246f0c62f93f/master/pass/AT&T-vs.-Verizon--Comparing-Their-Offerings,-Strengths,-and-Weaknesses.jpg"
     },
     {
+      "id": "1f85ce79c8142abd",
+      "title": "E-commerce grocery rollout brings 15 percent discount",
+      "summary": "Radhuni’s Kitchen frozen snacks available on Pandamart. 15 percent discount runs through December. Lineup covers…",
+      "source": "Digi Bangla Local",
+      "countries": [
+        "BD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-27T09:20:08Z",
+      "url": "https://digibanglatech.news/199758",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b312b169e4a1.jpg"
+    },
+    {
       "id": "eff8738410548677",
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 188 # Comments: 119",
+      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 468 # Comments: 238",
       "source": "Hacker News",
       "countries": [
         "JP"
@@ -287,7 +837,7 @@
     {
       "id": "41bc9a51bf0d78cb",
       "title": "Dav1d 1.6.0 Concorde",
-      "summary": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 173 # Comments: 37",
+      "summary": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 246 # Comments: 49",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -409,7 +959,7 @@
     {
       "id": "e72eb8b2023a1a83",
       "title": "Dither is a programming language for creative coding",
-      "summary": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 119 # Comments: 26",
+      "summary": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 181 # Comments: 47",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -421,7 +971,7 @@
     {
       "id": "347add1c54ca3942",
       "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "summary": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 124 # Comments: 179",
+      "summary": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 209 # Comments: 397",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -645,18 +1195,6 @@
       "image": "https://www.engadget.com/img/gallery/the-reason-why-your-playstation-5-has-so-many-firmware-updates/l-intro-1797872174.jpg"
     },
     {
-      "id": "7a96a868f270f03c",
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 181 # Comments: 42",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T21:18:28Z",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b"
-    },
-    {
       "id": "825230e8bb9c50b6",
       "title": "Here's how much SiriusXM cost in 2020 vs. 2026",
       "summary": "The price of SiriusXM has gone up since 2020, but you can still save by taking advantage of trials, snagging promotions and doing some simple negotiating.",
@@ -721,172 +1259,6 @@
       "image": "https://www.engadget.com/img/gallery/what-is-the-most-powerful-handheld-pc-in-2026/l-intro-1797028562.jpg"
     },
     {
-      "id": "e215725bd8437c82",
-      "title": "UK Pirate Radio – Archive of British pirate radio stations",
-      "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 206 # Comments: 64",
-      "source": "Hacker News",
-      "countries": [
-        "GB"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T20:44:20Z",
-      "url": "https://ukpirateradio.co.uk/"
-    },
-    {
-      "id": "f7a80c495bc7f93a",
-      "title": "The 5 coolest new iOS 27 features that came out in 2026",
-      "summary": "iOS 27 was a big leap for the OS, with improvements and new features that stretch far beyond the headline-grabbing Siri AI. Here are some of the best.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-26T20:30:00Z",
-      "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026",
-      "image": "https://www.engadget.com/img/gallery/the-5-coolest-new-ios-27-features-that-came-out-in-2026/l-intro-1797587564.jpg"
-    },
-    {
-      "id": "6f0bb4cdf45ea2bf",
-      "title": "C/C++: Faster Than Light Compiler",
-      "summary": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 27 # Comments: 16",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T20:23:20Z",
-      "url": "https://rysana.com/ftlc"
-    },
-    {
-      "id": "4bc137bd007462d7",
-      "title": "These older iPad models are less likely to update in 2027",
-      "summary": "Some older iPads may be on the chopping block this fall. Find out whether yours made the at-risk list and what to do if Apple cuts it loose.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-26T20:15:00Z",
-      "url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027",
-      "image": "https://www.engadget.com/img/gallery/these-older-ipad-models-are-less-likely-to-update-in-2027/l-intro-1797621496.jpg"
-    },
-    {
-      "id": "1029a799214f0cbb",
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 390 # Comments: 30",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T20:01:22Z",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview"
-    },
-    {
-      "id": "0d929e5d2baaafc4",
-      "title": "Microsoft Edge has a built-in feature that can read your articles out loud",
-      "summary": "The Read Aloud feature in Microsoft's Edge browser can make it easier to take in information, both on your computer and on your phone.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-26T20:00:00Z",
-      "url": "https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud",
-      "image": "https://www.engadget.com/img/gallery/microsoft-edge-has-a-built-in-feature-that-can-read-your-articles-out-loud/l-intro-1797866672.jpg"
-    },
-    {
-      "id": "40c4c409dd2f41cb",
-      "title": "The risks of using old lithium-ion batteries you should know about",
-      "summary": "Batteries don't last forever.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-26T19:45:00Z",
-      "url": "https://www.engadget.com/2352666/using-old-lithium-ion-battery-risks",
-      "image": "https://www.engadget.com/img/gallery/the-risks-of-using-old-lithium-ion-batteries-you-should-know-about/l-intro-1797701858.jpg"
-    },
-    {
-      "id": "cb4179de506e0345",
-      "title": "Your Roku got some nifty new features in October 2026",
-      "summary": "The update started rolling out widely this fall.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-26T19:30:00Z",
-      "url": "https://www.engadget.com/2352662/roku-new-features-october-2026",
-      "image": "https://www.engadget.com/img/gallery/your-roku-got-some-nifty-new-features-in-october-2026/l-intro-1797781049.jpg"
-    },
-    {
-      "id": "f7ffb4f3b7bd49d2",
-      "title": "5 Safari alternatives for those looking to ditch Apple's web browser",
-      "summary": "Safari is a solid browser, but alternatives offer better extension support, more AI features and other advantages.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-26T19:15:00Z",
-      "url": "https://www.engadget.com/2354313/safari-alternatives-ditch-apple-browser",
-      "image": "https://www.engadget.com/img/gallery/5-safari-alternatives-for-those-looking-to-ditch-apples-web-browser/l-intro-1797882552.jpg"
-    },
-    {
-      "id": "c3ec866cc49b7af0",
-      "title": "How Brick is supposed to help stop you from doomscrolling",
-      "summary": "For when those screen time apps just aren't cutting it.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-26T19:15:00Z",
-      "url": "https://www.engadget.com/2352676/how-brick-help-stop-from-droomscrolling",
-      "image": "https://www.engadget.com/img/gallery/how-brick-is-supposed-to-help-stop-you-from-doomscrolling/l-intro-1796921594.jpg"
-    },
-    {
-      "id": "897de79e78fad85f",
-      "title": "What is Samsung's One UI Home app and do you need it?",
-      "summary": "You may have noticed this app popping up in your battery usage report.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-26T19:00:00Z",
-      "url": "https://www.engadget.com/2352656/samsung-one-ui-home-app-explained",
-      "image": "https://www.engadget.com/img/gallery/what-is-samsungs-one-ui-home-app-and-do-you-need-it/l-intro-1797194778.jpg"
-    },
-    {
-      "id": "9a8548f6807c32cf",
-      "title": "The One UI 9 security settings you may want to have on",
-      "summary": "Samsung includes a good number of features that'll help make your phone more secure.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-26T18:45:00Z",
-      "url": "https://www.engadget.com/2352653/one-ui-9-security-settings-have-on",
-      "image": "https://www.engadget.com/img/gallery/the-one-ui-9-security-settings-you-may-want-to-have-on/l-intro-1796837441.jpg"
-    },
-    {
-      "id": "84649e61520a41c8",
-      "title": "Why doesn't SpaceX's Starship rocket have landing legs?",
-      "summary": "How do you 'catch' a spaceship? And how do you do it consistently?",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-26T18:30:00Z",
-      "url": "https://www.engadget.com/2352646/why-spacex-starship-no-landing-legs",
-      "image": "https://www.engadget.com/img/gallery/why-doesnt-spacexs-starship-rocket-have-landing-legs/l-intro-1797353302.jpg"
-    },
-    {
       "id": "c342217317bff1db",
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
@@ -899,166 +1271,6 @@
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back"
     },
     {
-      "id": "0ff4649cb76aff4d",
-      "title": "6 apps we wish we could use with Android Auto",
-      "summary": "Many app categories work on Android Auto, but we'd love to see support for other apps to make their important information easily accessible.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-26T18:15:00Z",
-      "url": "https://www.engadget.com/2354311/apps-we-want-on-android-auto",
-      "image": "https://www.engadget.com/img/gallery/6-apps-we-wish-we-could-use-with-android-auto/l-intro-1797441062.jpg"
-    },
-    {
-      "id": "9d21965a33e36c08",
-      "title": "You can turn your smartphone into a satellite phone — here's how",
-      "summary": "Recent iPhones and some Android devices offer satellite features.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-26T18:15:00Z",
-      "url": "https://www.engadget.com/2352641/how-to-turn-smartphone-into-satellite-phone"
-    },
-    {
-      "id": "d72194e84e6cf9cd",
-      "title": "Some of our favorite gadgets serve an extra purpose in winter",
-      "summary": "Wear over-ear headphones and break out your styluses this holiday season.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-26T18:00:00Z",
-      "url": "https://www.engadget.com/2352639/favorite-gadgets-serve-extra-winter-purpose",
-      "image": "https://www.engadget.com/img/gallery/some-of-our-favorite-gadgets-serve-an-extra-purpose-in-winter/l-intro-1797367871.jpg"
-    },
-    {
-      "id": "373236eb2cf169aa",
-      "title": "The simple reason your iPhone's Notification swipe isn't working",
-      "summary": "With iOS 27, the way to access the notification center has changed -- but only for some phones.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-26T17:45:00Z",
-      "url": "https://www.engadget.com/2352636/iphone-notification-swipe-simple-reason-not-working",
-      "image": "https://www.engadget.com/img/gallery/the-simple-reason-your-iphones-notification-swipe-isnt-working/l-intro-1797435204.jpg"
-    },
-    {
-      "id": "3f483554b01dc027",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 208 # Comments: 87",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T17:35:31Z",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
-    },
-    {
-      "id": "788bbba471fb68fe",
-      "title": "Does the color of your HDMI cable really matter?",
-      "summary": "Think an HDMI cable's color tells you its speed? It doesn't. Here are the specs, lengths and materials that actually matter when cable shopping.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-26T17:30:00Z",
-      "url": "https://www.engadget.com/2352604/does-color-hdmi-cable-really-matter",
-      "image": "https://www.engadget.com/img/gallery/does-the-color-of-your-hdmi-cable-really-matter/l-intro-1797444171.jpg"
-    },
-    {
-      "id": "a1b953cc9c440dc0",
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL…",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T17:23:59Z",
-      "url": "https://news.ycombinator.com/item?id=51063812"
-    },
-    {
-      "id": "12a134bb469333db",
-      "title": "Neural nets, fluids and splats on a 1988 console [video]",
-      "summary": "Article URL: https://twitter.com/gandamu_ml/status/2136341459129565560 Comments URL: https://news.ycombinator.com/item?id=51063422 Points: 3 # Comments: 1",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T16:54:35Z",
-      "url": "https://twitter.com/gandamu_ml/status/2136341459129565560"
-    },
-    {
-      "id": "93bd122e16a5957f",
-      "title": "My blog does not have DNSSEC any more",
-      "summary": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 52 # Comments: 21",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T16:48:44Z",
-      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html"
-    },
-    {
-      "id": "004ddbda82224e93",
-      "title": "Ask HN: What is with the whole stop reading code posts?",
-      "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of…",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T16:42:17Z",
-      "url": "https://news.ycombinator.com/item?id=51063238"
-    },
-    {
-      "id": "45cdc552181d9f31",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1089 # Comments: 426",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T16:19:19Z",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
-    },
-    {
-      "id": "d2bb3670ed936016",
-      "title": "Global Blackboard service outage due to security incident",
-      "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 103 # Comments: 40",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T16:09:16Z",
-      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
-    },
-    {
-      "id": "d8674f092e79b405",
-      "title": "How BART Works",
-      "summary": "Article URL: https://gaissmai.github.io/bart/ Comments URL: https://news.ycombinator.com/item?id=51062572 Points: 30 # Comments: 18",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T16:00:24Z",
-      "url": "https://gaissmai.github.io/bart"
-    },
-    {
       "id": "3ef35022b83deae0",
       "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
       "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
@@ -1069,18 +1281,6 @@
       "category": "Startups",
       "publishedAt": "2026-12-26T16:00:00Z",
       "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield"
-    },
-    {
-      "id": "32c16878cb92e076",
-      "title": "If using Opus 5.6, check your projects and skills with a different provider",
-      "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 430 # Comments: 202",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T15:33:02Z",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your"
     },
     {
       "id": "aaba169b04aa54c6",
@@ -1391,19 +1591,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png"
     },
     {
-      "id": "3ccc9ff7685e6ab7",
-      "title": "Your next set of power tools may include Bluetooth — here's why",
-      "summary": "Bluetooth power tools have some legitimate perks, but not everyone needs to purchase them.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-25T21:00:00Z",
-      "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth",
-      "image": "https://www.engadget.com/img/gallery/your-next-set-of-power-tools-may-include-bluetooth-heres-why/l-intro-1797108529.jpg"
-    },
-    {
       "id": "78f29f8d4a00e091",
       "title": "Digital Banking: Preparedness, Not Panic, Is the Way Forward",
       "summary": "",
@@ -1430,19 +1617,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg"
     },
     {
-      "id": "647948f1e870b945",
-      "title": "Here's how much AppleCare cost in 2020 vs. 2026",
-      "summary": "AppleCare plans have turned from a one-time purchase into a subscription, and covering a Pro iPhone now costs about 50 percent more.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-25T17:45:00Z",
-      "url": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026",
-      "image": "https://www.engadget.com/img/gallery/heres-how-much-applecare-cost-in-2020-vs-2026/l-intro-1797103241.jpg"
-    },
-    {
       "id": "29356c40f4d45a35",
       "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
       "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its…",
@@ -1467,32 +1641,6 @@
       "publishedAt": "2026-12-25T15:53:47Z",
       "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4_uLFVbjp6P29XsMAVt0_R4fy1GGIyRG9a9A2hFbsKmWBT2NnxnsK8z_hpKmHVKEHUpy09oy04-sEbEl1Tp1ZhZ4GBCow-MRTiLsZUMuv4N__gfyuV7LkE1CzkHgOhvJqAtM64n65GGNxcxbVIlNJPhT-bv3OrrUGJ9U1x04ZqehnwFjHUPrhv9AJARY/s1600/adminer.jpg"
-    },
-    {
-      "id": "3fad97ce5d18cd97",
-      "title": "Common reasons your iPhone battery can drain while charging",
-      "summary": "You wouldn't expect your iPhone to lose power while plugged in, but it can happen when charging conditions aren't right.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-25T15:45:00Z",
-      "url": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons",
-      "image": "https://www.engadget.com/img/gallery/common-reasons-your-iphone-battery-can-drain-while-charging/l-intro-1797967332.jpg"
-    },
-    {
-      "id": "c1d59ecbf130581f",
-      "title": "5 ways Apple's accessibility features have updated with iOS 27",
-      "summary": "Apple was already strong when it came to accessibility features that make life easier for persons with disabilities. iOS 27 is using AI to supercharge it.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-25T13:15:00Z",
-      "url": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27",
-      "image": "https://www.engadget.com/img/gallery/5-ways-apples-accessibility-features-have-updated-with-ios-27/l-intro-1797282668.jpg"
     },
     {
       "id": "2cd0c62e6691e64f",
@@ -1555,19 +1703,6 @@
       "publishedAt": "2026-12-25T11:15:00Z",
       "url": "https://www.wired.com/review/element-roku-tv-smart-projector",
       "image": "https://media.wired.com/photos/6b2b210544802f3fb7dc989e/master/pass/Review--Element-Roku-TV-Smart-Projector.jpg"
-    },
-    {
-      "id": "d83e961e3933279e",
-      "title": "X's free users can now post long-form articles",
-      "summary": "X has made long posts accessible to its free users. The feature used to be limited to paying subscribers.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-25T11:02:53Z",
-      "url": "https://www.engadget.com/2356544/x-free-users-long-form-articles",
-      "image": "https://www.engadget.com/img/gallery/xs-free-users-can-now-post-long-form-articles/l-intro-1798196136.jpg"
     },
     {
       "id": "8c8fed670f1fcf0d",
@@ -1877,11 +2012,11 @@
       "id": "b133896b5b68dcc8",
       "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
       "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-      "source": "TechCrunch",
+      "source": "TechCrunch Security",
       "countries": [
         "WORLD"
       ],
-      "category": "Gadgets",
+      "category": "Cybersecurity",
       "publishedAt": "2026-12-24T13:45:26Z",
       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks"
     },
@@ -2272,11 +2407,11 @@
       "id": "d725068dc77236ae",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "countries": [
         "WORLD"
       ],
-      "category": "Tech",
+      "category": "AI",
       "publishedAt": "2026-12-23T22:19:38Z",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
     },
@@ -2385,7 +2520,7 @@
       "id": "e6b031edacd42ec5",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "countries": [
         "WORLD"
       ],
@@ -2422,11 +2557,11 @@
       "id": "d3cd5d84a6bbe43a",
       "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
       "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "countries": [
         "WORLD"
       ],
-      "category": "Tech",
+      "category": "AI",
       "publishedAt": "2026-12-23T18:12:10Z",
       "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats"
     },
@@ -2534,11 +2669,11 @@
       "id": "208aef7a332faa93",
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "countries": [
         "WORLD"
       ],
-      "category": "Cybersecurity",
+      "category": "AI",
       "publishedAt": "2026-12-23T16:43:29Z",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off"
     },
@@ -3214,11 +3349,11 @@
       "id": "4916f460d95c00c8",
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "source": "TechCrunch",
+      "source": "TechCrunch AI",
       "countries": [
         "WORLD"
       ],
-      "category": "Startups",
+      "category": "AI",
       "publishedAt": "2026-12-22T21:13:30Z",
       "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month"
     },
@@ -4382,142 +4517,6 @@
       "category": "AI",
       "publishedAt": "2026-12-21T14:00:00Z",
       "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
-    },
-    {
-      "id": "1b1770165e947ad5",
-      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech…",
-      "source": "MIT Technology Review",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Science",
-      "publishedAt": "2026-12-21T13:10:00Z",
-      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35"
-    },
-    {
-      "id": "67b2e40bc493f3ad",
-      "title": "Central bank halts unsafe digital banking",
-      "summary": "Over two dozen banks suspended or limited digital services Central bank mandates full security checks before relaunching services",
-      "source": "Digi Bangla Local",
-      "countries": [
-        "BD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-21T12:08:30Z",
-      "url": "https://digibanglatech.news/199235",
-      "image": "https://digibanglatech.news/uploads/images/202601/image_870x_696541e7c8e0f.jpg"
-    },
-    {
-      "id": "a43559492a98676d",
-      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-      "source": "Ars Technica AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-21T12:00:51Z",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg"
-    },
-    {
-      "id": "07551904032323b2",
-      "title": "When we look at AI all we see is ourselves",
-      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the…",
-      "source": "The Verge AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-21T12:00:00Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know"
-    },
-    {
-      "id": "e5f8765ed684959f",
-      "title": "We’re getting a Halo movie and Warcraft TV series",
-      "summary": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known about \"the first-ever Halo feature film\"…",
-      "source": "The Verge",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-21T11:53:59Z",
-      "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series"
-    },
-    {
-      "id": "4943a3cb168dee03",
-      "title": "UK Gov taps DefenceTech startup Valarian to unlock secure military data-sharing with Ukraine",
-      "summary": "The British Ministry of Defence (MoD) has partnered with the DefenceTech startup Valarian in their first MoD contract to develop a new secure system for sharing military data recorded in Ukraine – helping produce AI with defence applications. Each country…",
-      "source": "EU-Startups",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Startups",
-      "publishedAt": "2026-12-21T11:42:02Z",
-      "url": "https://www.eu-startups.com/2026/12/uk-gov-taps-defencetech-startup-valarian-to-unlock-secure-military-data-sharing-with-ukraine"
-    },
-    {
-      "id": "b9fb11c909811e7a",
-      "title": "BTRC Spectrum Auction Generates Tk256 Crore",
-      "summary": "• 4.4 MHz sold out of 8.4 MHz offered. • Robi secured 3.4 MHz; Banglalink acquired 1 MHz. • Estimated government revenue stands at Tk256.52 crore.",
-      "source": "Digi Bangla Local",
-      "countries": [
-        "BD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-21T11:28:26Z",
-      "url": "https://digibanglatech.news/199201",
-      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b29311310431.jpg"
-    },
-    {
-      "id": "c5370798a0f32ca2",
-      "title": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
-      "summary": "Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €21 million in Seed funding in order to fund new model research, support for more chips and a larger team. The investment was co-led by Plural and Relentless…",
-      "source": "EU-Startups",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Startups",
-      "publishedAt": "2026-12-21T10:27:15Z",
-      "url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre"
-    },
-    {
-      "id": "758ff8468e296c18",
-      "title": "OPINION: Token maxxing is the new vanity metric in AI",
-      "summary": "Token maxxing is having a moment in Tech. Teams compare how many AI tokens they burn through each week, and some leaders treat a high number as proof their company is winning at AI. There is a lot of pressure on business leaders to stay ahead and demonstrate…",
-      "source": "EU-Startups",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Startups",
-      "publishedAt": "2026-12-21T10:00:09Z",
-      "url": "https://www.eu-startups.com/2026/12/opinion-token-maxxing-is-the-new-vanity-metric-in-ai"
-    },
-    {
-      "id": "7656a8fd9553f3fd",
-      "title": "The six worst technologies of 2026",
-      "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals…",
-      "source": "MIT Technology Review",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Science",
-      "publishedAt": "2026-12-21T10:00:00Z",
-      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026"
-    },
-    {
-      "id": "0a15f6165b097845",
-      "title": "Case Filed Over Facebook Posts on Rooppur",
-      "summary": "An NPCBL official filed the case in Ishwardi. Complaints concern posts on two Facebook accounts/pages. Charges were filed under Sections 26(2) and 27 of the Cyber Security Act 2026.",
-      "source": "Digi Bangla Local",
-      "countries": [
-        "BD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-21T09:35:54Z",
-      "url": "https://digibanglatech.news/199231",
-      "image": "https://digibanglatech.news/uploads/images/202611/image_870x_6b03db7e971df.jpg"
     }
   ]
 }
