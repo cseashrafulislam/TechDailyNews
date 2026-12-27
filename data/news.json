@@ -1,10 +1,271 @@
 {
-  "generatedAt": "2026-12-26T21:51:09Z",
+  "generatedAt": "2026-12-27T05:47:16Z",
   "status": "live",
-  "successfulFeeds": 22,
+  "successfulFeeds": 21,
   "totalFeeds": 24,
   "articleCount": 360,
   "articles": [
+    {
+      "id": "a1864552dfcfb50c",
+      "title": "Europe builds world-class EVs – but will Americans pay the price?",
+      "summary": "Article URL: https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs Comments URL: https://news.ycombinator.com/item?id=51070619 Points: 8 # Comments: 0",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T05:12:31Z",
+      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
+    },
+    {
+      "id": "00603c38db838ced",
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "summary": "Article URL: https://tianxingwu.github.io/pages/WorldFlow/ Comments URL: https://news.ycombinator.com/item?id=51070392 Points: 9 # Comments: 2",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T04:36:46Z",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow"
+    },
+    {
+      "id": "f95054539034f3f5",
+      "title": "New Model Decay",
+      "summary": "Article URL: https://jeremycai.com/writing/new-model-decay Comments URL: https://news.ycombinator.com/item?id=51070318 Points: 22 # Comments: 15",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T04:25:33Z",
+      "url": "https://jeremycai.com/writing/new-model-decay"
+    },
+    {
+      "id": "03083758c9d26ff5",
+      "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+      "summary": "Article URL: https://osaidefense.org/ Comments URL: https://news.ycombinator.com/item?id=51070257 Points: 17 # Comments: 2",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T04:16:32Z",
+      "url": "https://osaidefense.org/"
+    },
+    {
+      "id": "55322d831ea0f5e8",
+      "title": "Parrot – Find tests that pass without testing anything",
+      "summary": "Article URL: https://github.com/ghassan-gaidi/parrot Comments URL: https://news.ycombinator.com/item?id=51070233 Points: 12 # Comments: 0",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T04:11:48Z",
+      "url": "https://github.com/ghassan-gaidi/parrot"
+    },
+    {
+      "id": "e72eb8b2023a1a83",
+      "title": "Dither is a programming language for creative coding",
+      "summary": "Article URL: https://dither-lang.netlify.app/ Comments URL: https://news.ycombinator.com/item?id=51070142 Points: 21 # Comments: 2",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T03:57:34Z",
+      "url": "https://dither-lang.netlify.app/"
+    },
+    {
+      "id": "347add1c54ca3942",
+      "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+      "summary": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 23 # Comments: 15",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T03:47:52Z",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and"
+    },
+    {
+      "id": "d9594394ea44d65e",
+      "title": "Screen refresh led engineer to open wrong valve in $95M Shell explosion [pdf]",
+      "summary": "Article URL: https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf Comments URL: https://news.ycombinator.com/item?id=51069721 Points: 14 # Comments: 1",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T02:56:20Z",
+      "url": "https://www.csb.gov/assets/1/20/shell_investigation_report_publication.pdf"
+    },
+    {
+      "id": "9617c12b55cd2c95",
+      "title": "Ask HN: How Would AI Smell?",
+      "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology? Comments URL: https://news.ycombinator.com/item?id=51069669…",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T02:48:26Z",
+      "url": "https://news.ycombinator.com/item?id=51069669"
+    },
+    {
+      "id": "85eaf402bc61b069",
+      "title": "Show HN: An ESP32 Car Gauge",
+      "summary": "Article URL: https://github.com/zhengnanli/round-gauge Comments URL: https://news.ycombinator.com/item?id=51069573 Points: 39 # Comments: 12",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T02:35:48Z",
+      "url": "https://github.com/zhengnanli/round-gauge"
+    },
+    {
+      "id": "9c8ac18cf14a7fc1",
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "summary": "Article URL: https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer Comments URL: https://news.ycombinator.com/item?id=51069516 Points: 43 # Comments: 9",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-27T02:28:47Z",
+      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer"
+    },
+    {
+      "id": "44667c64ab645972",
+      "title": "Don't waste your money by making the wrong PC upgrades",
+      "summary": "Certain PC hardware upgrades just aren't worth it because they don't necessarily deliver the meaningful benefits and enhancements you'd expect.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T01:30:00Z",
+      "url": "https://www.engadget.com/2353278/wrong-pc-upgrades-dont-waste-money",
+      "image": "https://www.engadget.com/img/gallery/dont-waste-your-money-by-making-the-wrong-pc-upgrades/l-intro-1797616414.jpg"
+    },
+    {
+      "id": "91d966fdeb389037",
+      "title": "How to block apps from using mobile data on your Android phone",
+      "summary": "If the apps on your Android phone are driving up your mobile data bill, you have options for limiting it. Sometimes, you can turn off data usage entirely.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T01:00:00Z",
+      "url": "https://www.engadget.com/2353198/how-to-block-apps-from-mobile-data-use-android-phone",
+      "image": "https://www.engadget.com/img/gallery/how-to-block-apps-from-using-mobile-data-on-your-android-phone/l-intro-1797635585.jpg"
+    },
+    {
+      "id": "a960c0b5013e7828",
+      "title": "Stop using your cheap smart plugs — they could be a security risk",
+      "summary": "Cheap smart plugs often have vulnerabilities that create back doors to your home network. Here are some things to check.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T00:30:00Z",
+      "url": "https://www.engadget.com/2353169/stop-using-cheap-smart-plugs-security-risk",
+      "image": "https://www.engadget.com/img/gallery/stop-using-your-cheap-smart-plugs-they-could-be-a-security-risk/l-intro-1797883452.jpg"
+    },
+    {
+      "id": "f926e517be3a0aac",
+      "title": "10 devices that can be powered by an Ethernet cable",
+      "summary": "If there's no power outlet available in a spot of your home, using a Power over Ethernet device can be an easier solution.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T00:15:00Z",
+      "url": "https://www.engadget.com/2352438/devices-you-can-power-with-ethernet",
+      "image": "https://www.engadget.com/img/gallery/10-devices-that-can-be-powered-by-an-ethernet-cable/l-intro-1797278431.jpg"
+    },
+    {
+      "id": "7bed158a0dab2ce5",
+      "title": "Is it safe to leave LED lights on 24/7?",
+      "summary": "Modern bulbs are a big upgrade over the old incandescent kind. Here's how LEDs work and what to consider before you let one burn day and night.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "url": "https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7",
+      "image": "https://www.engadget.com/img/gallery/is-it-safe-to-leave-led-lights-on-247/l-intro-1797880882.jpg"
+    },
+    {
+      "id": "a3f06c25b029d1bb",
+      "title": "The QR code iPhone and Android feature most people probably overlook",
+      "summary": "Your Android or iPhone can generate a QR code that you can then place around your house or text to your friends to make your life a little more simple.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-26T23:30:00Z",
+      "url": "https://www.engadget.com/2353159/wifi-sharing-qr-code-feature-android-iphone",
+      "image": "https://www.engadget.com/img/gallery/the-qr-code-iphone-and-android-feature-most-people-probably-overlook/l-intro-1797881989.jpg"
+    },
+    {
+      "id": "056f5ef6260928d8",
+      "title": "The Art of the Holzhausen",
+      "summary": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 50 # Comments: 10",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-26T23:19:56Z",
+      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html"
+    },
+    {
+      "id": "e7d1a105ddf45bf6",
+      "title": "Rising Online Bets Dim Sheikh Hasina’s Return Odds",
+      "summary": "Total trading volume on Polymarket regarding Sheikh Hasina's return rises to $223,763. Odds for December 31 drop from 24¢ to 17¢; March 31 falls from 39¢ to 28¢. …",
+      "source": "Digi Bangla English",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-26T23:16:01Z",
+      "url": "https://digibanglatech.news/199666",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b307309a5704.jpg"
+    },
+    {
+      "id": "ce36d555d5e40d6c",
+      "title": "3 things to consider when buying a new Samsung phone",
+      "summary": "Samsung phones don't tend to disappoint, but there are a few specs worth looking at, depending on how you typically use a phone.",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-26T22:30:00Z",
+      "url": "https://www.engadget.com/2352901/new-samsung-phone-things-to-consider-when-buying",
+      "image": "https://www.engadget.com/img/gallery/3-things-to-consider-when-buying-a-new-samsung-phone/l-intro-1797877408.jpg"
+    },
+    {
+      "id": "14dcb19e789c3956",
+      "title": "Apple will let you customize its products — here's how to do it",
+      "summary": "Which Apple items can you get engraved?",
+      "source": "Engadget",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Gadgets",
+      "publishedAt": "2026-12-26T22:00:00Z",
+      "url": "https://www.engadget.com/2352898/apple-product-customization-guide",
+      "image": "https://www.engadget.com/img/gallery/apple-will-let-you-customize-its-products-heres-how-to-do-it/l-intro-1797601947.jpg"
+    },
     {
       "id": "61370bd397a66a47",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -32,8 +293,8 @@
     },
     {
       "id": "7a96a868f270f03c",
-      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
-      "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 5 # Comments: 0",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "summary": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL: https://news.ycombinator.com/item?id=51066798 Points: 143 # Comments: 35",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -109,7 +370,7 @@
     {
       "id": "e215725bd8437c82",
       "title": "UK Pirate Radio – Archive of British pirate radio stations",
-      "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 46 # Comments: 2",
+      "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 164 # Comments: 43",
       "source": "Hacker News",
       "countries": [
         "GB"
@@ -155,6 +416,18 @@
       "publishedAt": "2026-12-26T20:15:00Z",
       "url": "https://www.engadget.com/2352682/older-ipad-models-less-likely-update-2027",
       "image": "https://www.engadget.com/img/gallery/these-older-ipad-models-are-less-likely-to-update-in-2027/l-intro-1797621496.jpg"
+    },
+    {
+      "id": "1029a799214f0cbb",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "summary": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 139 # Comments: 7",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-26T20:01:22Z",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview"
     },
     {
       "id": "0d929e5d2baaafc4",
@@ -326,7 +599,7 @@
     {
       "id": "3f483554b01dc027",
       "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 102 # Comments: 30",
+      "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 170 # Comments: 80",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -387,7 +660,7 @@
     {
       "id": "45cdc552181d9f31",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 575 # Comments: 238",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 915 # Comments: 371",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -407,6 +680,18 @@
       "category": "Software",
       "publishedAt": "2026-12-26T16:09:16Z",
       "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+    },
+    {
+      "id": "d8674f092e79b405",
+      "title": "How BART Works",
+      "summary": "Article URL: https://gaissmai.github.io/bart/ Comments URL: https://news.ycombinator.com/item?id=51062572 Points: 30 # Comments: 18",
+      "source": "Hacker News",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Software",
+      "publishedAt": "2026-12-26T16:00:24Z",
+      "url": "https://gaissmai.github.io/bart"
     },
     {
       "id": "3ef35022b83deae0",
@@ -485,7 +770,7 @@
     {
       "id": "abf7fd7c871abb0c",
       "title": "The bitter lesson of biology: Compute doesn’t always win",
-      "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 175 # Comments: 221",
+      "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 334 # Comments: 357",
       "source": "Hacker News",
       "countries": [
         "WORLD"
@@ -543,12 +828,25 @@
       "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
     },
     {
+      "id": "b67726988684f1fd",
+      "title": "Online Refund Process for Cancelled Trains",
+      "summary": "Bangladesh Railway temporarily cancels five Dhaka-bound trains from Khulna and Jashore. Online tickets refundable via purchase history within eight working…",
+      "source": "Digi Bangla English",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-26T12:40:55Z",
+      "url": "https://digibanglatech.news/199679",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b308825c4c9e.jpg"
+    },
+    {
       "id": "62665660fef2c3f8",
       "title": "First AI Builders Congress ends with main results postponed",
       "summary": "Ten teams awarded instantly in Zero to Launch prompt challenge Idea to Unicorn results suspended for six to eight weeks",
-      "source": "Digi Bangla Local",
+      "source": "Digi Bangla English",
       "countries": [
-        "BD"
+        "WORLD"
       ],
       "category": "Tech",
       "publishedAt": "2026-12-26T12:13:35Z",
@@ -568,18 +866,6 @@
       "url": "https://9mothers.com/careers"
     },
     {
-      "id": "a1864552dfcfb50c",
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's…",
-      "source": "The Verge",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Tech",
-      "publishedAt": "2026-12-26T12:00:00Z",
-      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
-    },
-    {
       "id": "eb6c84a05777593f",
       "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
       "summary": "Apple’s first folding phone supports the $79 Apple Pencil USB-C, but that doesn’t mean you should buy one.",
@@ -591,6 +877,19 @@
       "publishedAt": "2026-12-26T12:00:00Z",
       "url": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo",
       "image": "https://media.wired.com/photos/6b21d1bf5f2aae4509568f2d/master/pass/1DSC_0778.jpg"
+    },
+    {
+      "id": "c507e9bfd786f973",
+      "title": "Teachers Receive Tk 2,000 Crore via Online Payment",
+      "summary": "Nearly Tk 2,000 crore disbursed online to teachers across 64 districts via video conference on December 26, Saturday Follows an earlier August 15 online disbursement…",
+      "source": "Digi Bangla English",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-26T11:32:00Z",
+      "url": "https://digibanglatech.news/199669",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b3077e91d470.jpg"
     },
     {
       "id": "548181bf31fdc8f0",
@@ -707,17 +1006,17 @@
       "url": "https://github.com/MaxGramser/homeassistant_espscreen"
     },
     {
-      "id": "3d75609560f9a989",
-      "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
-      "summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
-      "source": "Wired",
+      "id": "459b57a6478f7698",
+      "title": "Online Nominations Open in Five Categories",
+      "summary": "AmCham Business Award returns for 2027 after two decades. Online nominations open across five categories until February 7.",
+      "source": "Digi Bangla English",
       "countries": [
         "WORLD"
       ],
       "category": "Tech",
-      "publishedAt": "2026-12-26T10:00:00Z",
-      "url": "https://www.wired.com/story/att-vs-tmobile",
-      "image": "https://media.wired.com/photos/6b2a09b7d848fa61ed088fda/master/pass/AT&T-vs.-T-Mobile--How-the-5G-Networks-Stack-Up.jpg"
+      "publishedAt": "2026-12-26T10:01:32Z",
+      "url": "https://digibanglatech.news/199681",
+      "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b308c0943054.jpg"
     },
     {
       "id": "1bb7eec51b988618",
@@ -731,6 +1030,19 @@
       "publishedAt": "2026-12-26T10:00:00Z",
       "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now",
       "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg"
+    },
+    {
+      "id": "3d75609560f9a989",
+      "title": "AT&T vs. T-Mobile: Unlimited Plans Compared",
+      "summary": "Both AT&T and T-Mobile offer unlimited talk, text, and data, but how they do it differs. We compare their plans and offerings.",
+      "source": "Wired",
+      "countries": [
+        "WORLD"
+      ],
+      "category": "Tech",
+      "publishedAt": "2026-12-26T10:00:00Z",
+      "url": "https://www.wired.com/story/att-vs-tmobile",
+      "image": "https://media.wired.com/photos/6b2a09b7d848fa61ed088fda/master/pass/AT&T-vs.-T-Mobile--How-the-5G-Networks-Stack-Up.jpg"
     },
     {
       "id": "4166e72dd96ffbbc",
@@ -773,7 +1085,7 @@
       "id": "98ad95b8ccbead3a",
       "title": "Facebook Live Rally: 3 Detained in Chattogram",
       "summary": "Police detained three people after a flash rally streamed live on Facebook in Chattogram Multiple accounts posted rally clips online as police operations continue in…",
-      "source": "Digi Bangla Local",
+      "source": "Digi Bangla English",
       "countries": [
         "BD"
       ],
@@ -781,30 +1093,6 @@
       "publishedAt": "2026-12-26T07:07:39Z",
       "url": "https://digibanglatech.news/199653",
       "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b2ff35b26b69.jpg"
-    },
-    {
-      "id": "87f472c10386e8c2",
-      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
-      "summary": "Article URL: https://hardenedvault.com/articles/sonicboom-v0-2-0 Comments URL: https://news.ycombinator.com/item?id=51058253 Points: 35 # Comments: 0",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T07:02:46Z",
-      "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0"
-    },
-    {
-      "id": "66eb8a957501e37f",
-      "title": "Happy Eyeballs v3 in Firefox",
-      "summary": "Article URL: https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00 Comments URL: https://news.ycombinator.com/item?id=51058181 Points: 93 # Comments: 46",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T06:49:32Z",
-      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00"
     },
     {
       "id": "ae7e46dbea821d3f",
@@ -820,30 +1108,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png"
     },
     {
-      "id": "794f4ee0a2f5a8f2",
-      "title": "Bookworm is a 3D PDF reader",
-      "summary": "Article URL: https://github.com/resarytrew/bookworm Comments URL: https://news.ycombinator.com/item?id=51058093 Points: 42 # Comments: 10",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T06:32:15Z",
-      "url": "https://github.com/resarytrew/bookworm"
-    },
-    {
-      "id": "9b74696003489a3a",
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "summary": "Article URL: https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F Comments URL: https://news.ycombinator.com/item?id=51058031 Points: 91 # Comments: 102",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T06:21:09Z",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"
-    },
-    {
       "id": "288148f45d4f69d7",
       "title": "450 teams showcase AI innovations, targeting 100,000 builders",
       "summary": "450 finalist teams selected from 6,634 registered participants 80 percent of finalist teams include at least one woman",
@@ -855,30 +1119,6 @@
       "publishedAt": "2026-12-26T05:29:33Z",
       "url": "https://digibanglatech.news/199603",
       "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b2f4f733c543.jpg"
-    },
-    {
-      "id": "780062dd95d726b9",
-      "title": "In-browser STM32 bare metal Arduino-like IDE",
-      "summary": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 57 # Comments: 8",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T01:53:14Z",
-      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide"
-    },
-    {
-      "id": "6f86cdb2619c3dd4",
-      "title": "Thin NbP wires outperform copper in computer chips",
-      "summary": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 99 # Comments: 63",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-26T00:39:14Z",
-      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips"
     },
     {
       "id": "b45f6d284ed2ea57",
@@ -905,18 +1145,6 @@
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"
     },
     {
-      "id": "e3376dc5835b46ac",
-      "title": "150 Years of the Telephone",
-      "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 112 # Comments: 35",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-25T22:34:07Z",
-      "url": "https://spectrum.ieee.org/ieee-150-years-telephone"
-    },
-    {
       "id": "b1b86a7fbec937cb",
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
       "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII…",
@@ -930,42 +1158,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png"
     },
     {
-      "id": "e7303f4598385f62",
-      "title": "End of an Era",
-      "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 555 # Comments: 489",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-25T21:29:57Z",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era"
-    },
-    {
-      "id": "7ea4e871c1dc1b41",
-      "title": "Show HN: Zr – Ruby compiler written in Ruby",
-      "summary": "In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary…",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-25T21:17:37Z",
-      "url": "https://github.com/ryanseys/zr"
-    },
-    {
-      "id": "bf97c729389acf71",
-      "title": "/visualize (open-source skill to visualize anything)",
-      "summary": "Article URL: https://aaryan1524.github.io/Visualize/ Comments URL: https://news.ycombinator.com/item?id=51053961 Points: 51 # Comments: 9",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-25T21:11:10Z",
-      "url": "https://aaryan1524.github.io/Visualize"
-    },
-    {
       "id": "3ccc9ff7685e6ab7",
       "title": "Your next set of power tools may include Bluetooth — here's why",
       "summary": "Bluetooth power tools have some legitimate perks, but not everyone needs to purchase them.",
@@ -977,54 +1169,6 @@
       "publishedAt": "2026-12-25T21:00:00Z",
       "url": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth",
       "image": "https://www.engadget.com/img/gallery/your-next-set-of-power-tools-may-include-bluetooth-heres-why/l-intro-1797108529.jpg"
-    },
-    {
-      "id": "55bc776a91ca125a",
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "summary": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 16 # Comments: 14",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-25T20:44:57Z",
-      "url": "https://heartofthelake.art/"
-    },
-    {
-      "id": "30c9e9989bca1a5d",
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "summary": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 59 # Comments: 14",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-25T20:26:59Z",
-      "url": "https://github.com/daedlock/hyperbox"
-    },
-    {
-      "id": "438c1b43d44ad662",
-      "title": "I Built a Ruby Compiler",
-      "summary": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 166 # Comments: 96",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-25T20:05:39Z",
-      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2"
-    },
-    {
-      "id": "1259f653ad5863e4",
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 412 # Comments: 263",
-      "source": "Hacker News",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Software",
-      "publishedAt": "2026-12-25T19:58:31Z",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758"
     },
     {
       "id": "78f29f8d4a00e091",
@@ -1376,9 +1520,9 @@
       "id": "6ed373fc6c27ca2e",
       "title": "Digital banking awaits clearance as CERT issues AI advisory",
       "summary": "Full digital banking remains halted without NCSA security clearance Banks ignoring security directives will face strict accountability",
-      "source": "Digi Bangla Local",
+      "source": "Digi Bangla English",
       "countries": [
-        "BD"
+        "WORLD"
       ],
       "category": "Tech",
       "publishedAt": "2026-12-24T18:00:28Z",
@@ -1423,19 +1567,6 @@
       "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai"
     },
     {
-      "id": "e931597853a91190",
-      "title": "Singapore plans charges against Megaspeed",
-      "summary": "Singaporean authorities have been investigating the company at the center of the NVIDIA scandal since 2025.",
-      "source": "Engadget",
-      "countries": [
-        "SG"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-24T16:13:19Z",
-      "url": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed",
-      "image": "https://www.engadget.com/img/gallery/singapore-plans-charges-against-megaspeed/l-intro-1798128726.jpg"
-    },
-    {
       "id": "d99f24c7d7d13030",
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The…",
@@ -1459,19 +1590,6 @@
       "category": "Tech",
       "publishedAt": "2026-12-24T16:01:28Z",
       "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year"
-    },
-    {
-      "id": "2b5bc381ef8e8dc1",
-      "title": "Samsung's new mobile chief says he will put existing Galaxy users first",
-      "summary": "As he takes over from TM Roh, the newly appointed Won-Joon Choi says he wants to get people excited about upgrading their phones again.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-24T15:45:00Z",
-      "url": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first",
-      "image": "https://www.engadget.com/img/gallery/samsungs-new-mobile-chief-says-he-will-put-existing-galaxy-users-first/l-intro-1798064086.jpg"
     },
     {
       "id": "62bc3d8a33c84b0d",
@@ -1549,19 +1667,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png"
     },
     {
-      "id": "aa0404bee1e09949",
-      "title": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
-      "summary": "The FCC has banned sales of Xtra cameras and products from eight drone companies it says are \"rebranded\" DJI gear.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-24T13:55:27Z",
-      "url": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras",
-      "image": "https://www.engadget.com/img/gallery/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/l-intro-1798120451.jpg"
-    },
-    {
       "id": "b133896b5b68dcc8",
       "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
       "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
@@ -1572,19 +1677,6 @@
       "category": "Gadgets",
       "publishedAt": "2026-12-24T13:45:26Z",
       "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks"
-    },
-    {
-      "id": "00d60af3d94884ca",
-      "title": "The popular tablets that are losing software support in 2027",
-      "summary": "A new year means a new batch of tablets that will stop receiving OS and security updates. If you have one of these, it might be time to upgrade.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-24T13:15:00Z",
-      "url": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027",
-      "image": "https://www.engadget.com/img/gallery/the-popular-tablets-that-are-losing-software-support-in-2027/l-intro-1798082618.jpg"
     },
     {
       "id": "82d3a79dd2bc06d7",
@@ -1622,32 +1714,6 @@
       "category": "Tech",
       "publishedAt": "2026-12-24T13:00:00Z",
       "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026"
-    },
-    {
-      "id": "937d12cb194444ee",
-      "title": "Tech's biggest losers of 2026",
-      "summary": "From rising prices to crumbling infrastructure, here's what missed the mark in 2026.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-24T13:00:00Z",
-      "url": "https://www.engadget.com/2355840/techs-biggest-losers-of-2026",
-      "image": "https://www.engadget.com/img/gallery/techs-biggest-losers-of-2026/l-intro-1798053816.jpg"
-    },
-    {
-      "id": "0594a37c93b391af",
-      "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
-      "summary": "A Dutch court has told Meta to stop selling its smart glasses in the Netherlands, claiming they lacked \"sufficiently effective safeguards to protect the privacy of others.\"",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-24T12:44:45Z",
-      "url": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns",
-      "image": "https://www.engadget.com/img/gallery/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/l-intro-1798116179.jpg"
     },
     {
       "id": "f316dda5f9c36a5e",
@@ -1715,9 +1781,9 @@
       "id": "8da08df138cdaf5f",
       "title": "AI Digital Learning Platform for 40 Million Students",
       "summary": "Announced on December 24, Thursday during a meeting with Khan Academy founder Salman Amin Khan in Gulshan. Plans include AI-based assessment, LMS, and a lifelong…",
-      "source": "Digi Bangla Local",
+      "source": "Digi Bangla English",
       "countries": [
-        "BD"
+        "WORLD"
       ],
       "category": "Startups",
       "publishedAt": "2026-12-24T11:18:56Z",
@@ -1725,25 +1791,12 @@
       "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b2d37540b84f.jpg"
     },
     {
-      "id": "e7dfb8fd75881e3d",
-      "title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
-      "summary": "Texas AG Ken Paxton has announced a couple of settlements before he steps down, including an agreement with Roblox.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-24T11:05:54Z",
-      "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton",
-      "image": "https://www.engadget.com/img/gallery/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/l-intro-1798110259.jpg"
-    },
-    {
       "id": "0d25be353c3940cf",
       "title": "Cyber Law Amendment Targets AI Misuse, Disinformation",
       "summary": "Consultation on draft Cyber Security (Amendment) Act 2026 held at BTRC on December 24, Thursday Main goal is curbing AI misuse, social media disinformation, and…",
-      "source": "Digi Bangla Local",
+      "source": "Digi Bangla English",
       "countries": [
-        "BD"
+        "WORLD"
       ],
       "category": "Tech",
       "publishedAt": "2026-12-24T11:02:44Z",
@@ -1831,9 +1884,9 @@
       "id": "342270f73d6c370b",
       "title": "IAEA Praises Rooppur Nuclear Tech Readiness",
       "summary": "IAEA's 10-day mission notes significant infrastructure and technological progress at Rooppur plant Commercial operation of the first 1,200 MW unit is expected to…",
-      "source": "Digi Bangla Local",
+      "source": "Digi Bangla English",
       "countries": [
-        "BD"
+        "WORLD"
       ],
       "category": "Tech",
       "publishedAt": "2026-12-24T10:03:21Z",
@@ -1866,25 +1919,12 @@
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock"
     },
     {
-      "id": "ffe72a108ac0e769",
-      "title": "How to watch the 2026 NFL Christmas games without cable",
-      "summary": "You don't have to pay for cable just to watch this year's Christmas Day NFL games. Multiple streaming services are showing them, and some have free trials.",
-      "source": "Engadget",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "Gadgets",
-      "publishedAt": "2026-12-24T10:00:00Z",
-      "url": "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games",
-      "image": "https://www.engadget.com/img/gallery/how-to-watch-the-2026-nfl-christmas-games-without-cable/l-intro-1797869857.jpg"
-    },
-    {
       "id": "006d7f80ea8b913c",
       "title": "Digital Travel Platform Bdtickets Launches Driver Eyecare",
       "summary": "Bdtickets and VisionSpring provide free eye screenings and glasses to 82 drivers in Aminbazar. 2023 survey found 67% drivers had vision issues; 5,490 died in 2025…",
-      "source": "Digi Bangla Local",
+      "source": "Digi Bangla English",
       "countries": [
-        "BD"
+        "WORLD"
       ],
       "category": "Tech",
       "publishedAt": "2026-12-24T09:50:53Z",
@@ -1895,9 +1935,9 @@
       "id": "beacaacab5aeb183",
       "title": "Digital banking awaits full cybersecurity clearance",
       "summary": "NCSA clearance required before resuming full digital banking services On-site inspections completed at twelve banks and financial institutions",
-      "source": "Digi Bangla Local",
+      "source": "Digi Bangla English",
       "countries": [
-        "BD"
+        "WORLD"
       ],
       "category": "Cybersecurity",
       "publishedAt": "2026-12-24T09:41:59Z",
@@ -1908,9 +1948,9 @@
       "id": "75d22bddfb9de1ad",
       "title": "Infinix Announces AI, 5G Phone Christmas Offer",
       "summary": "Up to 3,000 BDT discount and 15% down payment on Hot 70 and Smart 20. Zero service charge on purchasing Hot 70 Pro 5G and Note 60 series phones. Devices feature 120Hz displays, AI features, battery self-healing tech, and IP64…",
-      "source": "Digi Bangla Local",
+      "source": "Digi Bangla English",
       "countries": [
-        "BD"
+        "WORLD"
       ],
       "category": "Tech",
       "publishedAt": "2026-12-24T09:35:17Z",
@@ -1947,9 +1987,9 @@
       "id": "d91b6f7ef1c46546",
       "title": "Abu Sayed Md. Kamruzzaman New ICT Secretary",
       "summary": "The Ministry of Public Administration has appointed Abu Sayed Md. Kamruzzaman as the Secretary of ICTD He previously served as the Chief Executive Officer of the BPPA and as an Additional Secretary in the ICT Division The current…",
-      "source": "Digi Bangla Local",
+      "source": "Digi Bangla English",
       "countries": [
-        "BD"
+        "WORLD"
       ],
       "category": "Tech",
       "publishedAt": "2026-12-24T07:54:45Z",
@@ -1999,9 +2039,9 @@
       "id": "37afe2df721e8c29",
       "title": "Online Audio and Tickets Fuel Hasina Return Claims",
       "summary": "An audio message of Sheikh Hasina was posted on Awami League's verified social media page on December 23, Wednesday night. AFP and NDTV cite aides claiming land or…",
-      "source": "Digi Bangla Local",
+      "source": "Digi Bangla English",
       "countries": [
-        "BD"
+        "WORLD"
       ],
       "category": "Tech",
       "publishedAt": "2026-12-24T03:16:37Z",
@@ -4477,42 +4517,6 @@
       "publishedAt": "2026-12-21T03:02:30Z",
       "url": "https://digibanglatech.news/199166",
       "image": "https://digibanglatech.news/uploads/images/202612/image_870x580_6b28bf7dccf6a.jpg"
-    },
-    {
-      "id": "07e44abd1b4fe77c",
-      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing…",
-      "source": "The Verge AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-21T02:03:04Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
-    },
-    {
-      "id": "6533b85e72a4e380",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "source": "TechCrunch AI",
-      "countries": [
-        "IN"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-21T01:00:00Z",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai"
-    },
-    {
-      "id": "0862516e6ecb2380",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
-      "source": "TechCrunch AI",
-      "countries": [
-        "WORLD"
-      ],
-      "category": "AI",
-      "publishedAt": "2026-12-20T21:48:42Z",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film"
     }
   ]
 }
